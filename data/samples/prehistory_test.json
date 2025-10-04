@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Analysis of the teeth of a hominid species discovered in Malapa Cave in South Africa, dating just after 2 million years ago, indicates a diet that consisted primarily of:",
+        "correct_answer": "fruits, leaves, and C3 plants.",
+        "other_choices": [
+            "meat derived from carnivorous mammals.",
+            "meat, fish, and some plants.",
+            "C4 grasses that may have included wild wheat."
+        ],
+        "random_incorrects": [
+            "Megalithic monument",
+            "within the past 12,000 years",
+            "20,000 B.P.",
+            "social stratification."
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Clovis points are NOT found in:",
+        "correct_answer": "Alaska.",
+        "other_choices": [
+            "Mexico.",
+            "Canada.",
+            "the continental United States."
+        ],
+        "random_incorrects": [
+            "underlying religious beliefs, as seen in Olmec art and iconography",
+            "10,000 years",
+            "it allowed for subsequent growth of the brain, since bipedalism had resulted in a narrowed birth canal in the female pelvis.",
+            "Both relied heavily on agriculture."
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Ancestral Puebloan culture in Chaco Canyon was comprised of:",
+        "correct_answer": "around 75 substantial settlements and more than 300 smaller communities.",
+        "other_choices": [
+            "more than 500 towns and villages with monumental architecture.",
+            "between 30 and 40 farmsteads and three large pueblos.",
+            "one large city state with more than 300 outlying farmsteads."
+        ],
+        "random_incorrects": [
+            "Thieves raiding the tombs were caught by the police.",
+            "the need to concentrate population away from arable lands near rivers",
+            "connections made in tool making prepared the brain for the production and use of language.",
+            "precise jigsaw-like stone masonry."
+        ]
+    },
+    {
+        "id": 3,
+        "question": "In Holocene Africa, the __________ was replaced by the ____________.",
+        "correct_answer": "Iberomaurusian culture; Capsian culture",
+        "other_choices": [
+            "microlith blade; backed blade",
+            "Capsian culture; Iberomaurusian culture",
+            "Maglemosian; Natufian"
+        ],
+        "random_incorrects": [
+            "Aztec; Tenochtitl\u00e1n.",
+            "a 71,000-year-old complex sequence of microblade production and use.",
+            "spatial contexts and associations.",
+            "Europe"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "When the Spanish explorer Hernando de Soto crossed a portion of the North American continent, his expedition encountered direct descendants of which people?",
+        "correct_answer": "Mississippian",
+        "other_choices": [
+            "Adena",
+            "Ancestral Puebloan",
+            "Kwakiutl"
+        ],
+        "random_incorrects": [
+            "phylogeny.",
+            "Both relied heavily on agriculture.",
+            "luminescence dating and optically stimulated luminescence",
+            "foreigners from different regions across much of the Maya territory"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "The greatest Egyptian pyramids at Giza were built:",
+        "correct_answer": "as burial monuments for the pharaoh Khufu, Khufu's son Khafre, and Khufu's grandson Menkaure.",
+        "other_choices": [
+            "by slaves who were coerced and worked under the threat of death, as described in the book of Exodus of the Old Testament.",
+            "in the construction frenzy of the 6th dynasty.",
+            "all of the above."
+        ],
+        "random_incorrects": [
+            "Some resource-rich environments allow for the creation of surpluses that can lead to economic inequalities and social complexity.",
+            "parietal and mobiliary art",
+            "Aztec; Tenochtitl\u00e1n.",
+            "unusually good evidence to examine diversity within a hominid species."
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Upon exploring Rhode Island, the Italian navigator Giovanni de Verrazzano noted that the native people resembled:",
+        "correct_answer": "Asians.",
+        "other_choices": [
+            "Italians.",
+            "Australians.",
+            "Melanesians."
+        ],
+        "random_incorrects": [
+            "creationist",
+            "brachiation.",
+            "The separation between native Siberians and the earliest Native Americans occurred sometime between 20,000 and 23,000 years ago.",
+            "it allowed for subsequent growth of the brain, since bipedalism had resulted in a narrowed birth canal in the female pelvis."
+        ]
+    },
+    {
+        "id": 7,
+        "question": "What do Homo sapiens and Australopithecus afarensis have in common?",
+        "correct_answer": "a mode of locomotion",
+        "other_choices": [
+            "a reliance on brachiation",
+            "a lack of sexual dimorphism",
+            "all the above"
+        ],
+        "random_incorrects": [
+            "agricultural irrigation, terraces, and artificially raised fields called chinampas.",
+            "be used to identify the species of animals killed and likely eaten.",
+            "nuts and fruits to species more focused on grasses.",
+            "They brought animals to the site from outside of the region."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "During which time frame is there evidence for anatomically modern Homo sapiens?",
+        "correct_answer": "200,000 to present",
+        "other_choices": [
+            "800,000 to 10,000 years ago",
+            "800,000 years ago to present",
+            "400,000 years ago to present"
+        ],
+        "random_incorrects": [
+            "a written language.",
+            "it allowed for subsequent growth of the brain, since bipedalism had resulted in a narrowed birth canal in the female pelvis.",
+            "prognathous",
+            "Harappan seals have been found in Mesopotamia and Mesopotamian cylinder seals have been found in the Indus valley."
+        ]
+    },
+    {
+        "id": 9,
+        "question": "The city of Uruk and the cultures of the Maya and the Moche were all adversely affected by:",
+        "correct_answer": "drought.",
+        "other_choices": [
+            "invasion.",
+            "civil war.",
+            "earthquakes."
+        ],
+        "random_incorrects": [
+            "epidemic disease",
+            "producing core tools to producing flakes.",
+            "sarsens, lintels",
+            "a period of glacial expansion between 12,900 and 11,600 years ago."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Moving through trees by swinging arm over arm is called:",
+        "correct_answer": "brachiation.",
+        "other_choices": [
+            "bipedal locomotion.",
+            "quadrupedal locomotion.",
+            "a savanna niche."
+        ],
+        "random_incorrects": [
+            "Hang-t'u",
+            "Aurignacian technology produced more usable blade surface.",
+            "religious iconography",
+            "fell into decline, moved its center north, resurged, and fell into decline once again."
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Based on the available evidence, which of the following evolved first among hominids?",
+        "correct_answer": "bipedal locomotion",
+        "other_choices": [
+            "language",
+            "a larger cranium and brain size larger than 1000 cc",
+            "Oldowan stone tools"
+        ],
+        "random_incorrects": [
+            "in the Middle East, about 10,500 years ago",
+            "improved stone tool technologies",
+            "Uruk, 10,000 people",
+            "craniometrics is an unreliable method of tracking populations."
+        ]
+    },
+    {
+        "id": 12,
+        "question": "The ability of humans to live in different environments, from Arctic tundra to tropical forests, is made possible by:",
+        "correct_answer": "intelligence and cultural adaptations.",
+        "other_choices": [
+            "specific biological adaptations to each new habitat.",
+            "the rapid evolution of novel physical characteristics, which allows for movement into a new geographic range.",
+            "genetic changes and racial differences."
+        ],
+        "random_incorrects": [
+            "They looked like us but did not think like us.",
+            "it allowed for braincase expansion",
+            "highest",
+            "mutilation and violence."
+        ]
+    },
+    {
+        "id": 13,
+        "question": "The Upper Paleolithic is generally associated with:",
+        "correct_answer": "all of the above.",
+        "other_choices": [
+            "new and improved stone tool technologies.",
+            "a broadening of the subsistence base.",
+            "larger sites with increased populations."
+        ],
+        "random_incorrects": [
+            "foraging",
+            "monumental works.",
+            "Homo habilis",
+            "Uruk, 10,000 people"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "What do the amount of grave goods buried with the children at Sungir' indicate?",
+        "correct_answer": "The tribe had a complex system of inherited social statuses.",
+        "other_choices": [
+            "The tribe spent most of their time carving beads.",
+            "The tribe was involved in an intricate trade network.",
+            "The children were sometimes leaders of the tribe."
+        ],
+        "random_incorrects": [
+            "3,000,000; 75%",
+            "after 11,000 years ago, as an unintentional consequence of food production and storage",
+            "a much colder climate during that time.",
+            "a rapid increase in brain size."
+        ]
+    },
+    {
+        "id": 15,
+        "question": "The argument in favor of hominids making and using stone tools by at least 3.3 million years ago is supported by:",
+        "correct_answer": "all of the above.",
+        "other_choices": [
+            "cut marks on animal bones that were made by butchering with pieces of stone.",
+            "the anatomy of Australopithecus africanus hands and analogies with studies of living non-human primates that demonstrate tool use.",
+            "simple stone cores, anvil stones, and flakes found at the Lomekwi 3 site in West Turkana, Kenya."
+        ],
+        "random_incorrects": [
+            "epidemic disease",
+            "creationist",
+            "China.",
+            "in the Mesolithic, goods traveled less far but more goods were exchanged"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Which of the following is the Pleistocene ice mass in North America centered in the Rocky Mountains?",
+        "correct_answer": "Cordilleran",
+        "other_choices": [
+            "Beringia",
+            "Laurentide",
+            "McKenzie Corridor"
+        ],
+        "random_incorrects": [
+            "sarsens, lintels",
+            "monumental works",
+            "stratigraphy",
+            "a 71,000-year-old complex sequence of microblade production and use."
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Pizarro was able to subdue the entire Inca empire largely because:",
+        "correct_answer": "the empire had never won the allegiance of the peoples it had conquered.",
+        "other_choices": [
+            "his horses and guns frightened the Incas into submission.",
+            "he was such a brilliant military strategist.",
+            "he arrived with a superior force of more than 80,000 soldiers."
+        ],
+        "random_incorrects": [
+            "a period of glacial expansion between 12,900 and 11,600 years ago.",
+            "Olmec.",
+            "phylogeny.",
+            "60,000 B.P."
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Which of the following is more complex than a tribe but less complex than a state?",
+        "correct_answer": "chiefdom",
+        "other_choices": [
+            "archaic state",
+            "egalitarian society",
+            "democratic state"
+        ],
+        "random_incorrects": [
+            "Wallace Trench",
+            "the foramen magnum",
+            "archaeology",
+            "3,000,000; 75%"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "Evidence of wild grain harvesting and consumption in Israel dates to as early as",
+        "correct_answer": "20,000 B.P.",
+        "other_choices": [
+            "12,000 B.P.",
+            "10,000 B.P.",
+            "8,000 B.P."
+        ],
+        "random_incorrects": [
+            "A small but significant percentage of the genome of modern humans who trace their ancestry to Europe and Asia originated with Neandertals.",
+            "proximity to a local source of chert for quarrying and making stone tools.",
+            "Harappan seals have been found in Mesopotamia and Mesopotamian cylinder seals have been found in the Indus valley.",
+            "social and political complexity."
+        ]
+    }
+]

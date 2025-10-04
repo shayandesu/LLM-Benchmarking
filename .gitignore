@@ -1,0 +1,7 @@
+data/auxiliary_train/*
+data/dev/*
+data/test/*
+data/val/*
+data/possibly_contaminated_urls.txt
+data/README.txt
+data.tar

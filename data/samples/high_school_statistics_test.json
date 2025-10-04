@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "A telephone survey of 400 registered voters showed that 256 had not yet made up their minds 1 month before the election. How sure can we be that between 60% and 68% of the electorate were still undecided at that time?",
+        "correct_answer": "90.4%",
+        "other_choices": [
+            "2.4%",
+            "8.0%",
+            "64.0%"
+        ],
+        "random_incorrects": [
+            "is significantly different from the other observations in the data set",
+            "This week his time was two standard deviations lower than his average time.",
+            "H0: p \u2264 0.60 and Ha: p > 0.60",
+            "$405"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Assume that the masses of chicken eggs are normally distributed with a mean of 45 g and a standard deviation of 4 g. What mass of egg would be the 25th percentile of the masses of all the eggs?",
+        "correct_answer": "42.3 g",
+        "other_choices": [
+            "42.2 g",
+            "42.4 g",
+            "42.5 g"
+        ],
+        "random_incorrects": [
+            "None of the above",
+            "There is a 95% probability that the mean income per family in the school is between $35,095 and $45,005.",
+            "The answer cannot be determined without knowing the size of the jury pool.",
+            "I and III only"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "When a patient complains to the doctor about a certain set of symptoms, the doctor diagnoses the patient with Condition A 15% of the time. If a patient with these symptoms is diagnosed with Condition A, he or she is diagnosed with Condition B 70% of the time. A patient with these symptoms that is not diagnosed with Condition A is diagnosed with Condition B 10% of the time. What is the probability that a patient with this set of symptoms will be diagnosed with at least one of these conditions?",
+        "correct_answer": "0.235",
+        "other_choices": [
+            "0.25",
+            "0.765",
+            "0.85"
+        ],
+        "random_incorrects": [
+            "Dialysis center: Type II error, towel manufacturer: Type I error",
+            "75 - 0.5244(14)",
+            "No, because not every group of 30 employees has the same chance of being selected.",
+            "Her grade will go up by 20.4 points."
+        ]
+    },
+    {
+        "id": 3,
+        "question": "What is the probability of a Type II error when a hypothesis test is being conducted at the 10% significance level (\u03b1 = 0.10)?",
+        "correct_answer": "There is insufficient information to answer this question.",
+        "other_choices": [
+            "0.05",
+            "0.10",
+            "0.90"
+        ],
+        "random_incorrects": [
+            "There are three levels of a single explanatory variable.",
+            "The first study was an experiment without a control group, while the second was an observational study.",
+            "The power of a test concerns its ability to detect an alternative hypothesis.",
+            "P(t > 2) with 15 degrees of freedom"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Which of the following is not important in the design of experiments?",
+        "correct_answer": "Use of a confounding variable to control the placebo effect",
+        "other_choices": [
+            "Control of confounding variables",
+            "Randomization in assigning subjects to different treatments",
+            "Replication of the experiment using sufficient numbers of subjects"
+        ],
+        "random_incorrects": [
+            "People who want to avoid depression should consider drinking green tea on a daily basis.",
+            "6",
+            "All of the above answers are correct.",
+            "A sample must be reasonably large to be properly considered a simple random sample."
+        ]
+    },
+    {
+        "id": 5,
+        "question": "A researcher is hoping to find a predictive linear relationship between the explanatory and response variables in her study. Accordingly, as part of her analysis she plans to generate a 95% confidence interval for the slope of the regression line for the two variables. The interval is determined to be (0.45, 0.80). Which of the following is (are) true? (Assume conditions for inference are met.) I. She has good evidence of a linear relationship between the variables. II. It is likely that there is a non-zero correlation (r) between the two variables. III. It is likely that the true slope of the regression line is 0.",
+        "correct_answer": "I and II only",
+        "other_choices": [
+            "I and III only",
+            "II and III only",
+            "I only"
+        ],
+        "random_incorrects": [
+            "No, because grade level is a lurking variable which may well be confounded with the variables under consideration.",
+            "variability.",
+            "The first showed 58% and the second 13% because of response bias due to the wording of the questions.",
+            "All county residents"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "The binomial distribution is an appropriate model for which of the following?",
+        "correct_answer": "None of the above.",
+        "other_choices": [
+            "The number of minutes in an hour for which the Dow-Jones average is above its beginning average for the day.",
+            "The number of cities among the 10 largest in New York State for which the weather is cloudy for most of a given day.",
+            "The number of drivers wearing seat belts if 10 consecutive drivers are stopped at a police roadblock."
+        ],
+        "random_incorrects": [
+            "82.1%",
+            "An experiment",
+            "300 times for the first game and 30 times for the second",
+            "The probability of getting a finding at least as extreme as that obtained by chance alone if the null hypothesis is true is 0.20."
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Which of the following describe/s the central limit theorem? I. The mean of the sampling distribution of x-is the same as the mean of the population. II. The standard deviation of the sampling distribution of x-is the same as the standard deviation of x- divided by the square root of the sample size. III. If the sample size is large, the shape of the sampling distribution of x- is approximately normal.",
+        "correct_answer": "III only",
+        "other_choices": [
+            "I only",
+            "I & II only",
+            "II only"
+        ],
+        "random_incorrects": [
+            "In repeated samplings of the same size, 95 percent of the intervals constructed will contain the true mean weight of the oranges of this variety.",
+            "Approximately 95% of the outcomes will be within two standard deviations of the mean.",
+            "if n is large, no matter what the distribution of the original population.",
+            "This November, the average donation is $155."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "A chi-squared test of independence is to be performed on a 3 \u00d7 4 contingency table. How many degrees of freedom does this test have?",
+        "correct_answer": "6",
+        "other_choices": [
+            "8",
+            "10",
+            "11"
+        ],
+        "random_incorrects": [
+            "Experimental units are the same as subjects.",
+            "P(t > 2) with 15 degrees of freedom",
+            "A t-test for a difference in means.",
+            "\u03bcx+y = 76, \u03c3x+y = 13"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "A filling machine puts an average of four ounces of coffee in jars, with a standard deviation of 0.25 ounces. Forty jars filled by this machine are selected at random. What is the probability that the mean amount per jar filled in the sampled jars is less than 3.9 ounces?",
+        "correct_answer": "0.0057",
+        "other_choices": [
+            "0.0225",
+            "0.025",
+            "0.05"
+        ],
+        "random_incorrects": [
+            "III only",
+            "0.235",
+            "\u03bc = 15,300; \u03c3 = 6300",
+            "The central limit theorem refers to something else."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "The registrar\u2019s office at a university has noticed that a large number of students fail to report a change of address. The registrar decides to take a random sample of 150 students from the current directory of students and determine the number of students with the correct addresses on record. He then uses this information to construct a 95 percent confidence interval. Which of the following statements must be true?",
+        "correct_answer": "The sample proportion of students at this university with the correct address on record is within the confidence interval.",
+        "other_choices": [
+            "The true proportion of students at this university with the correct address on record is within the confidence interval constructed.",
+            "Ninety-five percent of students at this university have the correct address on record.",
+            "The true proportion of students at this university with the correct addresses on record is within the confidence interval 95 percent of the time."
+        ],
+        "random_incorrects": [
+            "An experiment, but with no reasonable conclusion possible about cause and effect",
+            "A third group for which no music is played",
+            "70 minutes to 264 minutes",
+            "We are 90% confident that the difference in proportions between Toyota and Subaru car owners who are satisfied with their drive systems is between -0.278 and -0.116."
+        ]
+    },
+    {
+        "id": 11,
+        "question": "For the regression line, which of the following statements about residuals is true?",
+        "correct_answer": "The mean of the residuals is always zero.",
+        "other_choices": [
+            "Influential scores have large residuals.",
+            "If the linear model is good, the number of positive residuals will be the same as the number of negative residuals.",
+            "If the correlation is 0, there will be a distinct pattern in the residual plot."
+        ],
+        "random_incorrects": [
+            "0.675",
+            "156",
+            "There could well be a confounding variable responsible for the seeming relationship.",
+            "423"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "To test whether extensive exercise lowers the resting heart rate, a study is performed by randomly selecting half of a group of volunteers to exercise 1 hour each morning, while the rest are instructed to perform no exercise. Is this study an experiment or an observational study?",
+        "correct_answer": "None of the above",
+        "other_choices": [
+            "An experiment with a control group and blinding",
+            "An experiment with blocking",
+            "An observational study with comparison and randomization"
+        ],
+        "random_incorrects": [
+            "The probability of getting a test statistic at least as extreme as the observed test statistic, if the null hypothesis is true.",
+            "0.675",
+            "0.0036",
+            "None of the above are appropriate."
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Sampling error occurs",
+        "correct_answer": "because a sample statistic is used to estimate a population parameter.",
+        "other_choices": [
+            "when interviewers make mistakes resulting in bias.",
+            "when interviewers use judgment instead of random choice in picking the sample.",
+            "when samples are too small."
+        ],
+        "random_incorrects": [
+            "0.1446",
+            "The sample mean and sample median are equal.",
+            "There is a 95% probability that the mean income per family in the school is between $35,095 and $45,005.",
+            "The population of SAT scores from each group is normally distributed."
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Suppose there is a correlation of r = 0.9 between number of hours per day students study and GPAs. Which of the following is a reasonable conclusion?",
+        "correct_answer": "81% of the variation in GPAs can be explained by variation in number of study hours per day.",
+        "other_choices": [
+            "90% of students who study receive high grades.",
+            "90% of students who receive high grades study a lot.",
+            "90% of the variation in GPAs can be explained by variation in number of study hours per day."
+        ],
+        "random_incorrects": [
+            "Experimental units are the same as subjects.",
+            "It is likely that between 79% and 85% of the population use grocery coupons.",
+            "Correlations of +0.87 and -0.87 indicate the same degree of clustering around the regression line.",
+            "Using stratified random sampling rather than simple random sampling"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "To determine the average number of children living in single-family homes, a researcher picks a simple random sample of 50 such homes. However, even after one follow-up visit the interviewer is unable to make contact with anyone in 8 of these homes. Concerned about nonresponse bias, the researcher picks another simple random sample and instructs the interviewer to keep trying until contact is made with someone in a total of 50 homes. The average number of children is determined to be 1.73. Is this estimate probably too low or too high?",
+        "correct_answer": "Too high, because of undercoverage bias.",
+        "other_choices": [
+            "Too low, because of undercoverage bias.",
+            "Too low, because convenience samples overestimate average results.",
+            "Too high, because convenience samples overestimate average results."
+        ],
+        "random_incorrects": [
+            "$10,356 ",
+            "\u03bc = 3.977, \u03c3 = 3.861",
+            "6",
+            "The power of a test concerns its ability to detect an alternative hypothesis."
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Biologists around the world have increased efforts at conservation. Monitoring wildlife populations is important so that appropriate management efforts can be implemented, but such monitoring is often difficult. One study found a cheap and easy way to estimate the number of nesting sites of terns (a type of seabird) by monitoring the number of calls heard per minute. More calls happen when there are more birds, as one would expect. In fact, it turned out that the number of calls explained 71% of the variation in the abundance of nests between breeding sites. Which of the following statements is correct about the correlation between the number of calls and the abundance of nests?",
+        "correct_answer": "The correlation coefficient is 0.84.",
+        "other_choices": [
+            "The correlation coefficient is -0.71.",
+            "The correlation coefficient is 0.71.",
+            "The correlation coefficient is -0.84."
+        ],
+        "random_incorrects": [
+            "About 95% of polls conducted in this way will give a sample proportion within 3.2 percentage points of the actual proportion of all Americans who approve of the job the president is doing.",
+            "0.93",
+            "0",
+            "a completely randomized design, with the currently marketed medicine and the experimental medicine as two treatments"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "In the casino game of roulette, there are 38 slots for a ball to drop into when it is rolled around the rim of a revolving wheel: 18 red, 18 black, and 2 green. What is the probability that the first time a ball drops into the red slot is on the 8th trial (in other words, suppose you are betting on red every time-what is the probability of losing 7 straight times before you win the first time)?",
+        "correct_answer": "0.0053",
+        "other_choices": [
+            "0.0278",
+            "0.0112",
+            "0.0101"
+        ],
+        "random_incorrects": [
+            "The sample proportion of students at this university with the correct address on record is within the confidence interval.",
+            "\u03bcx+y = 76, \u03c3x+y = 13",
+            "The probability of a Type I error would stay the same and the power would increase.",
+            "Mr. Em's class is more homogeneous than Mr. Bee's."
+        ]
+    },
+    {
+        "id": 18,
+        "question": "A major polling organization wants to predict the outcome of an upcoming national election (in terms of the proportion of voters who will vote for each candidate). They intend to use a 95% confidence interval with margin of error of no more than 2.5%. What is the minimum sample size needed to accomplish this goal?",
+        "correct_answer": "1537",
+        "other_choices": [
+            "1536",
+            "39",
+            "40"
+        ],
+        "random_incorrects": [
+            "No, because grade level is a lurking variable which may well be confounded with the variables under consideration.",
+            "75 - 0.5244(14)",
+            "When done correctly, a stratified random sample is less biased than a simple random sample.",
+            "I and II only"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "The distribution of salaries of a county school system with 4,752 employees is known to be right skewed, with the superintendent\u2019s salary an outlier on the higher side. A random sample of 20 employees was taken and their salaries recorded. A 95 percent t-confidence interval for the mean salary of the county school system employees is ($15,360, $32,470). The t-confidence interval is not appropriate in this situation because",
+        "correct_answer": "the teacher salaries are not negotiable, but the superintendent\u2019s salary is negotiable, so the superintendent\u2019s salary should be excluded from the population sampled",
+        "other_choices": [
+            "the sample size is too small compared to the number of employees in the system to give a fair representation",
+            "the skewed salary distribution tells us that assumption of normality of the sampled population will not be satisfied",
+            "the population standard deviation of the salaries of employees of this county school system is not known"
+        ],
+        "random_incorrects": [
+            "In repeated samplings of the same size, 95 percent of the intervals constructed will contain the true mean weight of the oranges of this variety.",
+            "P(A \u2229 B) = 0 implies events A and B are mutually exclusive.",
+            "Large sample size and 95% confidence",
+            "There could well be a confounding variable responsible for the seeming relationship."
+        ]
+    }
+]

@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "What are two examples of an evaluation of outcome? ",
+        "correct_answer": "Change in attitude",
+        "other_choices": [
+            "Placement of message",
+            "Distribution of message",
+            "Size of attentive audience"
+        ],
+        "random_incorrects": [
+            "24",
+            "a communication audit",
+            "To preserve the well-being of society",
+            "Oxford"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Which statement is true about an open systems model of public relations in an organization?",
+        "correct_answer": "It adapts to changing organizational environments.",
+        "other_choices": [
+            "It adopts the policy of transparency to build public trust.",
+            "It focuses on removing communication barriers between its business divisions.",
+            "It communicates with its publics frequently to effect change outside the organization."
+        ],
+        "random_incorrects": [
+            "Dormant",
+            "copyright and trademark law",
+            "Normative",
+            "crisis management"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Which of the following Internet-related challenges is most significant in the public relations field?",
+        "correct_answer": "Staying abreast of changing technology",
+        "other_choices": [
+            "Representing clients using new social media environments",
+            "Finding stable, cost-effective Internet providers",
+            "Training staff to use social media"
+        ],
+        "random_incorrects": [
+            "1922",
+            "To preserve the well-being of society",
+            "People should be treated as an end, not a means to an end.",
+            "copyright and trademark law"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "What is the primary reason that you, as a public relations manager, should insist on prioritizing and scheduling activities?",
+        "correct_answer": "to help the department stay focused on its strategic plan",
+        "other_choices": [
+            "to ensure that projects that are important to the CEO always have first priority",
+            "to ensure that the department's events and public relations activities are not neglected",
+            "to make it easier for other departments to understand the responsibilities of the public relations department"
+        ],
+        "random_incorrects": [
+            "Inputs",
+            "80%",
+            "Normative",
+            "To preserve the well-being of society"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Which phase of public relations audience research is associated with summative evaluation?",
+        "correct_answer": "Impact",
+        "other_choices": [
+            "Implementation",
+            "Attitude change",
+            "Preparation"
+        ],
+        "random_incorrects": [
+            "To preserve the well-being of society",
+            "Henry (2006)",
+            "Issues management",
+            "Planning the program"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "The ________ phase of the PR model consists of primary and secondary research about a client, identifying the target audiences for the campaign, proposing channels of communication and strategies to be used in the campaign, and constructing goals, objectives, messages, and themes.",
+        "correct_answer": "planning",
+        "other_choices": [
+            "identification",
+            "evaluation",
+            "implementation"
+        ],
+        "random_incorrects": [
+            "Readership",
+            "the number who change attitudes and opinions",
+            "Seedbed Era, 1900 ' 1917",
+            "Two thirds"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Approximately half of all public relations practitioners work in",
+        "correct_answer": "business and commercial areas",
+        "other_choices": [
+            "government",
+            "health care and hospitals",
+            "public relations firms"
+        ],
+        "random_incorrects": [
+            "Person-oriented advertising",
+            "Event",
+            "Conduct a situation analysis to gain a better understanding of the issue.",
+            "Seedbed Era, 1900 ' 1917"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "According to Macnamara's (2005) pyramid of evaluation, at which stage is the situation analysis done and used to form objectives and implementation plans?",
+        "correct_answer": "Inputs",
+        "other_choices": [
+            "Outputs",
+            "Outtakes",
+            "Outcomes"
+        ],
+        "random_incorrects": [
+            "downplaying",
+            "Person-oriented advertising",
+            "opinion change",
+            "Media"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "In public relations, ________ deals with an organization's ability to satisfy and create a positive experience for its consumers.",
+        "correct_answer": "consumer relations",
+        "other_choices": [
+            "community relations",
+            "employee relations",
+            "public issues"
+        ],
+        "random_incorrects": [
+            "A government institution",
+            "Familiarity with subject or issue",
+            "Corporate",
+            "symbol"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "You seek the counsel of one of your peers who designed and implemented a communication program that resulted in the successful permitting of an automotive recycling center, despite strong opposition from community organizations. You have to design a program to win approval for a similar project proposed by your company. Your peer gives you a brief piece of advice that succinctly describes the foundation of his successful program. What is most likely your peer's advice for a successful communication program?",
+        "correct_answer": "Solve their problems",
+        "other_choices": [
+            "Kill them with kindness",
+            "Expose them to ridicule",
+            "Overwhelm them with facts"
+        ],
+        "random_incorrects": [
+            "Starbucks",
+            "public issues",
+            "conducting a pre and post analysis of constituents' opinions",
+            "Strategy"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "When an attitude is communicated, what does it become?",
+        "correct_answer": "An opinion",
+        "other_choices": [
+            "A belief",
+            "A behaviour",
+            "A point of view"
+        ],
+        "random_incorrects": [
+            "the number who change attitudes and opinions",
+            "conducting a pre and post analysis of constituents' opinions",
+            "They offer flexibility of talents and skills.",
+            "advertising"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Approximately what proportion of nonprofit sector practitioners conduct audience research?",
+        "correct_answer": "Two thirds",
+        "other_choices": [
+            "One-quarter",
+            "One-half",
+            "Almost all"
+        ],
+        "random_incorrects": [
+            "advertising",
+            "Analysis",
+            "Issues management",
+            "democracy, dialogic"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "According to Esman (1972), which publics help an organization to exist by lending authority or assistance?",
+        "correct_answer": "Enabling",
+        "other_choices": [
+            "Functional",
+            "Normative",
+            "Diffused"
+        ],
+        "random_incorrects": [
+            "Staying abreast of changing technology",
+            "legitimacy",
+            "Arthur Page",
+            "public issues"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Which fashion house sued for damages to its reputation after being accused of stealing a design?",
+        "correct_answer": "Chanel",
+        "other_choices": [
+            "Dior",
+            "Givenchy",
+            "Lacroix"
+        ],
+        "random_incorrects": [
+            "1922",
+            "Broad",
+            "Issues management",
+            "Event"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "You are the vice president of public relations for a corporation that produces a well-known brand of food products. In the Albany, New York, market, one of your products has recently been found to have some contamination. While apparently not fatal, it has given a large number of consumers severe stomach cramps and other intestinal problems. The cause has been traced back to your product, which is sold throughout the nation. Your CEO wants to know what you would advise to keep the situation from becoming a public relations disaster. What should you recommend?",
+        "correct_answer": "Stop all sales of the product throughout the nation and issue a recall for that product.",
+        "other_choices": [
+            "Quickly investigate to make certain your product is definitely the cause of the illness.",
+            "Stop sales of the product in the Albany, New York, market and issue a recall for that product.",
+            "Issue a press release to the Albany, New York, market explaining how to treat the symptoms."
+        ],
+        "random_incorrects": [
+            "1922",
+            "Analysis",
+            "participation",
+            "Oxford"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "How much has the number of practitioners working in consultancies in the UK grown since 25 years ago?",
+        "correct_answer": "Tripled",
+        "other_choices": [
+            "It hasn't",
+            "Doubled",
+            "Quadrupled"
+        ],
+        "random_incorrects": [
+            "workplace violence",
+            "They both deal with acute risks.",
+            "Broad",
+            "planning"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Which of these publics does NOT feature in Grunig and Hunt's (1984) situational theory of publics?",
+        "correct_answer": "Dormant",
+        "other_choices": [
+            "Latent",
+            "Aware",
+            "Active"
+        ],
+        "random_incorrects": [
+            "legitimacy",
+            "Issues management",
+            "It adapts to changing organizational environments.",
+            "The channel's role"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Which type of writing employs the pyramid structure?",
+        "correct_answer": "Media writing",
+        "other_choices": [
+            "Personal writing",
+            "Business writing",
+            "Promotional writing"
+        ],
+        "random_incorrects": [
+            "business and commercial areas",
+            "Clients' questions about costs",
+            "Securities Act of 1933",
+            "downplaying"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "What is the main purpose of licensing public relations practitioners?",
+        "correct_answer": "To preserve the well-being of society",
+        "other_choices": [
+            "To regulate access to posts in the field",
+            "To create an elite of public relations practitioners",
+            "To achieve better wages for licensed practitioners"
+        ],
+        "random_incorrects": [
+            "participation",
+            "Financial performance",
+            "Securities Act of 1933",
+            "Change in attitude"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "What World War I-era organization introduced decentralized publicity \"drives\" as a strategy to mobilize U.S. public opinion to support the war?",
+        "correct_answer": "The Creel Committee",
+        "other_choices": [
+            "The Red Cross",
+            "The Council on Public Relations",
+            "The Office of War Information"
+        ],
+        "random_incorrects": [
+            "Marketing communications",
+            "workplace violence",
+            "downplaying",
+            "Securities Act of 1933"
+        ]
+    }
+]

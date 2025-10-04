@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Colonic microbiome:\n",
+        "correct_answer": "May be changed with consumption of oligo-saccharides",
+        "other_choices": [
+            "Is present in babies in utero",
+            "Is a cause of eosinopjhilic oesophagitis",
+            "Is easily changed by probiotic supplementation"
+        ],
+        "random_incorrects": [
+            "C20 and C22 polyunsaturated fatty acids",
+            "It does not distinguish between fat and fat free mass",
+            "Sucrose",
+            "1.2-1.7 g protein per kg bodyweight per day"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "For Binge Eating Disorder it is incorrect that:\n",
+        "correct_answer": "Binge Eating episodes in BED are usually richer in calories than those of BN, leading patients to obesity",
+        "other_choices": [
+            "BED patients have higher odds of developing obesity",
+            "Bariatric surgery can be considered a treatment option for mild cases",
+            "Spontaneous remission is a possible outcome"
+        ],
+        "random_incorrects": [
+            "Mutans streptococci",
+            "Stimulate production of insulin-like growth hormone",
+            "May lead to intestinal obstruction",
+            "'Exposure' refers to contact with some factor that may be harmful or beneficial to health."
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Gluten\n",
+        "correct_answer": "May increase carbohydrate malabsorption",
+        "other_choices": [
+            "Is a constituent of avenin",
+            "Is the main protein in maize",
+            "May be contra-indicated in UC"
+        ],
+        "random_incorrects": [
+            "Such tests can detect only very large risks because of the fact that only small numbers of animals can be used",
+            "Holiday heart syndrome",
+            "fasting blood glucose \u2265 126 mg/dl",
+            "Estimated Daily Intake (EDI) from its presence in food is less than its ADI"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "The test for checking mean plasma glucose concentration over the previous 8-10 weeks is:\n",
+        "correct_answer": "Hemoglobin A1c",
+        "other_choices": [
+            "Oral glucose tolerance test (OGTT)",
+            "Fructosamine test",
+            "Fasting plasma glucose concentration"
+        ],
+        "random_incorrects": [
+            "High protein and low GI",
+            "13%",
+            "> 95%",
+            "Mustard seeds, lamb,"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Which of the following has not at one point in the past few decades been considered as a cause of the oedema of kwashiorkor?\n",
+        "correct_answer": "Iron deficiency",
+        "other_choices": [
+            "Altered composition of intestinal bacteria",
+            "Low intake of antioxidant nutrients",
+            "Sudden weaning from the breast"
+        ],
+        "random_incorrects": [
+            "collecting data about dietary intake at the onset of a study, before people have experienced symptoms of disease.",
+            "Hypoglycaemia",
+            "Respiratory diseases",
+            "13%"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "In which one of the following circumstances will the prevalence of a disease in the population increase, all else being constant?\n",
+        "correct_answer": "If survival time with the disease increases.",
+        "other_choices": [
+            "If the incidence rate of the disease falls.",
+            "If recovery of the disease is faster.",
+            "If the population in which the disease is measured increases."
+        ],
+        "random_incorrects": [
+            "> 95%",
+            "The classic glycogen loading regime",
+            "Cheese burger",
+            "Oestrogen"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Select the single most accurate statement about the absorptive area of the human intestine?\n",
+        "correct_answer": "All of the options given are correct",
+        "other_choices": [
+            "The absorptive area is equivalent to that of a tennis court",
+            "Changes in motility increase the contact time between nutrients and absorptive surface",
+            "The presence of folds, villi and microvilli on the surface of enterocytes magnifies the absorptive area"
+        ],
+        "random_incorrects": [
+            "Palmitic acid",
+            "Losses of vitamin C in canned foods during storage at ambient temperature tend to be small",
+            "1-2 week basis",
+            "VLDL"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "What do flavonoids (polyphenols), including isoflavones (phytoestrogens), inositol phosphates (phytates), lignans (phytoestrogens), isothiocyanates, indoles, phenols and sulphides and thiols, have in common?\n",
+        "correct_answer": "They are all derived from plant foods",
+        "other_choices": [
+            "They are all sources of fibre",
+            "They are all vitamins",
+            "They are all nutrients"
+        ],
+        "random_incorrects": [
+            "Both of the options given are correct.",
+            "1-2 week basis",
+            "China",
+            "goes beyond a value of 1.0 when exogenous carbohydrate is converted to endogenous fat."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "The best evidence exists for which nutrients in the prevention of age related cognitive decline?\n",
+        "correct_answer": "N-3 fatty acids",
+        "other_choices": [
+            "Phytochemical",
+            "N-6 fatty acids",
+            "Long chain saturated fats"
+        ],
+        "random_incorrects": [
+            "It forms a stable radical that can be reduced back to active vitamin E by reaction with vitamin C",
+            "Lipid-soluble antioxidant in cell membranes",
+            "Insufficient rainfall for agriculture",
+            "The amino acid requirements determined for adults is assumed to be the requirements for maintenance for all ages."
+        ]
+    },
+    {
+        "id": 9,
+        "question": "The World Health Organization recommends zinc supplements for which groups of people?\n",
+        "correct_answer": "Children with severe malnutrition or diarrhoea",
+        "other_choices": [
+            "Pregnant and lactating women",
+            "All children in low income areas with high prevalence of stunting",
+            "Elderly people with low incomes"
+        ],
+        "random_incorrects": [
+            "The number decreased, but not by nearly enough to meet the Summit's goal.",
+            "32",
+            "Food frequency questionnaire",
+            "Lack of small intestinal lactase"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "The UNICEF model of the causes of malnutrition identifies several levels of causes: immediate, underlying and basic. Which of the following is not one of the underlying causes in the UNICEF model?\n",
+        "correct_answer": "Insufficient rainfall for agriculture",
+        "other_choices": [
+            "Inadequate access to food",
+            "Inadequate care for mothers and children",
+            "Insufficient health services and unhealthy environment"
+        ],
+        "random_incorrects": [
+            "The number decreased, but not by nearly enough to meet the Summit's goal.",
+            "29.7 kJ or 7.1 kcal per g",
+            "1-2 week basis",
+            "Leucine"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Prenatal programming:\n",
+        "correct_answer": "May be effected through the epigenetic effects of intrauterine nutritional inadequacy",
+        "other_choices": [
+            "Explains the rise in obesity in the pre-school years",
+            "Causes high blood pressure in young children",
+            "Only affects low birth weight children"
+        ],
+        "random_incorrects": [
+            "Insulin-like growth factor-1",
+            "The rate of increase in the median age of populations is greater in developing countries than wealthy countries.",
+            "Transaminases require a coenzyme derived from vitamin B6.",
+            "The Mediterranean diet"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "What are the main metabolites of alcohol metabolism?\n",
+        "correct_answer": "Acetaldehyde, acetate,",
+        "other_choices": [
+            "Pyruvate, beta-hydroxybutyrate,",
+            "Acetyl-CoA, lipids,",
+            "Acetone, lactate"
+        ],
+        "random_incorrects": [
+            "Glycine",
+            "Increased risk of mortality",
+            "Adaptive thermogenesis",
+            "Mustard seeds, lamb,"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Which of the following methods is recommended to screen for malnutrition on admission to hospital?\n",
+        "correct_answer": "The MUST tool",
+        "other_choices": [
+            "A 7-day food diary",
+            "Serum albumin concentration",
+            "Demi-span"
+        ],
+        "random_incorrects": [
+            "The time for blood to clot",
+            "Muscle contains more water than fat",
+            "Enteropeptidase converts trypsinogen to trypsin by cleavage of a peptide sequence that blocks the active site of trypsin.",
+            "Oestrogen"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "What caused the food-price spike of 2007-2008?\n",
+        "correct_answer": "All of the above were among the causes.",
+        "other_choices": [
+            "Long-term neglect of agricultural and rural development caused the spike.",
+            "The use of food crops to produce biofuel caused food prices to rise.",
+            "It was caused by commodity price speculation."
+        ],
+        "random_incorrects": [
+            "Reliable dose-response data are difficult to acquire and often unavailable",
+            "Fibre sources, such as hemicelluloses, pectins and inulin are rapidly fermented to short chain fatty acids, which have trophic effects on the colon",
+            "Folate deficiency in older people is less prevalent in countries with mandatory fortification of flour with folic acid.",
+            "<10% of total daily energy"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "What is the density of fat free mass?\n",
+        "correct_answer": "1.100 g/cm3",
+        "other_choices": [
+            "0.900 g/cm3",
+            "0.730 g/cm3",
+            "None of the above"
+        ],
+        "random_incorrects": [
+            "Glucose",
+            "A difference in perception of risk",
+            "Niacin",
+            "Deuterium"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Toxicity and dose-response data from animal studies, together with data of which of the following types, are used to evaluate the safety of a food substance?\n",
+        "correct_answer": "The daily intake of the substance by humans consuming the food",
+        "other_choices": [
+            "Rates of consumption of the food to which the substance is added",
+            "The concentration of the substance in food",
+            "The total amount of the substance a person will consume over a lifetime"
+        ],
+        "random_incorrects": [
+            "The RNA formed by transcription of DNA undergoes splicing and further modifications to form mRNA.",
+            "May lead to intestinal obstruction",
+            "Negative calcium balance and bone mineral loss",
+            "Four-compartment model"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "The critical pH below which demineralisation of tooth enamel occurs is usually around:\n",
+        "correct_answer": "5.5",
+        "other_choices": [
+            "6",
+            "5.7",
+            "5"
+        ],
+        "random_incorrects": [
+            "Triglycerides (triacylglycerols) must be emulsified and digested before the fatty acids can be transported",
+            "figs",
+            "Urea",
+            "An increase in basal metabolic rate that is not fully explained by a change in body composition during chronic overfeeding"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Which of the following does not occur with increasing age?\n",
+        "correct_answer": "An increased appetite",
+        "other_choices": [
+            "A reduction in lean body mass",
+            "A reduction in bone density",
+            "Impaired immune function"
+        ],
+        "random_incorrects": [
+            "Selenocysteine",
+            "Increased risk of mortality",
+            "May be effected through the epigenetic effects of intrauterine nutritional inadequacy",
+            "Folate, vitamins B6 and B12"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "Why might some biochemical (eg plasma or serum) indices of micronutrient status give misleading results in people with infections or inflammatory states?\n",
+        "correct_answer": "Because an acute phase reaction results in changes in inter-tissue distributions of certain micronutrients.",
+        "other_choices": [
+            "Because people who are sick often alter their diets, and may eat less food.",
+            "Because the accuracy of some laboratory assays may be compromised in samples from people who are sick.",
+            "Because some metabolic pathways are altered in sick people, which changes their micronutrient requirements."
+        ],
+        "random_incorrects": [
+            "Absorption efficiency is inversely related to calcium intake, so that a higher proportion is absorbed when calcium intake is low",
+            "The presence of partially digested fat and starch in the duodenum, slows intestinal motility",
+            "Absorption and retention of water and electrolytes",
+            "May increase carbohydrate malabsorption"
+        ]
+    }
+]

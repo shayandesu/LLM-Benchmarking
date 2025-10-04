@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "What is the least perfect square with 3 different prime factors?",
+        "correct_answer": "900",
+        "other_choices": [
+            "300",
+            "9",
+            "666"
+        ],
+        "random_incorrects": [
+            "19270",
+            "\\frac{485}{486}",
+            "-1/144",
+            "-1.5"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Ramanujan and Hardy played a game where they both picked a complex number. If the product of their numbers was $32-8i$, and Hardy picked $5+3i$, what number did Ramanujan pick?",
+        "correct_answer": "4-4i",
+        "other_choices": [
+            "32-8i",
+            "5+3i",
+            "4-i"
+        ],
+        "random_incorrects": [
+            "5.5",
+            "288",
+            "\\frac{625}{648}",
+            "7"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "How many of the 401 integers from $-200$ to $200$ are congruent to $5 \\pmod{13}?$",
+        "correct_answer": "31",
+        "other_choices": [
+            "30",
+            "60",
+            "45"
+        ],
+        "random_incorrects": [
+            "29",
+            "0.592",
+            "64",
+            "37"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "If $f(x) = 2$ for all real numbers $x$, what is the value of $f(x + 2)$?",
+        "correct_answer": "2",
+        "other_choices": [
+            "4",
+            "0",
+            "1"
+        ],
+        "random_incorrects": [
+            "f (x) = 0 has three real solutions.",
+            "\u20139",
+            "37 inches",
+            "9(2-x)(2+x)"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Juan rolls a fair regular octahedral die marked with the numbers 1 through 8. Then Amal rolls a fair six-sided die. What is the probability that the product of the two rolls is a multiple of 3?",
+        "correct_answer": "\\frac{1}{2}",
+        "other_choices": [
+            "\\frac{1}{4}",
+            "\\frac{1}{144}",
+            "\\frac{1}{288}"
+        ],
+        "random_incorrects": [
+            "400",
+            "\\frac{17}{50}",
+            "\\frac{12}{7}",
+            "93"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "If $f(x) = 8x^3 - 6x^2 - 4x + 5$, find the value of $f( -2)$.",
+        "correct_answer": "-75",
+        "other_choices": [
+            "5",
+            "-64",
+            "-24"
+        ],
+        "random_incorrects": [
+            "93",
+            "144",
+            "\\frac{15}{2}",
+            "30"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "For all real numbers $r$ and $s$, define the mathematical operation $\\#$ such that the following conditions apply: $r\\ \\#\\ 0 = r, r\\ \\#\\ s = s\\ \\#\\ r$, and $(r + 1)\\ \\#\\ s = (r\\ \\#\\ s) + s + 1$. What is the value of $11\\ \\#\\ 5$?",
+        "correct_answer": "71",
+        "other_choices": [
+            "11",
+            "12",
+            "64"
+        ],
+        "random_incorrects": [
+            "2 \u2264 y \u2264 8",
+            "9(2-x)(2+x)",
+            "$8,902",
+            "128"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Find the area bounded by the spiral r = ln \u03b8 on the interval \u03c0 <= \u03b8 <= 2\u03c0.",
+        "correct_answer": "3.743",
+        "other_choices": [
+            "2.405",
+            "2.931",
+            "4.81"
+        ],
+        "random_incorrects": [
+            "\u201333%",
+            "438",
+            "30",
+            "9"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "What is the smallest positive integer $n$ such that $\\frac{1}{n}$ is a terminating decimal and $n$ contains the digit 9?",
+        "correct_answer": "4096",
+        "other_choices": [
+            "32",
+            "64",
+            "256"
+        ],
+        "random_incorrects": [
+            "0.592",
+            "$24,200",
+            "5",
+            "40"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Suppose the graph of $y=f(x)$ includes the points $(1,5),$ $(2,3),$ and $(3,1)$. Based only on this information, there are two points that must be on the graph of $y=f(f(x))$. If we call those points $(a,b)$ and $(c,d),$ what is $ab+cd$?",
+        "correct_answer": "17",
+        "other_choices": [
+            "15",
+            "5",
+            "9"
+        ],
+        "random_incorrects": [
+            "98770",
+            "0.547",
+            "5+2\\sqrt{13}",
+            "(-\\infty,0)\\cup (0,\\infty)"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "In Morse code, each symbol is represented by a sequence of dashes and dots. How many distinct symbols can be represented using sequences of 1, 2, 3, or 4 total dots and/or dashes?",
+        "correct_answer": "30",
+        "other_choices": [
+            "3",
+            "4680",
+            "10"
+        ],
+        "random_incorrects": [
+            "320",
+            "5",
+            "\\frac{\\sqrt{3}}{12}",
+            "112875"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "For the equation: 3 x \u2212 4(x \u2212 2) + 6 x \u2212 8 = 0, find the value of x.",
+        "correct_answer": "0",
+        "other_choices": [
+            "\u22124",
+            "2",
+            "4"
+        ],
+        "random_incorrects": [
+            "(\u2013 2, 15)",
+            "70",
+            "252",
+            "37 inches"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Suppose that $a,b,$ and $c$ are positive integers satisfying $(a+b+c)^3 - a^3 - b^3 - c^3 = 150$. Find $a+b+c$.",
+        "correct_answer": "6",
+        "other_choices": [
+            "16",
+            "12",
+            "150"
+        ],
+        "random_incorrects": [
+            "-48",
+            "0.592",
+            "21",
+            "\\frac{9}{7}"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "A number $x$ factors as $107\\cdot109^5$, and $107$ and $109$ are primes. What is the exponent of $109$ in the prime factorization of $x^{11}$?",
+        "correct_answer": "55",
+        "other_choices": [
+            "9",
+            "21",
+            "11"
+        ],
+        "random_incorrects": [
+            "(-inf, -1) U (4, inf)",
+            "36",
+            "\\frac{15}{2}",
+            "\\frac{5}{4}"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Carlos Montado was born on Saturday, November 9, 2002. On what day of the week will Carlos be 706 days old? (Spell out the entire day of the week.)",
+        "correct_answer": "Friday",
+        "other_choices": [
+            "Thursday",
+            "Wednesday",
+            "Tuesday"
+        ],
+        "random_incorrects": [
+            "17",
+            "\\frac{1}{49}",
+            "3.82",
+            "-\\frac{49}{12}"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "How many numbers are in the list $25, 26, 27, \\ldots, 99, 100 ?$",
+        "correct_answer": "76",
+        "other_choices": [
+            "75",
+            "22",
+            "23"
+        ],
+        "random_incorrects": [
+            "55",
+            "37",
+            "6",
+            "13"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "How many three-digit positive integers are there?",
+        "correct_answer": "900",
+        "other_choices": [
+            "899",
+            "1000",
+            "999"
+        ],
+        "random_incorrects": [
+            "400",
+            "800,000 + 650 D",
+            "Devon",
+            "$24,200"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Find $b$ if $\\log_{b}343=-\\frac{3}{2}$.",
+        "correct_answer": "\\frac{1}{49}",
+        "other_choices": [
+            "3",
+            "\\frac{1}{7}",
+            "7"
+        ],
+        "random_incorrects": [
+            "37 inches",
+            "8.6",
+            "L <= M <= T <= R",
+            "40"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Positive integers $x$ and $y$ have a product of 56 and $x < y$. Seven times the reciprocal of the smaller integer plus 14 times the reciprocal of the larger integer equals 4. What is the value of $x$?",
+        "correct_answer": "2",
+        "other_choices": [
+            "13",
+            "14",
+            "1"
+        ],
+        "random_incorrects": [
+            "p+q-r",
+            "f (x) = 0 has three real solutions.",
+            "24",
+            "5200"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "If we express $3x^2 + x - 4$ in the form $a(x - h)^2 + k$, then what is $k$?",
+        "correct_answer": "-\\frac{49}{12}",
+        "other_choices": [
+            "-\\frac{7}{12}",
+            "-7",
+            "49"
+        ],
+        "random_incorrects": [
+            "2",
+            "3.82",
+            "112",
+            "\\frac{8}{45}"
+        ]
+    }
+]

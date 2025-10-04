@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Let x_1 = 1 and x_(n+1) = sqrt(3+2x_n) for all positive integers n. If it is assumed that {x_n} converges, then lim x_n =",
+        "correct_answer": "3",
+        "other_choices": [
+            "e",
+            "sqrt(5)",
+            "0"
+        ],
+        "random_incorrects": [
+            "Every solution is a scalar multiple of (-5, 1, 1, 0).",
+            "0, 1, and 2 only",
+            "9",
+            "III only"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Sofia and Tess will each randomly choose one of the 10 integers from 1 to 10. What is the probability that neither integer chosen will be the square of the other?",
+        "correct_answer": "0.95",
+        "other_choices": [
+            "0.64",
+            "0.72",
+            "0.81"
+        ],
+        "random_incorrects": [
+            "a^3 = e",
+            "20!/2^(10)",
+            "\u221216/(3\u03c0) cm/min",
+            "the open first quadrant"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Suppose A and B are n \u00d7 n matrices with real entries. Which of the follow are TRUE?\nI. The trace of A^2 is nonnegative.\nII. If A^2 = A, then the trace of A is nonnegative.\nIII. The trace of AB is the product of the traces of A and B.",
+        "correct_answer": "II only",
+        "other_choices": [
+            "III only",
+            "I and II only",
+            "II and III only"
+        ],
+        "random_incorrects": [
+            "The set of all functions from R to {0, 1}",
+            "f has all of its relative extrema on the line x = y.",
+            "Every solution is a scalar multiple of (-5, 1, 1, 0).",
+            "|x + y| = |x| + |y|"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Let V be the real vector space of all real 2 x 3 matrices, and let W be the real vector space of all real 4 x 1 column vectors. If T is a linear transformation from V onto W, what is the dimension of the subspace kernel of T?",
+        "correct_answer": "2",
+        "other_choices": [
+            "3",
+            "4",
+            "5"
+        ],
+        "random_incorrects": [
+            "9",
+            "the open first quadrant",
+            "The ring of continuous real-valued functions on [0, 1]",
+            "f(log c)"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "What is the minimum value of the expression x + 4z as a function defined on R^3, subject to the constraint x^2 + y^2 + z^2 <= 2?",
+        "correct_answer": "-sqrt(34)",
+        "other_choices": [
+            "0",
+            "-2",
+            "-sqrt(35)"
+        ],
+        "random_incorrects": [
+            "y = 2x + 1",
+            "False, False",
+            "One",
+            "20!/2^(10)"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "The shortest distance from the curve xy = 8 to the origin is",
+        "correct_answer": "4",
+        "other_choices": [
+            "8",
+            "16",
+            "2sqrt(2)"
+        ],
+        "random_incorrects": [
+            "1/4",
+            "6",
+            "30",
+            "If A is closed, then A = R."
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Statement 1 | If A is connected, the closure of A must be connected. Statement 2 | Every continuous function f : (0, 1) \u2192 (0, 1) has a fixed point.",
+        "correct_answer": "True, False",
+        "other_choices": [
+            "True, True",
+            "False, True",
+            "False, False"
+        ],
+        "random_incorrects": [
+            "5",
+            "1/4",
+            "The set of all functions from R to {0, 1}",
+            "-1"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "A group G in which (ab)^2 = a^2b^2 for all a, b in G is necessarily",
+        "correct_answer": "abelian",
+        "other_choices": [
+            "finite",
+            "cyclic",
+            "of order two"
+        ],
+        "random_incorrects": [
+            "1/4",
+            "31",
+            "True, True",
+            "y = 2x + 1"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Statement 1 |  Suppose \u2211|a_i| diverges and \u2211 a_i = 2. There is a rearrangement a_i_k of the terms such that \u2211 a_i_k = 4. Statement 2 | There exists metric spaces X and Y with X closed and bounded and a continuous mapping f : X \u2192 Y such that f(X) is NOT \u201cclosed and bounded\u201d.",
+        "correct_answer": "True, True",
+        "other_choices": [
+            "True, False",
+            "False, True",
+            "False, False"
+        ],
+        "random_incorrects": [
+            "6",
+            "For 3, 5, 7, and 11 only",
+            "pi",
+            "25%"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "The region bounded by the x-axis and the function f(x) = x/(1 + x^3) is rotated about the x-axis. What is the volume of the solid generated?",
+        "correct_answer": "\u03c0/3",
+        "other_choices": [
+            "\u03c0/4",
+            "\u03c0",
+            "2\u03c0"
+        ],
+        "random_incorrects": [
+            "The ring of continuous real-valued functions on [0, 1]",
+            "I and II only",
+            "4",
+            "(S, +, x) has no identity under multiplication modulo 10."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Suppose P is the set of polynomials with coefficients in Z_5 and degree less than or equal to 7. If the operator D sends p(x) in P to its derivative p\u2032(x), what are the dimensions of the null space n and range r of D?",
+        "correct_answer": "n = 2 and r = 6",
+        "other_choices": [
+            "n = 1 and r = 6",
+            "n = 1 and r = 7",
+            "n = 2 and r = 5"
+        ],
+        "random_incorrects": [
+            "III only",
+            "The set of all functions from R to {0, 1}",
+            "II only",
+            "15/64"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Up to isomorphism, how many additive abelian groups G of order 16 have the property that x + x + x + x = 0 for each x in G ?",
+        "correct_answer": "3",
+        "other_choices": [
+            "0",
+            "1",
+            "2"
+        ],
+        "random_incorrects": [
+            "local maximum at P and a saddle point at Q",
+            "2/3",
+            "\u221216/(3\u03c0) cm/min",
+            "pi"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "How many real roots does the polynomial 2x^5 + 8x - 7 have?",
+        "correct_answer": "One",
+        "other_choices": [
+            NaN,
+            "Two",
+            "Three"
+        ],
+        "random_incorrects": [
+            "None of the above.",
+            "abelian",
+            "30",
+            "x^2/8"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "What is the area of an equilateral triangle whose inscribed circle has radius 2?",
+        "correct_answer": "12*sqrt(3)",
+        "other_choices": [
+            "12",
+            "16",
+            "16*sqrt(3)"
+        ],
+        "random_incorrects": [
+            "1, 2, or 3",
+            "5",
+            "0.95",
+            "Every solution is a scalar multiple of (-5, 1, 1, 0)."
+        ]
+    },
+    {
+        "id": 14,
+        "question": "If U and V are 3-dimensional subspaces of R^5, what are the possible dimensions of U \u2229 V?",
+        "correct_answer": "1, 2, or 3",
+        "other_choices": [
+            "0",
+            "1",
+            "0 or 1"
+        ],
+        "random_incorrects": [
+            "(x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + y^2)",
+            "connected",
+            "k = 1 and n = 0",
+            "f(log c)"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Let y = f(x) be a solution of the differential equation x dy + (y - xe^x) dx = 0 such that y = 0 when x = 1. What is the value of f(2)?",
+        "correct_answer": "e^2/2",
+        "other_choices": [
+            "1/(2e)",
+            "1/e",
+            "2e"
+        ],
+        "random_incorrects": [
+            "I and II only",
+            "8",
+            "I, II, and III",
+            "(x^2 + y^2 + z^2 + 8)^2 = 36(x^2 + y^2)"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "If a real number x is chosen at random in the interval [0, 3] and a real number y is chosen at random in the interval [0, 4], what is the probability that x < y?",
+        "correct_answer": "5/8",
+        "other_choices": [
+            "1/2",
+            "7/12",
+            "2/3"
+        ],
+        "random_incorrects": [
+            "2/3",
+            "y = 2x + 1",
+            "Every solution is a scalar multiple of (-5, 1, 1, 0).",
+            "4*sqrt(2)"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "It takes Kate k days to write a GRE math practice test. It takes John j days to write a GRE math practice test. If Kate and John work on a practice test in alternating 2-day shifts, it takes them 10 days when Kate starts and 10.5 days when John starts. How long would it take the two to complete a practice test if Kate and John worked simultaneously?",
+        "correct_answer": "36/7 days",
+        "other_choices": [
+            "9/2 days",
+            "5 days",
+            "41/8 days"
+        ],
+        "random_incorrects": [
+            "None of the above.",
+            "abelian",
+            "a point",
+            "Every compact space is complete"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "If f is a linear transformation from the plane to the real numbers and if f(1, 1) = 1 and f(-1, 0) = 2, then f(3, 5) =",
+        "correct_answer": "9",
+        "other_choices": [
+            "8",
+            "0",
+            "-5"
+        ],
+        "random_incorrects": [
+            "S(n) is not true for any n <= n0",
+            "True, True",
+            "8",
+            "The nonzero integers under multiplication"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "The region bounded by the curves y = x and y = x^2 in the first quadrant of the xy-plane is rotated about the y-axis. The volume of the resulting solid of revolution is",
+        "correct_answer": "\u03c0/6",
+        "other_choices": [
+            "\u03c0/12",
+            "\u03c0/3",
+            "2\u03c0/3"
+        ],
+        "random_incorrects": [
+            "True, False",
+            "30",
+            "2",
+            "k = 1 and n = 0"
+        ]
+    }
+]

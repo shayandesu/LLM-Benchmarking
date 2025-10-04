@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "A problem in comparing older adults' memory for recent events and events that happened a long time ago is that recent events",
+        "correct_answer": "Can be verified while older events often cannot",
+        "other_choices": [
+            "May be very well rehearsed",
+            "Are far more meaningful",
+            "Have no denominator to help in computing an average"
+        ],
+        "random_incorrects": [
+            "Aerobic exercise",
+            "Are 100 or more years old",
+            "Dementia",
+            "Medicaid"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "When your sister Patricia was feeling depressed, you comforted her and reminisced about happier times. You provided which type of social support?",
+        "correct_answer": "Emotional",
+        "other_choices": [
+            "Instrumental",
+            "Informational",
+            "Friendly"
+        ],
+        "random_incorrects": [
+            "All of these questions",
+            "Personal concerns",
+            "Having no emotional support",
+            "They change a little"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "With respect to job training, younger workers",
+        "correct_answer": "Receive more opportunities than older workers",
+        "other_choices": [
+            "Perform better on the job than trained older workers",
+            "Always learn faster than older workers",
+            "Prefer to have classes by themselves"
+        ],
+        "random_incorrects": [
+            "Immunization",
+            "Agreeableness",
+            "Time seems to speed up when you grow older",
+            "To do something in the future"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Within the United States, which location has the longest life expectancy?",
+        "correct_answer": "Hawaii",
+        "other_choices": [
+            "California",
+            "Florida",
+            "Alaska"
+        ],
+        "random_incorrects": [
+            "Have learned to cope with loss",
+            "They learn about memory and aging and learn some techniques",
+            "Good genes",
+            "Has been increasing"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "People with which of the following forms of control are least likely to have accessibility problems where they live?",
+        "correct_answer": "Internal",
+        "other_choices": [
+            "External",
+            "Primary",
+            "Total"
+        ],
+        "random_incorrects": [
+            "Erikson",
+            "Activities of Daily Living",
+            "Receive more opportunities than older workers",
+            "Dependent"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "High levels of social support are strongly associated with",
+        "correct_answer": "Longevity",
+        "other_choices": [
+            "Internal control",
+            "Culture",
+            "Education"
+        ],
+        "random_incorrects": [
+            "A smaller proportion of older women report dreams about sex",
+            "Face them so they can watch your lips",
+            "Does personality change with age?",
+            "Prevalence"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Financial adjustment to retirement has been most difficult for",
+        "correct_answer": "Single women",
+        "other_choices": [
+            "Married couples",
+            "Single men",
+            "Older adults"
+        ],
+        "random_incorrects": [
+            "Differences in weight",
+            "One can make funeral and estate plans with the loved one",
+            "Attempt to explain findings and guide future research",
+            "Our own interpretation"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Theories",
+        "correct_answer": "Attempt to explain findings and guide future research",
+        "other_choices": [
+            "Are not very important in aging research",
+            "Have never been adequately tested",
+            "Have been around for a long time but have only recently been tested"
+        ],
+        "random_incorrects": [
+            "Dementia",
+            "Fire fighters",
+            "Viasterol",
+            "Daily activities like walking, gesturing, and even fidgeting"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "The largest proportion of older adults living alone reside in",
+        "correct_answer": "Washington, DC",
+        "other_choices": [
+            "Hawaii",
+            "Florida",
+            "California"
+        ],
+        "random_incorrects": [
+            "Women who have more children tend to live longer",
+            "Are young survivors",
+            "Receive more opportunities than older workers",
+            "Less than 50%"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "In which country do most individuals choose to be cremated?",
+        "correct_answer": "Japan",
+        "other_choices": [
+            "U. S. A.",
+            "Kenya",
+            "Mexico"
+        ],
+        "random_incorrects": [
+            "Restore normal circadian rhythm",
+            "Blood vessels",
+            "They learn about memory and aging and learn some techniques",
+            "Free radicals and sunlight"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "In this chapter's Senior View, Tolly Kleckley told us that personality",
+        "correct_answer": "Pretty much stays the same",
+        "other_choices": [
+            "Changes a lot past age 50",
+            "Doesn't change past age 50",
+            "Changes more for women than for men"
+        ],
+        "random_incorrects": [
+            "Education about older adults",
+            "Hawaii",
+            "Negative stereotypes about older memory",
+            "Keep blood vessels from stiffening"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Information coming into our cognitive system is thought to first enter a",
+        "correct_answer": "Sensory memory",
+        "other_choices": [
+            "Perceptual processor",
+            "Working memory",
+            "Meta-memory"
+        ],
+        "random_incorrects": [
+            "Patient Self-Determination Act",
+            "The Eden Alternative",
+            "Medicaid",
+            "Stress and loss of social support"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Those who survive the loss of another are called the",
+        "correct_answer": "Bereaved",
+        "other_choices": [
+            "Survivors",
+            "Grieving",
+            "Family and friends"
+        ],
+        "random_incorrects": [
+            "The brain",
+            "Perceived as support",
+            "Clogged blood vessels",
+            "Determining what first causes the senescence in the immune system"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Grandparents with grandchildren in college report feeling especially loved when such grandchildren",
+        "correct_answer": "Pay a surprise visit and ask for advice",
+        "other_choices": [
+            "Ask about their satisfaction with life and offer to help",
+            "Visit during the holidays and bring gifts",
+            "Invite the grandparents over to their place and cook a good meal"
+        ],
+        "random_incorrects": [
+            "Osteoblasts",
+            "Continuity",
+            "Health insurance",
+            "Restore normal circadian rhythm"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "The different components of memory should be thought of as",
+        "correct_answer": "Working as a system",
+        "other_choices": [
+            "Being very independent",
+            "Working one at a time",
+            "Taking turns"
+        ],
+        "random_incorrects": [
+            "Practice regular aerobic exercise",
+            "Lower levels of negative emotions",
+            "Life span",
+            "Determining what first causes the senescence in the immune system"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Mabel Davis, in this chapter's Senior View, would agree with which of the following?",
+        "correct_answer": "Time seems to speed up when you grow older",
+        "other_choices": [
+            "Exercise keeps your mind sharp",
+            "Women are tougher than men",
+            "Glasses and hearing aids should be avoided"
+        ],
+        "random_incorrects": [
+            "Men than women",
+            "Older adults smoke less than younger adults",
+            "Makes correct diagnoses difficult",
+            "Very frequent (more than 75%)"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Clifford and Lucia Pauling, in Senior View, told us that physical changes",
+        "correct_answer": "Take a long time",
+        "other_choices": [
+            "Are rapid and frightening",
+            "Can be offset by meditation",
+            "Should not be discussed in public"
+        ],
+        "random_incorrects": [
+            "Social support",
+            "Activities of Daily Living",
+            "One can make funeral and estate plans with the loved one",
+            "Interpret the answers you get from people"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "An example of a discontinuous change over the adult years is the change in",
+        "correct_answer": "Female hormone levels",
+        "other_choices": [
+            "Personality",
+            "Working memory",
+            "Male sexuality"
+        ],
+        "random_incorrects": [
+            "About 25%",
+            "More than 50%",
+            "A white woman",
+            "There are many more memories to search through to find the one that is sought"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Morbidity refers to",
+        "correct_answer": "Increased disability and declining health",
+        "other_choices": [
+            "Death",
+            "Social and emotional isolation",
+            "A period of intense personal loss"
+        ],
+        "random_incorrects": [
+            "Smarthouse",
+            "Education about older adults",
+            "Have learned to cope with loss",
+            "Has been increasing"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "When older and younger workers have lost their jobs, older workers typically",
+        "correct_answer": "Take longer to find a new job",
+        "other_choices": [
+            "Find a job quicker because of their greater experience",
+            "Retire rather than search for a new job",
+            "Sue the company using the ADEA"
+        ],
+        "random_incorrects": [
+            "Living will",
+            "Clogged blood vessels",
+            "A generation of people who lived through major events",
+            "Determined genetically"
+        ]
+    }
+]

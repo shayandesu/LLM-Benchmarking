@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": " Which of the following is the rate at which a market adopts an innovation?",
+        "correct_answer": "Process of diffusion.",
+        "other_choices": [
+            "Process of differentiation.",
+            "Adoption process.",
+            "Adoption lifecycle."
+        ],
+        "random_incorrects": [
+            "Lead generation.",
+            "Question marks.",
+            "The size of the agency.",
+            "Vertical conflict."
+        ]
+    },
+    {
+        "id": 1,
+        "question": " During the __________ stage of the adoption process, the innovation is tried for the first time. Sales promotions are often used as samples to allow individuals to test the product without any undue risk. Individuals accept or reject an innovation on the basis of their experience of the trial.",
+        "correct_answer": "Implementation.",
+        "other_choices": [
+            "Knowledge.",
+            "Persuasion.",
+            "Decision."
+        ],
+        "random_incorrects": [
+            "societal marketing.",
+            "Shopping product.",
+            "Use of an undifferentiated one-size-fits-all marketing strategy.",
+            "Firmographics."
+        ]
+    },
+    {
+        "id": 2,
+        "question": " An organization can offer standard products at acceptable levels of quality, yet still generate above-average profit margin by adopting _____________",
+        "correct_answer": "Cost leadership.",
+        "other_choices": [
+            "Differentiation.",
+            "Focus strategy.",
+            "Market follower strategy."
+        ],
+        "random_incorrects": [
+            "Eco-branding.",
+            "Distribution channel.",
+            "Price minimizer' purchasing.",
+            "Secondary research."
+        ]
+    },
+    {
+        "id": 3,
+        "question": "This level of branding can be seen when a customer attaches a name, term, or other feature that enables them to identify one seller's good or service as distinct from those of other sellers. This branding is known as:",
+        "correct_answer": "Customer branding.",
+        "other_choices": [
+            "Corporate brand.",
+            "Family branding.",
+            "International brand."
+        ],
+        "random_incorrects": [
+            "Opinion leaders.",
+            "societal marketing.",
+            "Threat from government.",
+            "Adoption."
+        ]
+    },
+    {
+        "id": 4,
+        "question": "These are stores designed to kill off the competition and are characterized by narrow but very deep product assortment, low prices, and few to moderate customer services:",
+        "correct_answer": "Category-killer stores.",
+        "other_choices": [
+            "Speciality stores.",
+            "Limited line retailers.",
+            "Superstores."
+        ],
+        "random_incorrects": [
+            "GAP 2-the gap between management perception and service-quality specification.",
+            "Disclosure.",
+            "a bounce-back coupon",
+            "Place utility."
+        ]
+    },
+    {
+        "id": 5,
+        "question": "Which of the following types of advertising is being used when a retail store agrees to share advertising costs for a consumer product with the national distributor of the product?",
+        "correct_answer": "Cooperative advertising",
+        "other_choices": [
+            "Trade advertising",
+            "Industrial advertising",
+            "National advertising"
+        ],
+        "random_incorrects": [
+            "A blending of four strategic elements to satisfy specific target markets.",
+            "cold canvassing",
+            "Value.",
+            "Co-creation experience."
+        ]
+    },
+    {
+        "id": 6,
+        "question": "In marketing terms, ___________ refers to what we get for what we pay:",
+        "correct_answer": "Value.",
+        "other_choices": [
+            "Revenue.",
+            "Cost.",
+            "Product."
+        ],
+        "random_incorrects": [
+            "Vertical conflict.",
+            "Strengths, weaknesses, opportunities, threats.",
+            "Reduced perceived risk.",
+            "Winner's curse."
+        ]
+    },
+    {
+        "id": 7,
+        "question": " McDonald's and KFC are good examples of:",
+        "correct_answer": "Franchising.",
+        "other_choices": [
+            "Distributors.",
+            "Merchant.",
+            "Retailers."
+        ],
+        "random_incorrects": [
+            "Behavioural dimension.",
+            "Marketing channels.",
+            "Critical marketing analysis",
+            "Internet advertising."
+        ]
+    },
+    {
+        "id": 8,
+        "question": " A key benefit of the STP process is:",
+        "correct_answer": "All of the above.",
+        "other_choices": [
+            "More effective and efficient matching of company resources to targeted market segments promising the greatest ROMI.",
+            "Enhancing a company's competitive position by providing direction and focus for marketing strategies.",
+            "Examining and identifying growth opportunities in the market through the identification of new customers, growth segments, or new product uses."
+        ],
+        "random_incorrects": [
+            "Franchising.",
+            "Desk research.",
+            "Learning.",
+            "Print."
+        ]
+    },
+    {
+        "id": 9,
+        "question": " To make sense of the external environment, the well-known acronym, PESTLE is used. PESTLE stands for _____________",
+        "correct_answer": "The political, economic, social, technological, legal, and ecological environments.",
+        "other_choices": [
+            "The political, economics, substitute, technological, legal, and ecological environments.",
+            "The political, economic, social, treat, legal, and ecological environments.",
+            "The purchasing, economics, social, technological, legal, and ecological environments."
+        ],
+        "random_incorrects": [
+            "societal marketing.",
+            "Quantitative.",
+            "Implementation.",
+            "The impacts of corporations limit to only simple marketplace transactions."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Which of the following types of tests is designed primarily to help predict how successful a person is likely to be in learning new skills?",
+        "correct_answer": "Aptitude",
+        "other_choices": [
+            "Achievement",
+            "Interest",
+            "Personality"
+        ],
+        "random_incorrects": [
+            "Storage warehouses.",
+            "Behavioural dimension.",
+            "Learning.",
+            "Is a broad concept that encompasses the satisfaction of consumer needs."
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Which of the following is not part of the external marketing environment?",
+        "correct_answer": "Product.",
+        "other_choices": [
+            "Political.",
+            "Legal.",
+            "Socio-cultural."
+        ],
+        "random_incorrects": [
+            "Price wars.",
+            "Ecological, equitable, and economic",
+            "Portfolio analysis.",
+            "Brand placement."
+        ]
+    },
+    {
+        "id": 12,
+        "question": "________________reflect a purchaser's high level of involvement in the purchase decision. There is high perceived risk in these decisions so consumers spend a great deal of time, care, and energy searching, formulating, and making the final decision.",
+        "correct_answer": "Durable goods.",
+        "other_choices": [
+            "Non-durable goods.",
+            "Convenience products.",
+            "Services."
+        ],
+        "random_incorrects": [
+            "Intangibility, perishability, variability, inseparability, and a lack of ownership.",
+            "Value.",
+            "Aesthetic realm.",
+            "A classification of residential neighbourhoods."
+        ]
+    },
+    {
+        "id": 13,
+        "question": "A form of marketing communications that uses the Internet for the purpose of advertising, aiming to increase website traffic and/or encourage product trial, purchase, and repeat purchase activity is called:",
+        "correct_answer": "Internet advertising.",
+        "other_choices": [
+            "Search marketing.",
+            "E-mail marketing.",
+            "Social web marketing."
+        ],
+        "random_incorrects": [
+            "strategy that focuses on non-price benefits",
+            "empathy",
+            "Self-actualization.",
+            "Franchising."
+        ]
+    },
+    {
+        "id": 14,
+        "question": " In the _________ stage in the adoption process, consumers become aware of the new proposition. They have little information and have yet to develop any particular attitudes towards the product. Indeed, at this stage consumers are not interested in finding out any more information.",
+        "correct_answer": "Knowledge",
+        "other_choices": [
+            "Persuasion",
+            "Confirmation",
+            "Implementation"
+        ],
+        "random_incorrects": [
+            "Face validity.",
+            "a philosophy that stresses customer value and satisfaction.",
+            "The market segment must have measurable purchasing power and size.",
+            "Paid inclusion."
+        ]
+    },
+    {
+        "id": 15,
+        "question": " Which of the following is a stage in the new product development process, undertaken when a new product is tested with a sample of customers, or is launched in a specified geographical area, to judge customers' reactions prior to a national launch?",
+        "correct_answer": "Test marketing.",
+        "other_choices": [
+            "Focused marketing.",
+            "Live marketing.",
+            "Generic marketing."
+        ],
+        "random_incorrects": [
+            "Stratified sample.",
+            "Place utility.",
+            "Demand-oriented approach.",
+            "Time utility."
+        ]
+    },
+    {
+        "id": 16,
+        "question": " If an advertisement shows the interior of a train with comfortable seats and plenty of space yet a customer boards a train only to find a lack of space and hard seating. This is an example of:",
+        "correct_answer": "GAP 4-the gap between service delivery and external communications.",
+        "other_choices": [
+            "GAP 2-the gap between management perception and service-quality specification",
+            "GAP1-the gap between the customer's expectations and management perception.",
+            "GAP 3-the gap between service-quality specifications and service delivery."
+        ],
+        "random_incorrects": [
+            "Perishability.",
+            "Brand imagery.",
+            "GAP 2-the gap between management perception and service-quality specification.",
+            "Stratified sample."
+        ]
+    },
+    {
+        "id": 17,
+        "question": "These are costs which do not vary according to the number of units of product made or service sold:",
+        "correct_answer": "Fixed costs.",
+        "other_choices": [
+            "Moving assets.",
+            "Working capital.",
+            "Fixed capital."
+        ],
+        "random_incorrects": [
+            "Negotiated price",
+            "Basing the price on the full cost of production plus the required profit",
+            "AIDA.",
+            "Intangibility, perishability, variability, inseparability, and a lack of ownership."
+        ]
+    },
+    {
+        "id": 18,
+        "question": " In conducting international market research, there are three types of equivalence. Which of the following is NOT one of the equivalences?",
+        "correct_answer": "Market equivalence.",
+        "other_choices": [
+            "Conceptual equivalence.",
+            "Functional equivalence.",
+            "Translation equivalence."
+        ],
+        "random_incorrects": [
+            "Search engine optimization.",
+            "Cognitive.",
+            "Socio-cultural environment.",
+            "Place or distribution activities."
+        ]
+    },
+    {
+        "id": 19,
+        "question": " The process of outsourcing a task or group of tasks to a generally large group of people is known as:",
+        "correct_answer": "Crowdsourcing.",
+        "other_choices": [
+            "Social media marketing.",
+            "Internet advertising.",
+            "E-marketing."
+        ],
+        "random_incorrects": [
+            "Personal selling.",
+            "Data collected for the first time specifically for a marketing research study.",
+            "Critical marketing analysis",
+            "Corporate brands."
+        ]
+    }
+]

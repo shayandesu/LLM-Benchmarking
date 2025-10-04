@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Like most rationalists, Plato defines knowledge as justified true belief.  In terms of this definition, we might be able to claim to know something as true which might actually be false, but it is impossible for us really to know something that is false.  Why?",
+        "correct_answer": "Because to know something that is false is to know no real thing, nothing (i.e., not to know at all).",
+        "other_choices": [
+            "Because what we know as true is ultimately based on what we claim to know as true.",
+            "Because we cannot give a justification or reason for believing in something that is false.",
+            "Because in contrast to our knowledge of the unchanging Forms, beliefs about particular objects can change."
+        ],
+        "random_incorrects": [
+            "tends to be right, although this might be outweighed by other considerations.",
+            "almost as effectively as we could get it to our close neighbors.",
+            "war",
+            "happiness."
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Da Vinci's Mona Lisa is_____.",
+        "correct_answer": "representational",
+        "other_choices": [
+            "abstract",
+            "obscure",
+            "nonrepresentational"
+        ],
+        "random_incorrects": [
+            "how \u201cgood\u201d is to be defined.",
+            "partially learned and culturally variant.",
+            "the soul",
+            "could possibly be deceiving him"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Feinberg claims that the story about Abraham Lincoln:",
+        "correct_answer": "provides some evidence against psychological egoism.",
+        "other_choices": [
+            "provides some evidence for psychological egoism.",
+            "provides no evidence for or against psychological egoism.",
+            "actually involves a confusion between ethical egoism and psychological egoism."
+        ],
+        "random_incorrects": [
+            "substance dualism",
+            "virtue and vice.",
+            "a mind",
+            "existence precedes essence"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "A prominent view is that an object has aesthetic value if it _____.",
+        "correct_answer": "serves some important function",
+        "other_choices": [
+            "cannot be defined",
+            "has no utility",
+            "has no meaning"
+        ],
+        "random_incorrects": [
+            "a parent.",
+            "doing so would be too risky.",
+            "both a and b.",
+            "purely physical and natural"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "According to Socrates, it is important that we discover what makes a particular action (e.g., a merciful or just act) the kind of action that it is, because without such knowledge:",
+        "correct_answer": "we can refer only to how people characterize actions without knowing why such actions should be characterized that way.",
+        "other_choices": [
+            "no one in society will ever do any action that really is merciful or just, only those actions that they think are merciful or just.",
+            "the primary purpose of human existence--which is to think and to know--is replaced by a focus on morality (acting and doing).",
+            "there would be no way to distinguish one kind of action (e.g., a merciful action) from another kind of action (e.g., a just action)."
+        ],
+        "random_incorrects": [
+            "are nonempirical in character.",
+            "you desire it.",
+            "not essential to our existence",
+            "how anyone can recognize the correct answer to a question without already knowing the answer."
+        ]
+    },
+    {
+        "id": 5,
+        "question": "For Socrates, an unexamined life is a tragedy because it results in grievous harm to _____.",
+        "correct_answer": "the soul",
+        "other_choices": [
+            "the state",
+            "the justice system",
+            "the body"
+        ],
+        "random_incorrects": [
+            "fanatics.",
+            "there is no one distinguishing feature that identifies an issue as philosophic, only an overlapping of issues roughly associated with one another.",
+            "synthetic and a priori.",
+            "undisturbed."
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Aristotle says  that what makes things be what they are--their essence--does not exist apart from individ-uals that exist in the world.  So if all the members of a species were destroyed, then their essence or form:",
+        "correct_answer": "would likewise be destroyed.",
+        "other_choices": [
+            "would be destroyed only if there were no one around to remember the species.",
+            "would continue existing (as with Plato's Forms) in some other realm of being.",
+            "would not be destroyed because there was no essence or form originally to be destroyed; there are only individuals, not universal essences or natures of things."
+        ],
+        "random_incorrects": [
+            "dreaming",
+            "natural laws.",
+            "intrinsic value.",
+            "a good will"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Hare claims that once two people agree on the meaning of the term \u201cought\u201d:",
+        "correct_answer": "none of the above.",
+        "other_choices": [
+            "they will share all the same moral opinions.",
+            "they will disagree morally only if they disagree about the facts of the case.",
+            "they will disagree morally only if they have different inclinations."
+        ],
+        "random_incorrects": [
+            "Legality",
+            "produce a good will.",
+            "the advantage of the stronger.",
+            "confused epistemological theories."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Nussbaum claims that our modern debates about homosexuality:",
+        "correct_answer": "none of the above.",
+        "other_choices": [
+            "are continuations of the very same debate about sexual activity that went on in the Greek world.",
+            "are interminable because there is no objective answer as to whether homosexuality is immoral.",
+            "are carried out in a manner that is not virtuous."
+        ],
+        "random_incorrects": [
+            "influence the interests of others.",
+            "what is considered complete happiness",
+            "virtue is in our power, and so is vice.",
+            "there is no one distinguishing feature that identifies an issue as philosophic, only an overlapping of issues roughly associated with one another."
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Of the two versions of the principle that Singer considers:",
+        "correct_answer": "he considers the stronger version to be correct.",
+        "other_choices": [
+            "he considers the weaker version to be correct.",
+            "he ends up rejecting them both.",
+            "he claims that they are equivalent."
+        ],
+        "random_incorrects": [
+            "a parent.",
+            "all a part of one body.",
+            "universalizability.",
+            "rational part."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Cicero claims that it is sometimes permissible to:",
+        "correct_answer": "break one\u2019s promises.",
+        "other_choices": [
+            "commit acts of injustice.",
+            "steal.",
+            "none of the above."
+        ],
+        "random_incorrects": [
+            "cool and disengaged.",
+            "good, even taken separately.",
+            "its expected consequences.",
+            "do that which is good and not to approve of it."
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Epictetus claims that if the wife and children of a virtuous man were to die, he should feel:",
+        "correct_answer": "undisturbed.",
+        "other_choices": [
+            "righteous indignation.",
+            "moderate grief.",
+            "envy of those who still have their loved ones."
+        ],
+        "random_incorrects": [
+            "all might be successful, but at a price.",
+            "freedom of the will.",
+            "happiness.",
+            "must applied to everyone alike in the absence of morally relevant differences."
+        ]
+    },
+    {
+        "id": 12,
+        "question": "According to Sartre, if God does not exist, _____.",
+        "correct_answer": "anything is permissible",
+        "other_choices": [
+            "moral values must come from nature",
+            "moral values still exist",
+            "man does not exist"
+        ],
+        "random_incorrects": [
+            "the self is threatened with dissolution by the absorption of its acts into the class of events.",
+            "only after careful reflection on the consequences of our actions.",
+            "what is due to factors beyond their control.",
+            "Anything goes"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Kant says that when trying to decide whether an action is morally permissible, we must ask if we can consistently will that the maxim of our action should become _____.",
+        "correct_answer": "a universal law",
+        "other_choices": [
+            "a rule for maximizing happiness",
+            "a contingent law",
+            "a rule of thumb"
+        ],
+        "random_incorrects": [
+            "in the state of nature the enjoyment of his freedom is very uncertain and vulnerable",
+            "logic",
+            "deliberate with us.",
+            "you could not consistently will that everyone should make lying promises"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "According to Plato, we can attain knowledge only by seeing beyond this world of particular, changing objects to the true essences or Forms in terms of which things in this world are intelligible.  For example, we know what triangularity is not from comparing sensible triangles but by thinking of the ideal of triangularity in terms of which these sensible figures are recognized as triangles.  From this Plato concludes that all knowledge (as opposed to opinion) is innate, because:",
+        "correct_answer": "our knowledge of the world is not really of the sensible world itself but of the world grasped mathematically and ideally.",
+        "other_choices": [
+            "from the moment we are born we know what things are in the world in terms of ideas that we get through our senses.",
+            "since we are born with senses (that is, our senses are innate), we can know things about the sensible world with certainty as long as we rely on the senses alone.",
+            "since our absolutely certain knowledge of things cannot be based on the changing things in sensible experience, it must merely be triggered by sensible experience."
+        ],
+        "random_incorrects": [
+            "greater and grander",
+            "confused epistemological theories.",
+            "war of every man against every man.",
+            "how \u201cgood\u201d is to be defined."
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Epictetus claims that things within our power are __________ and things not in our power are __________.",
+        "correct_answer": "free and unhindered; servile and subject to hindrance",
+        "other_choices": [
+            "free and unhindered; free and unhindered",
+            "servile and subject to hindrance; free and unhindered",
+            "servile and subject to hindrance; servile and subject to hindrance"
+        ],
+        "random_incorrects": [
+            "satisfy our desire for fairness.",
+            "meaning",
+            "there are many other things that are also holy.",
+            "the self is threatened with dissolution by the absorption of its acts into the class of events."
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Wolf argues that the unattractiveness of the moral saint:",
+        "correct_answer": "neither a nor b.",
+        "other_choices": [
+            "gives us reason to abandon utilitarianism.",
+            "gives us reason to abandon Kantianism.",
+            "both a and b."
+        ],
+        "random_incorrects": [
+            "all voluntary behavior.",
+            "must be for the good of human beings.",
+            "satisfy our desire for fairness.",
+            "ad hominem."
+        ]
+    },
+    {
+        "id": 17,
+        "question": "How many categories of ethical principles do Diener and Crandell refer to?",
+        "correct_answer": "Four: harm to participants; lack of informed consent; invasion of privacy; involvement of deception",
+        "other_choices": [
+            "Three: harm to students; lack of informed consent; invasion of privacy on social media.",
+            "Two: ethical and unethical",
+            "Two: right and wrong"
+        ],
+        "random_incorrects": [
+            "in one\u2019s actual institutional setting.",
+            "representational",
+            "can be compared, but only roughly.",
+            "doing so would be too risky."
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Baier argues that moral rules:",
+        "correct_answer": "must applied to everyone alike in the absence of morally relevant differences.",
+        "other_choices": [
+            "always must be applied to everyone alike.",
+            "only apply to some members of a group.",
+            "are the same in every society."
+        ],
+        "random_incorrects": [
+            "disagreement in interest.",
+            "shows purposefulness",
+            "what beliefs mean and whether people with different beliefs are justified in having them.",
+            "produce a good will."
+        ]
+    },
+    {
+        "id": 19,
+        "question": " Plato indicates that the knowledge of pure reason is preferable to conceptual understanding, because knowing that something is a certain kind of thing is not as good as knowing:",
+        "correct_answer": "the logos or rationale of the thing, that is, why it is the way it is.",
+        "other_choices": [
+            "how we come to learn what to call a thing in virtue of our own experiences.",
+            "why we differ among ourselves about what we claim to know.",
+            "the difference between knowledge and opinion as outlined in Plato's divided line image."
+        ],
+        "random_incorrects": [
+            "the agreement of rational persons choosing the terms of their interaction.",
+            "justice.",
+            "undisturbed.",
+            "purely physical and natural"
+        ]
+    }
+]

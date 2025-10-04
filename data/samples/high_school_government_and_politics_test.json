@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "The line-item veto was found unconstitutional because",
+        "correct_answer": "it gave legislative powers to the president",
+        "other_choices": [
+            "it gave executive powers to the legislature",
+            "it gave legislative powers to the bureaucracy",
+            "it delegated too many powers to the states"
+        ],
+        "random_incorrects": [
+            "party activists, whose political participation is disproportionate to their numbers, tend to be very conservative",
+            "Voters have become more focused on individual candidates.",
+            "Companies that are not involved in a court case but wish to affect the outcome.",
+            "The Constitution should be interpreted in light of the intent of those who wrote it."
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Which of the following people would most likely be accused of influence peddling?",
+        "correct_answer": "An official who leaves the State Department to work as a paid consultant to foreign governments",
+        "other_choices": [
+            "A congressperson who retires to take a position teaching political science at a university",
+            "A former president who advises a current president on a particular foreign policy issue",
+            "A voter who researches the positions of all candidates in a race before choosing whom to support"
+        ],
+        "random_incorrects": [
+            "Appellate judges review decisions of lower courts.",
+            "The court helps set the public agenda by deciding which appeals to hear.",
+            "revenue bills must be initiated in the House of Representatives",
+            "Party leadership is dispersed among numerous officials at the national, state, and local levels."
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Federal judges are subject to which of the following disciplinary actions?",
+        "correct_answer": "Impeachment, conviction, and removal from office by Congress",
+        "other_choices": [
+            "Removal from office by the appointing president",
+            "Removal from office by the president-elect",
+            "Recall elections by citizens residing in the district over which the judge has jurisdiction"
+        ],
+        "random_incorrects": [
+            "A voter chooses the presidential nominee of one major party, but chooses congressional nominees of the other major party.",
+            "Typically, the general population is less ideological than the delegates.",
+            "A member of Congress inserts a provision into a bill to secure funding for a project in his or her district.",
+            "The two are generally autonomous, although federal courts may rule on the constitutionality of state court decisions."
+        ]
+    },
+    {
+        "id": 3,
+        "question": "All of the following contribute to lower voting rates among Americans in the 18-to-25 age bracket EXCEPT",
+        "correct_answer": "the fact that the minimum voting age in some states is 21",
+        "other_choices": [
+            "college attendance in a state other than one's home state",
+            "frequent relocation of one's primary residence",
+            "the remoteness of most political issues to the daily lives of young people"
+        ],
+        "random_incorrects": [
+            "Checks and balances",
+            "debate in the House is in most instances strictly regulated by the rules",
+            "oversight of executive branch agencies",
+            "It occurs every 10 years to reflect changes in population according to the census."
+        ]
+    },
+    {
+        "id": 4,
+        "question": "An inherent power of the president is the power to",
+        "correct_answer": "declare a state of emergency following a natural disaster",
+        "other_choices": [
+            "appoint a nominee for the U.S. Supreme Court",
+            "negotiate a treaty with another country",
+            "veto a bill passed by the U.S. Congress"
+        ],
+        "random_incorrects": [
+            "declare war",
+            "president",
+            "issues a writ of certiorari",
+            "Incumbents have a great advantage over challengers because they are better known and can raise campaign funds more easily."
+        ]
+    },
+    {
+        "id": 5,
+        "question": "The opinions of congressional committees often fail to accurately mirror public opinion because",
+        "correct_answer": "the membership of committees often overrepresents constituencies with the greatest stake in the committee's business",
+        "other_choices": [
+            "most committees are too small to include representatives of all popular opinions",
+            "the minority party controls nearly half of all committees",
+            "committee members often lose track of their constituents' priorities because of their frequent contact with special-interest lobbyists"
+        ],
+        "random_incorrects": [
+            "it gave legislative powers to the president",
+            "In many districts, these groups' constituents make up the majority of voters.",
+            "scheduling of votes and the conditions under which bills are debated and amended",
+            "declare war"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Given the structure of the electoral college system, presidential candidates tend to",
+        "correct_answer": "campaign more heavily in states with large populations",
+        "other_choices": [
+            "avoid battleground states and focus their campaigns on \"safe\" states",
+            "spend more television advertising money in the Plains States",
+            "campaign extensively in states that heavily favor one party over the other"
+        ],
+        "random_incorrects": [
+            "Fifty-one percent",
+            "representatives may use federal funds to publicize their achievements via direct mail to constituents",
+            "increases the control voters have over their elected officials",
+            "Checks and balances"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Of the following interest groups, which has created the largest number of political action committees (PACs) since the 1970s?",
+        "correct_answer": "For-profit business",
+        "other_choices": [
+            "Environmental activists",
+            "Labor unions",
+            "Religious institutions"
+        ],
+        "random_incorrects": [
+            "Failing to sign a bill after Congress has adjourned",
+            "Congressional oversight activities most often take place at the committee and subcommittee levels.",
+            "Giving tangible gifts to lawmakers",
+            "Congress passes legislation establishing a national speed limit."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Which of the following plays the most significant role in forming a child's political views?",
+        "correct_answer": "The child's family",
+        "other_choices": [
+            "The geographical area in which the child grows up",
+            "The media to which the child is exposed",
+            "The child's religion"
+        ],
+        "random_incorrects": [
+            "impose workplace safety standards",
+            "Failing to sign a bill after Congress has adjourned",
+            "concentrate their campaign efforts on \"battleground\" states",
+            "Under some circumstances, the death penalty may not violate the Eighth Amendment."
+        ]
+    },
+    {
+        "id": 9,
+        "question": "The Reorganization Plan 1 of 1939 and Executive Order 8248 allow the president to select the staff for the",
+        "correct_answer": "White House Office",
+        "other_choices": [
+            "Peace Corps",
+            "Senate Committee on Appropriations",
+            "Cabinet"
+        ],
+        "random_incorrects": [
+            "Congress must pay benefits to anyone who qualifies to receive them.",
+            "In many districts, these groups' constituents make up the majority of voters.",
+            "are appointed by presidents of the same political party",
+            "The results of electoral college voting tend to distort the winner's margin of victory, when compared with the popular vote for president."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "The Framers of the Constitution sought to insulate the Senate from public opinion by",
+        "correct_answer": "delegating the responsibility for electing senators to the state legislatures",
+        "other_choices": [
+            "restricting Senate membership to those who previously served in the House of Representatives",
+            "requiring all spending bills to originate in the House of Representatives",
+            "empowering the Senate to provide advice and consent to the executive branch"
+        ],
+        "random_incorrects": [
+            "Congress passes legislation establishing a national speed limit.",
+            "free speech",
+            "Pendleton Act of 1883",
+            "A reporter announces which candidate leads in a public opinion poll."
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Which of the following generally results when the Senate and House of Representatives pass different versions of the same bill?",
+        "correct_answer": "The two legislative bodies form a conference committee.",
+        "other_choices": [
+            "The president signs the version he prefers.",
+            "The bill goes back to each house's committee and restarts the legislative process.",
+            "All amendments to the bill are invalidated, and the original version of the bill is sent to the president to sign."
+        ],
+        "random_incorrects": [
+            "affirmative action programs",
+            "judicial activism",
+            "any registered voter may participate, regardless of party affiliation",
+            "The Civil Rights Act of 1964 hastened school desegregation by cutting off federal funds to discriminatory school systems."
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Which of the following presidential powers is shared with the Senate?",
+        "correct_answer": "Negotiating treaties",
+        "other_choices": [
+            "Deploying troops",
+            "Drafting appropriations bills",
+            "Forcing Congress into session"
+        ],
+        "random_incorrects": [
+            "They are tried in civil court.",
+            "impose workplace safety standards",
+            "a pardon grants a release from legal punishment while a reprieve postpones it",
+            "Only two major parties can successfully be supported."
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Which of the following is a significant difference between the Senate and the House of Representatives?",
+        "correct_answer": "The Senate allows unlimited debate, while the House does not.",
+        "other_choices": [
+            "Only the House has the power to issue subpoenas.",
+            "Only the Senate may introduce revenue bills.",
+            "States are equally represented in the House, while representation in the Senate is proportional to population."
+        ],
+        "random_incorrects": [
+            "The court helps set the public agenda by deciding which appeals to hear.",
+            "revenue bills must be initiated in the House of Representatives",
+            "They disintegrate when one or both of the major parties adopt the third party's goals.",
+            "Allowing states to decide how to meet federally mandated greenhouse gas emissions targets"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Which of the following best describes a block grant?",
+        "correct_answer": "Funds with few restrictions that are provided to state or local governments for general purpose use",
+        "other_choices": [
+            "Money provided to individuals to fund research projects",
+            "Funds distributed among states according to a set formula",
+            "Money that can only be used for a specific purpose"
+        ],
+        "random_incorrects": [
+            "determines both the rules of the House and conditions for legislative process",
+            "State and federal governments working on the same issue",
+            "president",
+            "party activists, whose political participation is disproportionate to their numbers, tend to be very conservative"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Which of the following statements is true of congressional incumbents who run for reelection?",
+        "correct_answer": "Incumbents have a great advantage over challengers because they are better known and can raise campaign funds more easily.",
+        "other_choices": [
+            "Incumbent senators are more likely to be reelected than are incumbent members of the House of Representatives.",
+            "Incumbents are prohibited by law from spending more on their reelection campaigns than their challengers spend.",
+            "Ever since the 1994 election, the majority of congressional incumbents have failed in their reelection attempts."
+        ],
+        "random_incorrects": [
+            "The results of electoral college voting tend to distort the winner's margin of victory, when compared with the popular vote for president.",
+            "the membership of committees often overrepresents constituencies with the greatest stake in the committee's business",
+            "each group is dependent on the other to perform its job effectively",
+            "violated the legislative process by which bills become laws"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Congress would be required to use the \"elastic clause\" of the Constitution to",
+        "correct_answer": "impose workplace safety standards",
+        "other_choices": [
+            "change citizenship requirements",
+            "increase tax rates",
+            "authorize the treasury to print money"
+        ],
+        "random_incorrects": [
+            "the franking privilege",
+            "determines both the rules of the House and conditions for legislative process",
+            "Funds with few restrictions that are provided to state or local governments for general purpose use",
+            "The candidate who wins the majority of votes in the House"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "The Supreme Court case Regents of University of California v. Bakke concerned which of the following issues?",
+        "correct_answer": "The use of racial quotas in public university admissions",
+        "other_choices": [
+            "The rights of students to protest on a publicly funded campus",
+            "In-class prayer at a publicly funded school",
+            "The rights of students to carry concealed weapons on campus"
+        ],
+        "random_incorrects": [
+            "refuses to hear the appeal",
+            "omission of a universal suffrage clause",
+            "economic issues",
+            "Fourteenth Amendment"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Which of the following statements about voting populations is most accurate?",
+        "correct_answer": "An individual with a graduate degree is more likely to vote than an individual who has only a high school diploma.",
+        "other_choices": [
+            "Individuals are less likely to vote in a closely contested race.",
+            "Voters are more likely to vote at age 18 than they are at age 65.",
+            "Affluent individuals are less likely to vote than impoverished individuals."
+        ],
+        "random_incorrects": [
+            "party activists, whose political participation is disproportionate to their numbers, tend to be very conservative",
+            "income equality",
+            "gerrymandering",
+            "White Southerners"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "The attorney general is the head of which of the following entities?",
+        "correct_answer": "The Department of Justice",
+        "other_choices": [
+            "The Senate Judiciary Committee",
+            "The Department of State",
+            "The Judge Advocate General's Corps"
+        ],
+        "random_incorrects": [
+            "the franking privilege",
+            "oversight of executive branch agencies",
+            "affirmative action programs",
+            "They raise money to influence federal, state, and local elections"
+        ]
+    }
+]

@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "What is the term for a process that enables an organisation to assess and demonstrate its social, economic, and environmental benefits and limitation?",
+        "correct_answer": "Social audit",
+        "other_choices": [
+            "Social plan",
+            "Social strategy",
+            "Social account"
+        ],
+        "random_incorrects": [
+            "Reward",
+            "Conflict can be resolved easily using face-to-face meetings.",
+            "Henry Mintzberg",
+            "Expectations"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "What is not an assumption underpinning the rational decision making model?",
+        "correct_answer": "Incomplete information",
+        "other_choices": [
+            "An agreed goal",
+            "A structured problem",
+            "High level of certainty regarding the environment"
+        ],
+        "random_incorrects": [
+            "Contingencies",
+            "Conflict can be resolved easily using face-to-face meetings.",
+            "Max Weber",
+            "Differentiation"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "What is the term used in Ansoff's matrix for increasing market share with existing products in existing markets?",
+        "correct_answer": "Market penetration",
+        "other_choices": [
+            "Product development",
+            "Diversification",
+            "Market development"
+        ],
+        "random_incorrects": [
+            "Two unequal partners become one after a buyout.",
+            "One best way to do a job",
+            "Someone who reports illegal or unethical acts",
+            "Limited knowledge and uncertainty"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "How does lateral communication in an organisation occur?",
+        "correct_answer": "Information passes between different departments and functions.",
+        "other_choices": [
+            "Information passes upwards.",
+            "Information passes downwards.",
+            "Information is a two-way process."
+        ],
+        "random_incorrects": [
+            "Strategic",
+            "Political, economic, social, technological",
+            "Work specialisation",
+            "Economic reward"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Functional structures help to create\u0085...",
+        "correct_answer": "specialisation",
+        "other_choices": [
+            "teamwork",
+            "project work groups",
+            "multi-skilled employees"
+        ],
+        "random_incorrects": [
+            "Assertive and sociable",
+            "Mission statement",
+            "Gouldner",
+            "Reward"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "In the 'five forces model', what is the type of competitive activity that exists between organisations?",
+        "correct_answer": "The level of rivalry",
+        "other_choices": [
+            "The potential for entry into the industry",
+            "The threat of substitute products",
+            "The power of customers"
+        ],
+        "random_incorrects": [
+            "Assertive and sociable",
+            "James Dyson",
+            "Role culture",
+            "Guiding, mentoring and motivating"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Which is not a recognised form of business continuity planning?",
+        "correct_answer": "Building planning",
+        "other_choices": [
+            "Contingency planning",
+            "Scenario planning",
+            "Financial planning"
+        ],
+        "random_incorrects": [
+            "Specific, measurable, achievable, rewarded and timely",
+            "Productivity",
+            "Economic reward",
+            "Globalisation"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Who was a major protagonist of utilitarianism?",
+        "correct_answer": "John Stuart Mill",
+        "other_choices": [
+            "Thomas Hobbes",
+            "Karl Marx",
+            "Adam Smith"
+        ],
+        "random_incorrects": [
+            "Retaining the status quo",
+            "Heuristics",
+            "Bill Clinton",
+            "Two unequal partners become one after a buyout."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "What is the definition of a scenario in scenario planning?",
+        "correct_answer": "An imagined sequence of future events",
+        "other_choices": [
+            "An unpredictable event",
+            "A planned for event",
+            "An unplanned for event"
+        ],
+        "random_incorrects": [
+            "Instinct",
+            "A formal process of planning to fill a role that will become vacant",
+            "The level of rivalry",
+            "Heuristics"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "To what time-frame do strategic plans relate?",
+        "correct_answer": "Long-term",
+        "other_choices": [
+            "Medium-term",
+            "Short-term",
+            "Unspecified time it takes to achieve an aim"
+        ],
+        "random_incorrects": [
+            "Ad hoc",
+            "Heuristics",
+            "Work schedule design",
+            "To limit workers' rights"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "What is the term for the set of behaviours and tasks that a member of the group is expected to perform because he or she is a member of the group?",
+        "correct_answer": "Group roles",
+        "other_choices": [
+            "Virtual teamwork",
+            "Synergy",
+            "Role making"
+        ],
+        "random_incorrects": [
+            "Bring together managers and workers to find improvements.",
+            "Strategy formulation",
+            "Mission statement",
+            "Elton Mayo"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Which of these does not form part of the key streams identified by March (1988) in decision making in highly ambiguous environments?",
+        "correct_answer": "Expectations",
+        "other_choices": [
+            "Choice opportunities",
+            "Problems",
+            "Solutions"
+        ],
+        "random_incorrects": [
+            "Political, economic, social, technological",
+            "Adam Smith",
+            "Democratic",
+            "Specific, measurable, achievable, rewarded and timely"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "What is a normative perspective?",
+        "correct_answer": "The way things should be.",
+        "other_choices": [
+            "The way things are.",
+            "The way things are going to be.",
+            "The way things were."
+        ],
+        "random_incorrects": [
+            "Fred Fiedler",
+            "One best way to do a job",
+            "To operate the organisation's status system.",
+            "Building planning"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "What is the term for the 'rule of thumb' type of bias in decision making?",
+        "correct_answer": "Heuristics",
+        "other_choices": [
+            "Framing bias",
+            "Hindsight bias",
+            "Over-confidence bias"
+        ],
+        "random_incorrects": [
+            "To limit workers' rights",
+            "Modes of behaviour that are acceptable to and shared by group members",
+            "Procurement",
+            "Expectancy"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "What is the guiding principle of scientific management?",
+        "correct_answer": "One best way to do a job",
+        "other_choices": [
+            "Experimentation",
+            "Fluid working relationships",
+            "Freedom of association"
+        ],
+        "random_incorrects": [
+            "Collaborative culture",
+            "Seebohm Rowntree",
+            "John Stuart Mill",
+            "Milton Friedman"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "What is the term for organisational development through a formally designed organisational structure?",
+        "correct_answer": "Mechanistic",
+        "other_choices": [
+            "Organic",
+            "Formal",
+            "Structured"
+        ],
+        "random_incorrects": [
+            "Guiding, mentoring and motivating",
+            "Democratic",
+            "A clearly defined and measurable outcome to be achieved over a specified timeframe",
+            "Market penetration"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "What is Frank Gilbreth`s work most noted for?",
+        "correct_answer": "Time and motion studies",
+        "other_choices": [
+            "Working conditions",
+            "Work psychology",
+            "Work as a social setting"
+        ],
+        "random_incorrects": [
+            "Bill Clinton",
+            "Pre-conceptions",
+            "Role culture",
+            "Procurement"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "What is the term for the action in which managers at an organisation analyse the current situation of their organisation and then develop plans to accomplish its mission and achieve its goals?",
+        "correct_answer": "Strategy formulation",
+        "other_choices": [
+            "Synergy planning",
+            "Functional planning",
+            "SWOT analysis"
+        ],
+        "random_incorrects": [
+            "The best outcome for the majority of people",
+            "Mission statement",
+            "Role culture",
+            "Procurement"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Of what is worker autonomy in decision making an example?",
+        "correct_answer": "Worker empowerment",
+        "other_choices": [
+            "Worker freedom",
+            "Greater worker negotiation",
+            "Increased worker power"
+        ],
+        "random_incorrects": [
+            "An organisation that uses information and communications technologies (ICT's) to coordinate activities without physical boundaries between different functions",
+            "Norming",
+            "IT and computing skills",
+            "Gouldner"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "What is T-group training?",
+        "correct_answer": "Team building activities involving learning",
+        "other_choices": [
+            "A group whose aim is transformational change",
+            "A group brought together to deliver training programmes",
+            "Team training for the purposes of advancing technology"
+        ],
+        "random_incorrects": [
+            "The level of rivalry",
+            "Political, economic, social, technological",
+            "The best outcome for the majority of people",
+            "Scenario planning"
+        ]
+    }
+]

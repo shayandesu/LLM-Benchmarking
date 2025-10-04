@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Calculate the Larmor frequency for a proton in a magnetic field of 1 T.",
+        "correct_answer": "42.58 MHz",
+        "other_choices": [
+            "23.56 GHz",
+            "74.34 kHz",
+            "13.93 MHz"
+        ],
+        "random_incorrects": [
+            "4.19 ms",
+            "Cr3+",
+            "Q = 6012",
+            "15.5 MHz = 7.352 mT = 10.104 Gauss = 18.39 x 10^-4 cm-1"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Which one sentence explains most accurately why spin trapping is often used to detect free radical intermediates?",
+        "correct_answer": "detection of spin adducts requires lower power than direct detection of radical intermediates",
+        "other_choices": [
+            "spin trapping provides more structural information than direct detection by EPR",
+            "spin trapping makes it easy to quantify free radical intermediates",
+            "steady state concentration of free radical intermediates is often too low to enable direct detection by EPR"
+        ],
+        "random_incorrects": [
+            "Q = 6012",
+            "0.15",
+            "Cu, Fe, Co",
+            "I and III only"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "The equilibrium populations of the 1H energy levels of a molecule are n\u03b1 = n\u03b1eq and n\u03b2 = n\u03b2eq. What are the populations after a 5.0 \u03bcs pulse when B1 = 4.697 mT?",
+        "correct_answer": "n\u03b1 = n\u03b2eq and n\u03b2 = n\u03b1eq",
+        "other_choices": [
+            "n\u03b1 = n\u03b1eq and n\u03b2 = n\u03b2eq",
+            "n\u03b1 = \u00bd(n\u03b1eq + n\u03b2eq) and n\u03b2 = \u00bd(n\u03b1eq + n\u03b2eq)",
+            "n\u03b1 = n\u03b1eq + n\u03b2eq and n\u03b2 = n\u03b1eq + n\u03b2eq"
+        ],
+        "random_incorrects": [
+            "1:8:28:56:70:56:28:8:1",
+            "Arsenic-doped silicon",
+            "carbonic acid",
+            "11.30 ppm"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "The T2 of an NMR line is 15 ms. Ignoring other sources of linebroadening, calculate its linewidth.",
+        "correct_answer": "21.2 Hz",
+        "other_choices": [
+            "0.0471 Hz",
+            "42.4 Hz",
+            "66.7 Hz"
+        ],
+        "random_incorrects": [
+            "500 MHz = 32.953 mT = 0.76298 cm-1",
+            "1:8:28:56:70:56:28:8:1",
+            "8,090 ppm",
+            "\u0394J = 1; \u0394u = 1"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "The dissociation energy for a hydrogen-bromine bond is defined as the change in enthalpy, DH, for which of the following reactions?",
+        "correct_answer": "HBr(g) \u2192 H(g) + Br(g)",
+        "other_choices": [
+            "2 HBr(g) \u2192 H2(g) + Br2(l)",
+            "HBr(g) \u2192 H+(g) + Br\u2212(g)",
+            "H(g) + Br(g) \u2192 HBr(g)"
+        ],
+        "random_incorrects": [
+            "Both 35Cl and 37Cl have electric quadrupole moments.",
+            "1.661 s",
+            "It has little effect.",
+            "Neither position nor momentum can be known exactly."
+        ]
+    },
+    {
+        "id": 5,
+        "question": "When the following equation is balanced, which of the following is true?\n__ MnO4\u2212 + __ I\u2212 + __ H+ <-> __ Mn2+ + __ IO3\u2212 + __ H2O",
+        "correct_answer": "The MnO4- : I- ratio is 6:5.",
+        "other_choices": [
+            "The I\u2212 : IO3\u2212 ratio is 3:1.",
+            "The MnO4- : Mn2+ ratio is 3:1.",
+            "The H+ : I\u2212 ratio is 2:1."
+        ],
+        "random_incorrects": [
+            "0.15",
+            "Neither position nor momentum can be known exactly.",
+            "I, II, and III",
+            "most organic functional groups absorb in a characteristic region of the IR spectrum"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Which of the following is classified as a conjugate acid-base pair?",
+        "correct_answer": "H3O+ / H2O",
+        "other_choices": [
+            "HCl / NaOH",
+            "O2 / H2O",
+            "H+ / Cl\u2212"
+        ],
+        "random_incorrects": [
+            "3.5R",
+            "Ultraviolet",
+            "N\u03b1/N\u03b2 = 0.9850 at L-band; N\u03b1/N\u03b2 = 0.9809 at W-band",
+            "5"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Predict the hyperfine value for the EPR spectrum of fully deuteriated benzene radical anion C6D6\u2022-.",
+        "correct_answer": "0.58 G",
+        "other_choices": [
+            "0.375 mT",
+            "3.75 G",
+            "2.35 mT"
+        ],
+        "random_incorrects": [
+            "Zn(s) + 2 Ag(NO3)(aq) \u2192 2 Ag(s) + Zn(NO3)2(aq)",
+            "N\u03b1/N\u03b2 = 0.9850 at L-band; N\u03b1/N\u03b2 = 0.9809 at W-band",
+            "It has little effect.",
+            "2-methylpentane"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "What is the maximum value of the z-component of the spin angular momentum of 43Ca? [I = 7\u20442]",
+        "correct_answer": "3.691 x 10^-34 J s",
+        "other_choices": [
+            "4.185 x 10^-34 J s",
+            "5.493 x 10^-34 J s",
+            "8.370 x 10^-34 J s"
+        ],
+        "random_incorrects": [
+            "Gas chromatographic separation of the air sample on a capillary column followed by electron capture detection",
+            "1.71 x 10^-5",
+            "7.73 kHz",
+            "I and III only"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Exact solutions of the Schr\u00f6dinger equation CANNOT be obtained for a",
+        "correct_answer": "helium atom",
+        "other_choices": [
+            "simple harmonic oscillator",
+            "particle in a one-dimensional box",
+            "rigid rotor"
+        ],
+        "random_incorrects": [
+            "7 lines",
+            "Q = 6012",
+            "Tl",
+            "Most organic compounds do not contain silicon atoms."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "What is the maximum number of phases that can be at equilibrium with each other in a three component mixture?",
+        "correct_answer": "5",
+        "other_choices": [
+            "2",
+            "3",
+            "4"
+        ],
+        "random_incorrects": [
+            "B12 icosahedra",
+            "The MnO4- : I- ratio is 6:5.",
+            "Ca",
+            "1.661 s"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Infrared (IR) spectroscopy is useful for determining certain aspects of the structure of organic molecules because",
+        "correct_answer": "most organic functional groups absorb in a characteristic region of the IR spectrum",
+        "other_choices": [
+            "all molecular bonds absorb IR radiation",
+            "IR peak intensities are related to molecular mass",
+            "each element absorbs at a characteristic wavelength"
+        ],
+        "random_incorrects": [
+            "Ca",
+            "reduced mass",
+            "1:6",
+            "Nuclear binding energies have about the same magnitude as chemical bond energies."
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Which of the following compounds has a 1H resonance approximately 1.55 kHz away from TMS on a spectrometer with a 12.0 T magnet?",
+        "correct_answer": "CH3Cl",
+        "other_choices": [
+            "CH3F",
+            "CH3Br",
+            "CH3I"
+        ],
+        "random_incorrects": [
+            "It has little effect.",
+            "4.19 ms",
+            "8,090 ppm",
+            "HBr(g) \u2192 H(g) + Br(g)"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Elements with partially filled 4f or 5f orbitals include all of the following EXCEPT",
+        "correct_answer": "Cu",
+        "other_choices": [
+            "Gd",
+            "Eu",
+            "Am"
+        ],
+        "random_incorrects": [
+            "only for constant pressure processes",
+            "HCl",
+            "5",
+            "1:6"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Of the following atoms, which has the lowest electron affinity?",
+        "correct_answer": "Ca",
+        "other_choices": [
+            "F",
+            "Si",
+            "O"
+        ],
+        "random_incorrects": [
+            "N\u03b1/N\u03b2 = 0.9850 at L-band; N\u03b1/N\u03b2 = 0.9809 at W-band",
+            "Protons and neutrons possess orbital angular momentum only.",
+            "reduced mass",
+            "7.081 x 10^7 T-1 s-1"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "All proteins absorb electromagnetic radiation of wavelength around 190 nm, which corresponds to a \u03c0 \u2192 \u03c0* excitation in the protein molecule. In which region of the spectrum is this wavelength found?",
+        "correct_answer": "Ultraviolet",
+        "other_choices": [
+            "X-ray",
+            "Visible",
+            "Infrared"
+        ],
+        "random_incorrects": [
+            "2.9 T",
+            "Potassium hydrogen phthalate",
+            "4.19 ms",
+            "\u0394J = 1; \u0394u = 1"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Nitronyl nitroxides are stable radicals in which the unpaired electron is coupled to two equivalent nitrogen nuclei. How many lines will appear in the EPR spectrum of a solution of a rigid nitronyl nitroxide diradical with J >> a?",
+        "correct_answer": "7 lines",
+        "other_choices": [
+            "3 lines",
+            "9 lines",
+            "5 lines"
+        ],
+        "random_incorrects": [
+            "HCl",
+            "2.9 T",
+            "0.15",
+            "1.71 x 10^-5"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Which of the following must be true about a binary liquid mixture that obeys Raoult\u2019s law?\nI. The partial pressure of each component at equilibrium is proportional to its mole fraction in the liquid mixture.\nII. The volume of the mixture is equal to the sum of the volumes of each component before mixing.\nIII. Intermolecular interactions in the mixture are identical to intermolecular interactions in the pure components.",
+        "correct_answer": "I, II, and III",
+        "other_choices": [
+            "I only",
+            "III only",
+            "I and III only"
+        ],
+        "random_incorrects": [
+            "N\u03b1/N\u03b2 = 0.9850 at L-band; N\u03b1/N\u03b2 = 0.9809 at W-band",
+            "The MnO4- : I- ratio is 6:5.",
+            "I and III only",
+            "Precise but not accurate"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Of the following ionic substances, which has the greatest lattice enthalpy?",
+        "correct_answer": "MgO",
+        "other_choices": [
+            "MgS",
+            "NaF",
+            "NaCl"
+        ],
+        "random_incorrects": [
+            "4.2 ns",
+            "I, II, and III",
+            "I and III only",
+            "72.0 s"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "Of the following solutions, which will have the highest ionic strength? (Assume complete dissociation.)",
+        "correct_answer": "0.050 M AlCl3",
+        "other_choices": [
+            "0.100 M NaCl",
+            "0.050 M CaCl2",
+            "0.100 M HCl"
+        ],
+        "random_incorrects": [
+            "Cu",
+            "The total entropy of the system plus surroundings increases.",
+            "most organic functional groups absorb in a characteristic region of the IR spectrum",
+            "Protons and neutrons possess orbital angular momentum only."
+        ]
+    }
+]

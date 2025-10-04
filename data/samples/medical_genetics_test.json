@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Which of the following genes conveys susceptibility for polygenic Alzheimer disease?",
+        "correct_answer": "APOE",
+        "other_choices": [
+            "APP",
+            "PS1",
+            "PS2"
+        ],
+        "random_incorrects": [
+            "1.0/8",
+            "Autosomal recessive",
+            "two \u03b1 (alpha) and two \u03b2 (beta) chains.",
+            "types of DNA-binding proteins"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Which of the following is an example of monosomy?",
+        "correct_answer": "45,X",
+        "other_choices": [
+            "46,XX",
+            "47,XXX",
+            "69,XYY"
+        ],
+        "random_incorrects": [
+            "results in genetically turning off one of the two X chromosomes in female mammals",
+            "Some exons in protein-coding genes consist of noncoding DNA.",
+            "BRCA2",
+            "1 in 40"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "A nonsense mutation involves:",
+        "correct_answer": "the creation of a stop codon.",
+        "other_choices": [
+            "a regulatory sequence.",
+            "an AG splice acceptor site.",
+            "the creation of a different amino acid."
+        ],
+        "random_incorrects": [
+            "gain-of-function.",
+            "a point mutation.",
+            "Autosomal recessive",
+            "a sequence."
+        ]
+    },
+    {
+        "id": 3,
+        "question": "A homeotic mutation is one which",
+        "correct_answer": "substitutes one body part for another in development",
+        "other_choices": [
+            "is present in only one form in an individual",
+            "results in development of a tumor",
+            "is wild type at one temperature and abnormal at another"
+        ],
+        "random_incorrects": [
+            "reduced likelihood of heterozygotes being present in a population",
+            "45,Y",
+            "aspartic acid has been replaced by phenylalanine.",
+            "Zellweger syndrome"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Which of the following disorders is not suitable for population carrier screening?",
+        "correct_answer": "Oculocutaneous albinism",
+        "other_choices": [
+            "Cystic fibrosis",
+            "Sickle cell disease",
+            "Tay-Sachs disease"
+        ],
+        "random_incorrects": [
+            "Prophase I.",
+            "Tay-Sachs disease.",
+            "mapping a gene to a chromosomal region and then identifying and cloning a genomic copy of the gene from the region",
+            "Cancer of the oesophagus"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "In DNA adenine normally pairs with:",
+        "correct_answer": "thymine.",
+        "other_choices": [
+            "cytosine.",
+            "guanine.",
+            "uracil."
+        ],
+        "random_incorrects": [
+            "Cancer of the oesophagus",
+            "mapping a gene to a chromosomal region and then identifying and cloning a genomic copy of the gene from the region",
+            "Klinefelter syndrome",
+            "it is a small plant with a small genome size which can be raised inexpensively"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Which of the following is not a recognized complication of cystic fibrosis?",
+        "correct_answer": "Cancer of the oesophagus",
+        "other_choices": [
+            "Congenital absence of the vas deferens",
+            "Diabetes mellitus",
+            "Liver cirrhosis"
+        ],
+        "random_incorrects": [
+            "a sequence.",
+            "RNA processing mutations.",
+            "APOE",
+            "1.0/8"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "If an X-linked recessive disorder is in Hardy-Weinberg equilibrium and the incidence in males equals 1 in 100, then the expected incidence of affected homozygous females would be _______.",
+        "correct_answer": "1 in 10 000",
+        "other_choices": [
+            "1 in 1000",
+            "1 in 4000",
+            "1 in 40 000"
+        ],
+        "random_incorrects": [
+            "1 in 100 to 1 in 200",
+            "results in genetically turning off one of the two X chromosomes in female mammals",
+            "47,XXX",
+            "0.08"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Which of the following is not a familial cancer syndrome",
+        "correct_answer": "Waardenburg syndrome",
+        "other_choices": [
+            "Familial adenomatous polyposis",
+            "Li-Fraumeni syndrome",
+            "Von Hippel-Lindau syndrome"
+        ],
+        "random_incorrects": [
+            "phenotype",
+            "the creation of a stop codon.",
+            "1.0/64",
+            "social epigenetics"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "The most common chromosome abnormality in first trimester spontaneous miscarriages is:",
+        "correct_answer": "trisomy.",
+        "other_choices": [
+            "monosomy.",
+            "triploidy.",
+            "tetrasomy."
+        ],
+        "random_incorrects": [
+            "Almost 100%",
+            "the creation of a stop codon.",
+            "about 20",
+            "differences in gene expression which may establish a pattern in the embryo as the cells divide"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "If the frequency of males affected with an X-linked recessive condition in a human population is .10 (one in ten), what will be the expected frequency of affected females?",
+        "correct_answer": "0.01",
+        "other_choices": [
+            "0.001",
+            "0.02",
+            "0.0001"
+        ],
+        "random_incorrects": [
+            "Tay-Sachs disease.",
+            "46",
+            "BRCA2",
+            "RET"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Zinc finger proteins and helix-turn-helix proteins are",
+        "correct_answer": "types of DNA-binding proteins",
+        "other_choices": [
+            "involved in the control of translation",
+            "components of ribosomes",
+            "part of the hemoglobin in blood cells"
+        ],
+        "random_incorrects": [
+            "about 20",
+            "differences in gene expression which may establish a pattern in the embryo as the cells divide",
+            "Hexosaminidase A",
+            "lack of expression or reduced expression of the lac operon genes under all circumstances"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "An increase in the inbreeding coefficient, F, is likely to result in:",
+        "correct_answer": "reduced likelihood of heterozygotes being present in a population",
+        "other_choices": [
+            "higher proportion of genes that show linkage",
+            "higher proportion of genes with introns",
+            "higher level of difference between RNA molecules in two daughter cells"
+        ],
+        "random_incorrects": [
+            "Down syndrome",
+            "Zellweger syndrome",
+            "trisomy.",
+            "Klinefelter syndrome"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Plasmid vectors for cloning",
+        "correct_answer": "grow within bacteria, and are present in bacterial colonies on an agar plate",
+        "other_choices": [
+            "can generally accommodate larger inserts than phage vectors can",
+            "can accommodate inserts of over 100 kilobases",
+            "include centromeres to allow propagation in yeast"
+        ],
+        "random_incorrects": [
+            "substitutes one body part for another in development",
+            "1 in 100 to 1 in 200",
+            "a sequence.",
+            "Tay-Sachs disease."
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Enzyme assay can be used to identify carriers of:",
+        "correct_answer": "Tay-Sachs disease.",
+        "other_choices": [
+            "Cystic fibrosis.",
+            "Fragile X syndrome.",
+            "Oculocutaneous albinism."
+        ],
+        "random_incorrects": [
+            "hereditary non-polyposis colon cancer (HNPCC).",
+            "Some exons in protein-coding genes consist of noncoding DNA.",
+            "0.08",
+            "46,XX,der(14;21)(q10;q10)pat+21"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Advantages of using adenoviruses for gene therapy include:",
+        "correct_answer": "low risk of insertional mutagenesis.",
+        "other_choices": [
+            "long term expression.",
+            "low immunogenecity.",
+            "easy assembly."
+        ],
+        "random_incorrects": [
+            "all of these",
+            "mitochondrial DNA.",
+            "mapping a gene to a chromosomal region and then identifying and cloning a genomic copy of the gene from the region",
+            "types of DNA-binding proteins"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Most new mutations appear to be",
+        "correct_answer": "neutral or deleterious",
+        "other_choices": [
+            "beneficial",
+            "present in homozygotes rather than heterozygotes",
+            "detectable using allozyme studies (protein electrophoresis)"
+        ],
+        "random_incorrects": [
+            "Klinefelter syndrome",
+            "Succinylcholine",
+            "Huntington disease",
+            "gain-of-function."
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Which of the following would result in Angelman syndrome?",
+        "correct_answer": "Paternal UPD 15",
+        "other_choices": [
+            "Maternal UPD 15",
+            "Deletion in the paternally derived chromosome 15",
+            "A mutation in the SNRPN promoter"
+        ],
+        "random_incorrects": [
+            "types of DNA-binding proteins",
+            "differences in gene expression which may establish a pattern in the embryo as the cells divide",
+            "1 in 40",
+            "Chorion villus sampling (CVS)"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "In humans, each cell normally contains ______ of chromosomes.",
+        "correct_answer": "23 pairs",
+        "other_choices": [
+            "11 pairs",
+            "32 pairs",
+            "46 pairs"
+        ],
+        "random_incorrects": [
+            "Some exons in protein-coding genes consist of noncoding DNA.",
+            "Alpha-thalassaemia",
+            "45,Y",
+            "identify chromosome regions associated with a complex trait in a genetic cross"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "______ has been described as the phenomenon by which one genotype can give rise to a range of different physiological or morphological states in response to different environmental conditions during development (West-Eberhard, 1989).",
+        "correct_answer": "Developmental plasticity",
+        "other_choices": [
+            "Fetal plasticity",
+            "The fetal origins hypothesis",
+            "Environmental plasticity"
+        ],
+        "random_incorrects": [
+            "all of these",
+            "RET",
+            "Waardenburg syndrome",
+            "Almost 100%"
+        ]
+    }
+]

@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Why do Liberal Internationalists argue that international institutions are important to US grand strategy?",
+        "correct_answer": "They serve American interests",
+        "other_choices": [
+            "They allow the US to withdraw from the international arena",
+            "The US is incapable of acting alone",
+            "None of the above"
+        ],
+        "random_incorrects": [
+            "It allowed the US to intensify its involvement in Vietnam",
+            "Autocracy",
+            "All of the above are true.",
+            "They cannot get enough information about which leaders will abuse their citizens"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Within American politics, the power to accord official recognition to other countries belongs to",
+        "correct_answer": "the president.",
+        "other_choices": [
+            "the Senate.",
+            "the Secretary of State.",
+            "the chairman of the Joint Chiefs."
+        ],
+        "random_incorrects": [
+            "They cannot get enough information about which leaders will abuse their citizens",
+            "An American proclamation that China should be open to US trade and missionaries",
+            "Both can be viewed as different means of achieving the same liberal ends",
+            "Voluntary reliance on an external power for security"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Which of the following are possible constraints on US foreign policy decision making?",
+        "correct_answer": "All of the above",
+        "other_choices": [
+            "Foreign policies of other states",
+            "International law",
+            "Intergovernmental organizations"
+        ],
+        "random_incorrects": [
+            "Members of Congress negotiating directly with foreign governments",
+            "It leads to a diminished focus on security, power and interest",
+            "It criticized international organizations, rather than trying to strengthen them",
+            "Richard Nixon"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "The trade-off between defense and social spending is often referred to as a choice between",
+        "correct_answer": "guns and butter.",
+        "other_choices": [
+            "bread and butter.",
+            "war and peace.",
+            "bombs and books."
+        ],
+        "random_incorrects": [
+            "the Monroe Doctrine.",
+            "Its general anti-statism opposes centralized government",
+            "the idea that governments use their military to help pursue policy goals.",
+            "Richard Nixon"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "What was meant by the term 'Rogue States'?",
+        "correct_answer": "States outside of the 'family of nations'",
+        "other_choices": [
+            "States aligned with the USSR during the Cold War",
+            "Communist States",
+            "The former Soviet states"
+        ],
+        "random_incorrects": [
+            "secretary of defense.",
+            "China",
+            "the Monroe Doctrine.",
+            "An opportunity to use to collapse of the Soviet Union to extend US power"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "Who was the first American president to visit communist China?",
+        "correct_answer": "Richard Nixon",
+        "other_choices": [
+            "George H. W. Bush",
+            "Jimmy Carter",
+            "Ronald Reagan"
+        ],
+        "random_incorrects": [
+            "Required the United States and Russia to dismantle a significant number of their nuclear weapons",
+            "Promotion of Democracy, free-trade and international institutions",
+            "The belief that the United States is different from other major powers because it is concerned not only with Power, but also with Principles.",
+            "It allowed the US to intensify its involvement in Vietnam"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "What accounted for the US avoidance of catastrophe at the hands of the British in 1814?",
+        "correct_answer": "All of the above",
+        "other_choices": [
+            "Naval victories",
+            "Diplomacy",
+            "British preoccupation with Europe"
+        ],
+        "random_incorrects": [
+            "Realism",
+            "Local developments were viewed through a geopolitical lens",
+            "The search for new markets",
+            "It encourages stability of the regime"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Which is NOT a reason for why intergovernmental organizations are ineffective at promoting human rights?",
+        "correct_answer": "They cannot get enough information about which leaders will abuse their citizens",
+        "other_choices": [
+            "These organizations merely identify those states who already support human rights",
+            "These organizations have little ability to constrain abusive leaders",
+            "None of the above"
+        ],
+        "random_incorrects": [
+            "It encourages stability of the regime",
+            "It leads to a diminished focus on security, power and interest",
+            "the Central Intelligence Agency (CIA).",
+            "Revelations that the NSA was monitoring the communications of American citizens without obtaining warrants"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "What did Charles Krauthammer mean by a 'unipolar moment' when describing the post-Cold War system?",
+        "correct_answer": "An opportunity to use to collapse of the Soviet Union to extend US power",
+        "other_choices": [
+            "The chance for the United States to share power with other countries in the world",
+            "An international system that didn't face any threats",
+            "The never-ending domination of the United States"
+        ],
+        "random_incorrects": [
+            "Promotion of Democracy, free-trade and international institutions",
+            "The US promoted the marketization of the Russian economy",
+            "guns and butter.",
+            "Conditional programs, such as the Millennium Challenge, that require change before receipt of aid"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Why do contemporary European liberal democrats tend to object to the influence of exceptionalism on American foreign policy?",
+        "correct_answer": "They see it as an ideological fa\u00e7ade for US imperialism",
+        "other_choices": [
+            "They see it as a challenge to European global influence",
+            "They see it as a temporary phenomenon",
+            "None of the above"
+        ],
+        "random_incorrects": [
+            "This would be an 'empire of liberty'",
+            "The United States could no longer remain a superpower and was in decline",
+            "All of the above are true.",
+            "Threats to the state centralize political and economic power, threatening state development"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Which is not a nonstate actor that poses a threat to the United States?",
+        "correct_answer": "China",
+        "other_choices": [
+            "Terrorists",
+            "Organized crime",
+            "Drug traffickers"
+        ],
+        "random_incorrects": [
+            "Limited UN mandate and fear of a protracted conflict",
+            "the increasing importance of economic instruments of foreign policy.",
+            "An opportunity to use to collapse of the Soviet Union to extend US power",
+            "Members of Congress negotiating directly with foreign governments"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "What was the significance of the Gulf of Tonkin resolution?",
+        "correct_answer": "It allowed the US to intensify its involvement in Vietnam",
+        "other_choices": [
+            "It illustrated the influence of public opinion on US foreign policy",
+            "It enhanced Congressional control over the Vietnam War",
+            "It curtailed US involvement in Vietnam"
+        ],
+        "random_incorrects": [
+            "Creation of the National Intelligence Director",
+            "the Monroe Doctrine.",
+            "the National Security Council.",
+            "Conditional programs, such as the Millennium Challenge, that require change before receipt of aid"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Why do some scholars claim that Reagan 'won the Cold War'?",
+        "correct_answer": "Reagan's first term military spending pressured the Soviet Union to keep up its international commitments",
+        "other_choices": [
+            "Reagan encouraged engagement with the Soviet Union",
+            "Reagan encouraged a softer approach towards communism",
+            "Reagan reduced military spending and this allowed the Soviet Union space to reform"
+        ],
+        "random_incorrects": [
+            "Increased spending during wars, with demobilization bringing spending down but not back to prewar levels",
+            "Conservatives advocate increases in defense spending; liberals are generally skeptical of increases in defense spending.",
+            "\"brinkmanship.\"",
+            "Revelations that the NSA was monitoring the communications of American citizens without obtaining warrants"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "According to International Institutionalists, what problems have international institutions been designed to address?",
+        "correct_answer": "All of the above",
+        "other_choices": [
+            "War",
+            "Anarchy",
+            "Collective action and coordination problems"
+        ],
+        "random_incorrects": [
+            "3 or more",
+            "US expansion was based on markets rather than territory post-1865",
+            "It criticized international organizations, rather than trying to strengthen them",
+            "It leads to a diminished focus on security, power and interest"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Which of the following is NOT a good predictor of which states will get nuclear weapons?",
+        "correct_answer": "Regime type",
+        "other_choices": [
+            "Receipt of sensitive nuclear assistance",
+            "Wealth/GDP",
+            "Rivalry with a nuclear state"
+        ],
+        "random_incorrects": [
+            "the National Security Council.",
+            "Thomas Jefferson",
+            "ALL of the above",
+            "Creation of the National Intelligence Director"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "What is American exceptionalism?",
+        "correct_answer": "The belief that the United States is different from other major powers because it is concerned not only with Power, but also with Principles.",
+        "other_choices": [
+            "The belief that the United States is different because it is the most powerful nation in the world.",
+            "The belief that the United States is pacifist.",
+            "The belief that the United States is different because it is motivated more by economic factors than other countries are."
+        ],
+        "random_incorrects": [
+            "the commanding officers of each branch of the armed services, along with a chairperson and vice chairperson.",
+            "the State Department.",
+            "It criticized international organizations, rather than trying to strengthen them",
+            "Ronald Reagan"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "What was the 'Domino Theory'?",
+        "correct_answer": "The idea that the fall of one state to communism would inexorably lead to the fall of its neighbors",
+        "other_choices": [
+            "The idea that the Cold War operated according to the principles of game theory",
+            "The idea that certain states were of higher value than others to the US during the Cold War",
+            "The idea that the growth of democracy in one state would inexorably lead to its growth in others"
+        ],
+        "random_incorrects": [
+            "This would be an 'empire of liberty'",
+            "anticommunism.",
+            "Required the United States and Russia to dismantle a significant number of their nuclear weapons",
+            "The growing costs of war with France"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "What are the key elements of the Liberal approach to US foreign policy?",
+        "correct_answer": "Promotion of Democracy, free-trade and international institutions",
+        "other_choices": [
+            "Alliances, diplomacy and protectionism",
+            "The balance of power, self-sufficiency and prudence",
+            "None of the above"
+        ],
+        "random_incorrects": [
+            "guns and butter.",
+            "Regime type",
+            "the Security Council.",
+            "Richard Nixon"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Growing tension between the United States and the Soviet Union resulted in a policy that John Foster Dulles referred to as",
+        "correct_answer": "\"brinkmanship.\"",
+        "other_choices": [
+            "\"mutual assured destruction.\"",
+            "\"realism.\"",
+            "\"not in my backyard.\""
+        ],
+        "random_incorrects": [
+            "Local developments were viewed through a geopolitical lens",
+            "A focus on class and economic interests",
+            "isolationism.",
+            "It allowed the US to intensify its involvement in Vietnam"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "During the early years of his administration, Reagan's foreign and defense policies emphasized",
+        "correct_answer": "anticommunism.",
+        "other_choices": [
+            "nuclear disarmament.",
+            "d\u00e9tente.",
+            "international free trade."
+        ],
+        "random_incorrects": [
+            "Realism",
+            "Both can be viewed as different means of achieving the same liberal ends",
+            "All of the above",
+            "Reagan's first term military spending pressured the Soviet Union to keep up its international commitments"
+        ]
+    }
+]

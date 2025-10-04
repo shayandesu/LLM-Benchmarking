@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Which of the following is an accessory organ of the gastrointestinal system that is responsible for secreting insulin?",
+        "correct_answer": "Pancreas",
+        "other_choices": [
+            "Adrenal gland",
+            "Gallbladder",
+            "Liver"
+        ],
+        "random_incorrects": [
+            "The foramen ovale, rotundum and spinosum",
+            "Respiration",
+            "Pernicious anemia",
+            "is prevented from everting by papillary muscles."
+        ]
+    },
+    {
+        "id": 1,
+        "question": "If the foot is abducted, it is moved in which direction?",
+        "correct_answer": "Downward",
+        "other_choices": [
+            "Inward",
+            "Outward",
+            "Upward"
+        ],
+        "random_incorrects": [
+            "The inferior articular demifacet of T5 and the superior articular demifacet of T6.",
+            "The buccal surfaces of the upper molars and lingual surfaces of the lower incisors.",
+            "left and right submental lymph nodes.",
+            "Peristalsis"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "The auditory tube",
+        "correct_answer": "is opened by the action of levator veli palatini.",
+        "other_choices": [
+            "connects the inner ear and nasopharynx.",
+            "is derived from the second pharyngeal pouch.",
+            "is closed by the action of tensor veli palatini."
+        ],
+        "random_incorrects": [
+            "diaphragm, parietal pleura and pericardium.",
+            "They will only be able to breathe quietly.",
+            "anterior fragment to be displaced downwards by the action of the digastric muscle.",
+            "left and right submental lymph nodes."
+        ]
+    },
+    {
+        "id": 3,
+        "question": "The respiratory tract is crossed by the isthmus of the thyroid gland at the level of the",
+        "correct_answer": "tracheal rings.",
+        "other_choices": [
+            "thyroid cartilage.",
+            "cricothyroid membrane.",
+            "cricoid cartilage."
+        ],
+        "random_incorrects": [
+            "Closed, greenstick",
+            "Fallopian tube",
+            "The zygomaticomaxillary sutures contribute to increase in height and length of the maxilla",
+            "The floor"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "In men, specimens for gonococcal cultures are most commonly obtained from which of the following structures?",
+        "correct_answer": "Urethra",
+        "other_choices": [
+            "Anus",
+            "Bladder",
+            "Testicle"
+        ],
+        "random_incorrects": [
+            "palatine, frontonasal and secondary nasal processes.",
+            "arise from the ascending aorta and fill during diastole.",
+            "right lung because the right main bronchus is wider and more vertical than the left.",
+            "In the upper wall of the right atrium"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "The infraorbital nerve",
+        "correct_answer": "is a terminal branch of the maxillary division of the trigeminal nerve.",
+        "other_choices": [
+            "is a terminal branch of the maxillary branch of the facial nerve.",
+            "carries parasympathetic secretomotor neurons to the lacrimal gland.",
+            "innervates the inferior part of the orbicularis oculi muscle."
+        ],
+        "random_incorrects": [
+            "red below the mucogingival junction and light pink above it.",
+            "Fallopian tube",
+            "Acetylcholine",
+            "The temporal bone"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "In the fetus, the ductus arteriosus passes blood from the",
+        "correct_answer": "pulmonary artery to the aorta.",
+        "other_choices": [
+            "pulmonary vein to the aorta.",
+            "aorta to pulmonary vein.",
+            "aorta to the pulmonary artery."
+        ],
+        "random_incorrects": [
+            "Pulmonary veins",
+            "Olfactory",
+            "Respiration",
+            "Prostate"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Which of the following cranial nerves is related to the sense of smell?",
+        "correct_answer": "Olfactory",
+        "other_choices": [
+            "Abducens",
+            "Hypoglossal",
+            "Trochlear"
+        ],
+        "random_incorrects": [
+            "dorsal",
+            "contraction of contralateral limb musculature.",
+            "ligaments and articular discs.",
+            "Bartholin's"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Saliva contains an enzyme that acts upon which of the following nutrients?",
+        "correct_answer": "Starches",
+        "other_choices": [
+            "Proteins",
+            "Fats",
+            "Minerals"
+        ],
+        "random_incorrects": [
+            "The buccal surfaces of the upper molars and lingual surfaces of the lower incisors.",
+            "In the upper wall of the right atrium",
+            "Prostate",
+            "cricothyroid muscle is still functional but the interarytenoids are weak."
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Blood flows from the right ventricle of the heart into which of the following structures?",
+        "correct_answer": "Pulmonary arteries",
+        "other_choices": [
+            "Inferior vena cava",
+            "Left ventricle",
+            "Pulmonary veins"
+        ],
+        "random_incorrects": [
+            "Nitrogen",
+            "The vagus nerves",
+            "Pupillary dilatation and a lateral strabismus",
+            "the mucosa covering the vocal folds is tightly attached to underlying tissues."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "A \"dished face\" profile is often associated with",
+        "correct_answer": "a recessive maxilla due to failure of elongation of the cranial base.",
+        "other_choices": [
+            "a protruding mandible due to reactivation of the condylar cartilage by acromegaly.",
+            "an enlarged frontal bone due to hydrocephaly.",
+            "defective development of the maxillary air sinus."
+        ],
+        "random_incorrects": [
+            "smooth muscle and respiratory epithelium.",
+            "Nitrogen",
+            "Epigastric",
+            "constriction of the laryngeal entrance."
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Which of the following best describes the structure that collects urine in the body?",
+        "correct_answer": "Bladder",
+        "other_choices": [
+            "Kidney",
+            "Ureter",
+            "Urethra"
+        ],
+        "random_incorrects": [
+            "third cranial nerves.",
+            "Mucous membranes",
+            "Medial pterygoid.",
+            "ectomesenchyme formation and occurs before neurulation."
+        ]
+    },
+    {
+        "id": 12,
+        "question": "The anatomic location of the spinal canal is",
+        "correct_answer": "dorsal",
+        "other_choices": [
+            "caudal",
+            "frontal",
+            "transverse"
+        ],
+        "random_incorrects": [
+            "Glomerulus",
+            "Nephrolithiasis",
+            "ligaments and articular discs.",
+            "Left lateral pterygoid muscle"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "The head of the sixth rib articulates with",
+        "correct_answer": "The inferior articular demifacet of T5 and the superior articular demifacet of T6.",
+        "other_choices": [
+            "The inferior articular facet of T5 and superior articular facet of T6.",
+            "The inferior articular demifacet of T5 and superior articular facet of T6.",
+            "The superior and inferior demifacets of T6."
+        ],
+        "random_incorrects": [
+            "ptosis.",
+            "The ribs and sternum",
+            "ten weeks post-fertilization.",
+            "The anterior ethmoidal, frontal and maxillary sinuses"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Which muscle is the most active during a right lateral excursion of the mandible?",
+        "correct_answer": "Left lateral pterygoid muscle",
+        "other_choices": [
+            "Right lateral pterygoid muscle",
+            "Left medial pterygoid muscle",
+            "Right medial pterygoid muscle"
+        ],
+        "random_incorrects": [
+            "sacral spinal nerves.",
+            "Erect",
+            "Bartholin's",
+            "left and right submental lymph nodes."
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Ectoderm gives rise to",
+        "correct_answer": "all three structures.",
+        "other_choices": [
+            "the neural tube.",
+            "ectomesenchymal cells.",
+            "dental enamel."
+        ],
+        "random_incorrects": [
+            "right lung because the right main bronchus is wider and more vertical than the left.",
+            "Urethra",
+            "lower lip, mandibular teeth and labial gingivae of the anterior mandibular teeth.",
+            "Pancreas"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "When an emergency opening into the airway is required, the cricothyroid membrane should be pierced immediately",
+        "correct_answer": "inferior to the thyroid cartilage.",
+        "other_choices": [
+            "superior to the thyroid cartilage.",
+            "inferior to the cricoid cartilage.",
+            "superior to the thyroid isthmus."
+        ],
+        "random_incorrects": [
+            "It is formed of Purkinje fibres and is the only electrical connection between the atria and the ventricles",
+            "The inferior articular demifacet of T5 and the superior articular demifacet of T6.",
+            "Downward",
+            "pulmonary artery to the aorta."
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Which of the following conditions is characterized by the presence of kidney stones (renal calculi)?",
+        "correct_answer": "Nephrolithiasis",
+        "other_choices": [
+            "Glomerulonephritis",
+            "Interstitial nephritis",
+            "Polycystic kidney"
+        ],
+        "random_incorrects": [
+            "Flexion",
+            "ptosis.",
+            "Synapse",
+            "sensory neuronal processes."
+        ]
+    },
+    {
+        "id": 18,
+        "question": "The walls of bronchioles contain",
+        "correct_answer": "smooth muscle and respiratory epithelium.",
+        "other_choices": [
+            "cartilage, smooth muscle and respiratory epithelium.",
+            "cartilage and smooth muscle.",
+            "cartilage and respiratory epithelium."
+        ],
+        "random_incorrects": [
+            "Mucous membranes",
+            "Narcolepsy",
+            "frontal and parietal bones.",
+            "sensory neuronal processes."
+        ]
+    },
+    {
+        "id": 19,
+        "question": "The muscles of the soft palate are innervated by branches of the",
+        "correct_answer": "trigeminal and vagus nerves.",
+        "other_choices": [
+            "trigeminal and glossopharyngeal nerves.",
+            "facial and glossopharyngeal nerves.",
+            "facial and vagus nerves."
+        ],
+        "random_incorrects": [
+            "Proprioceptive information is carried by the masseteric and auriculotemporal nerves.",
+            "The inferior articular demifacet of T5 and the superior articular demifacet of T6.",
+            "maxillary anterior teeth, their labial gingivae and the upper lip.",
+            "inferior to the thyroid cartilage."
+        ]
+    }
+]

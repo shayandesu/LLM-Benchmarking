@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Which of the following nucleotide bases is not found in RNA?",
+        "correct_answer": "Thymine",
+        "other_choices": [
+            "Adenine",
+            "Uracil",
+            "Guanine"
+        ],
+        "random_incorrects": [
+            "Ask them to hold their breath at the end of the inspiration on using the inhaler.",
+            "Palmitic acid",
+            "An inability to close the eyelid on the paralysed side indicates a lower motor neurone lesion",
+            "IV administration allows titration of a drug with its desired effect."
+        ]
+    },
+    {
+        "id": 1,
+        "question": "The frontal lobe of the brain's cortex is responsible for which of the following?",
+        "correct_answer": "The ability to draw shapes.",
+        "other_choices": [
+            "The sleep/wake cycle.",
+            "Understanding others' speech.",
+            "Visual perception."
+        ],
+        "random_incorrects": [
+            "is usually lower at the end of the game than at the end of the first half.",
+            "occur spontaneously at a low rate.",
+            "30:02:00",
+            "The root value of the ankle reflex is S1"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "What is the most likely cause of acute urinary retention of urine?",
+        "correct_answer": "Bladder outflow obstruction.",
+        "other_choices": [
+            "Haematuria.",
+            "Drinking alcohol.",
+            "Kidney stones."
+        ],
+        "random_incorrects": [
+            "The rectal examination is indicated for the assessment of some gastrointestinal disorders",
+            "2L.",
+            "herniation around the stoma.",
+            "via protein transporters called GLUT4."
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Embedded in the inner membrane of the mitochondrion are:",
+        "correct_answer": "the components of the electron transport chain.",
+        "other_choices": [
+            "the enzymes of the tricarboxylic acid cycle (Krebs' cycle).",
+            "glycogen molecules.",
+            "triacylglycerol molecules."
+        ],
+        "random_incorrects": [
+            "it is clear or slightly yellow.",
+            "Dysphagia is an indication for surgery",
+            "The named consultant.",
+            "two molecules of ATP."
+        ]
+    },
+    {
+        "id": 4,
+        "question": "What might make the nurse think a patient could not use an inhaler?",
+        "correct_answer": "Poor technique, physical impairment, or lack of understanding.",
+        "other_choices": [
+            "Severe leg ulcers.",
+            "Previous recovery from an acute exacerbation of asthma.",
+            "Forthcoming surgery."
+        ],
+        "random_incorrects": [
+            "Bowing of a long bone is a characteristic feature",
+            "carcinoma.",
+            "in the nucleus.",
+            "Ask them to hold their breath at the end of the inspiration on using the inhaler."
+        ]
+    },
+    {
+        "id": 5,
+        "question": "The term gene doping refers to:",
+        "correct_answer": "the use of genetic manipulation techniques to enhance performance in sport.",
+        "other_choices": [
+            "the use of drugs to modify gene transcription.",
+            "the activation or inhibition of genes to mask drug taking by athletes.",
+            "the use of drugs to modify the myostatin gene."
+        ],
+        "random_incorrects": [
+            "Attachment of more amino acids via peptide bonds.",
+            "Sensory loss is demonstrated in a stocking distribution",
+            "via a protein transporter molecule.",
+            "Fracture of the radius and ulna at the wrist."
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Mutations are errors in DNA that:",
+        "correct_answer": "occur spontaneously at a low rate.",
+        "other_choices": [
+            "are always harmful.",
+            "only occur in the presence of carcinogens.",
+            "increase tumour growth."
+        ],
+        "random_incorrects": [
+            "each time post-operative observations are undertaken.",
+            "Reduces pain intensity but also causes sedation.",
+            "96 hours.",
+            "in the conversion of fatty acids to acetyl CoA."
+        ]
+    },
+    {
+        "id": 7,
+        "question": "A palpable left parasternal impulse suggests which abnormality?",
+        "correct_answer": "Right ventricular hypertrophy",
+        "other_choices": [
+            "Aortic stenosis",
+            "Aortic regurgitation",
+            "Left ventricular hypertrophy"
+        ],
+        "random_incorrects": [
+            "Leads to generalized pigmentation",
+            "The presence of jaundice, spider naevi and purpura suggest alcohol as a cause",
+            "Reduces pain intensity but also causes sedation.",
+            "The outer image is always the false image"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Performance enhancing synthetic steroids are based on the structure of the hormone:",
+        "correct_answer": "testosterone.",
+        "other_choices": [
+            "cortisol.",
+            "progesterone.",
+            "aldosterone."
+        ],
+        "random_incorrects": [
+            "calcium binding to troponin.",
+            "One in six over 65s is providing some form of informal care.",
+            "Acute urinary retention.",
+            "350"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Which of the following is not a category used to classify patients according to the Glasgow Coma Scale?",
+        "correct_answer": "Pupil response.",
+        "other_choices": [
+            "Eye opening.",
+            "Verbal response.",
+            "Best motor response."
+        ],
+        "random_incorrects": [
+            "diastole and systole.",
+            "trauma or burns patients.",
+            "300 kJ",
+            "A functioning nodule on isotope scanning is unlikely to be due to cancer"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Dopamine is prescribed at a rate of 4 micrograms/kg/min. For a 65 kg person, how many milligrams will they receive in an hour?",
+        "correct_answer": "15.6",
+        "other_choices": [
+            "156",
+            "1.56",
+            "15600"
+        ],
+        "random_incorrects": [
+            "When the catheter is blocked.",
+            "Reduces pain intensity but also causes sedation.",
+            "baroreceptors.",
+            "the highest rate of air expelled from the lungs through an open mouth."
+        ]
+    },
+    {
+        "id": 11,
+        "question": "How long can a cannula remain in situ?",
+        "correct_answer": "96 hours.",
+        "other_choices": [
+            "24 hours.",
+            "36 hours.",
+            "48 hours."
+        ],
+        "random_incorrects": [
+            "actin and myosin.",
+            "Timing the pulsation with the radial pulse",
+            "30 minutes.",
+            "A functioning nodule on isotope scanning is unlikely to be due to cancer"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Which of these features suggest that a pulsation in the neck is arterial?",
+        "correct_answer": "No variation with posture",
+        "other_choices": [
+            "A waggling earlobe",
+            "Positive for hepatojugular reflux",
+            "Pressure in the root of the neck reduces the impulse"
+        ],
+        "random_incorrects": [
+            "yields 8 molecules of acetyl-CoA and some ATP and water.",
+            "take some time to re-establish.",
+            "Carnosine",
+            "Dyspnoea, tachycardia, and distended neck veins."
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Pairs of electrons carried in the form, FADH2 and NADH+H, collectively contain enough free energy to rephosphorylate:",
+        "correct_answer": "5 ATP.",
+        "other_choices": [
+            "6 ATP.",
+            "4 ATP.",
+            "3 ATP."
+        ],
+        "random_incorrects": [
+            "underestimate the blood pressure.",
+            "The patellar tap is used to demonstrate an effusion",
+            "More prominent in expiration",
+            "glycolysis is activated at the onset of exercise."
+        ]
+    },
+    {
+        "id": 14,
+        "question": "In the discharge checklist recommended by the Department of Health (2004), who should be involved in completing the form?",
+        "correct_answer": "The nurse, patient, and ward clerk.",
+        "other_choices": [
+            "The GP, consultant, and named nurse.",
+            "The nurse, ward clerk, and consultant.",
+            "The nurse, consultant, and GP."
+        ],
+        "random_incorrects": [
+            "Leads to generalized pigmentation",
+            "The root value of the ankle reflex is S1",
+            "Antidepressants.",
+            "5 ATP."
+        ]
+    },
+    {
+        "id": 15,
+        "question": "In all-out exercise such as sprinting the first fibre types to fatigue are the:",
+        "correct_answer": "Type IIX fibres.",
+        "other_choices": [
+            "Type I fibres.",
+            "Type Ia fibres.",
+            "Type IIa fibres."
+        ],
+        "random_incorrects": [
+            "Ammonia, hypoxanthine and uric acid.",
+            "Reduces pain intensity but also causes sedation.",
+            "Less than 30% of people over 65 years have access to the internet.",
+            "involve the addition or removal of a phosphate group."
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Insensible loss does not come from:",
+        "correct_answer": "excessive weight loss.",
+        "other_choices": [
+            "pyrexia.",
+            "using unhumidified oxygen.",
+            "diarrhoea."
+        ],
+        "random_incorrects": [
+            "Normal saline.",
+            "testosterone.",
+            "A pea-sized amount.",
+            "yields 8 molecules of acetyl-CoA and some ATP and water."
+        ]
+    },
+    {
+        "id": 17,
+        "question": "What type of covalent bonds link the amino acids in a protein?",
+        "correct_answer": "Peptide bonds",
+        "other_choices": [
+            "Hydrogen bonds",
+            "Ionic bonds",
+            "Glycosidic bonds"
+        ],
+        "random_incorrects": [
+            "proteins formed as dictated by the genetic material.",
+            "store of calcium ions.",
+            "3, 2, 1, 4.",
+            "respiratory failure."
+        ]
+    },
+    {
+        "id": 18,
+        "question": "A surgical support can be used for:",
+        "correct_answer": "herniation around the stoma.",
+        "other_choices": [
+            "prolapsed stomas.",
+            "high output stomas.",
+            "retraction of the stoma."
+        ],
+        "random_incorrects": [
+            "without the use of oxygen.",
+            "underestimate the blood pressure.",
+            "3, 2, 1, 4.",
+            "testosterone."
+        ]
+    },
+    {
+        "id": 19,
+        "question": "What is the minimum time a stretch should be held for?",
+        "correct_answer": "10-30 seconds.",
+        "other_choices": [
+            "0-10 seconds.",
+            "30-50 seconds.",
+            "60 seconds."
+        ],
+        "random_incorrects": [
+            "Schober's test is designed to quantify the flexion of the lumbar spine",
+            "Unilateral fixed dilated pupil.",
+            "Primary hyperparathyroidism is usually asymptomatic",
+            "Proprioception is appreciated via the same tracts as light touch"
+        ]
+    }
+]

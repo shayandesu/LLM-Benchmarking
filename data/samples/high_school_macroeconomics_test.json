@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Recessions",
+        "correct_answer": "are marked by a sustained decline in output.",
+        "other_choices": [
+            "are a thing of the past.",
+            "are very severe depressions.",
+            "are regular occurrences in capitalist economies."
+        ],
+        "random_incorrects": [
+            "III and IV only",
+            "fall and taxes rise.",
+            "Dollars earned today have more purchasing power than dollars earned a year from today.",
+            "$1,000 "
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Which of the following would not be an example of contractionary fiscal policy?",
+        "correct_answer": "Increasing money spent to pay for government projects",
+        "other_choices": [
+            "Decreasing money spent on social programs",
+            "Increasing income taxes",
+            "Canceling the annual cost of living adjustments to the salaries of government employees"
+        ],
+        "random_incorrects": [
+            "U.S. residents will take more vacations in foreign countries.",
+            "The FED sells government securities in the secondary market.",
+            "When demand for stocks and bonds increases the asset demand for money falls.",
+            "the nominal interest rate falls."
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Which of the following persons is considered to be unemployed? I. Mary who has quit her job to look for another. II. John who fulfilled his dream by retiring from work at age 45. III. Diane who works part-time but would like to work full-time.",
+        "correct_answer": "I only",
+        "other_choices": [
+            "II only",
+            "III only",
+            "I and III"
+        ],
+        "random_incorrects": [
+            "the value of the dollar will tend to appreciate.",
+            "Higher spending \u00a0\u00a0\u00a0 Higher taxes \u00a0\u00a0\u00a0 Lowering the discount rate",
+            "Investment tax credits.",
+            "a bank cannot lend out all of its deposits"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "A stronger stock market is likely to cause which of the following changes in the consumption function and aggregate demand? CONSUMPTION FUNCTION \u00a0\u00a0\u00a0 AGGREGATE DEMAND",
+        "correct_answer": "Increase \u00a0\u00a0\u00a0 Increase",
+        "other_choices": [
+            "Increase \u00a0\u00a0\u00a0 Increase",
+            "No change \u00a0\u00a0\u00a0 No change",
+            "Increase \u00a0\u00a0\u00a0 No change"
+        ],
+        "random_incorrects": [
+            "An increase in government spending",
+            "lower the amount of the product sold domestically.",
+            "because interest rates change and so do many other factors that affect spending.",
+            "Expectations of surpluses of goods in the future"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "According to Keynesian theory",
+        "correct_answer": "fiscal policy is the preferred way of shifting the aggregate demand curve.",
+        "other_choices": [
+            "the FED should not conduct monetary policy.",
+            "changes in the money supply have significant effects.",
+            "the FED should allow the money supply to grow at a constant rate."
+        ],
+        "random_incorrects": [
+            "have a positive value of equal magnitude on its capital account.",
+            "tax reductions and open market purchases.",
+            "there is a capital account surplus.",
+            "Decrease \u00a0\u00a0\u00a0 Decrease \u00a0\u00a0\u00a0 Decrease"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "When disposable income increases by $X ",
+        "correct_answer": "saving increases by less than $X .",
+        "other_choices": [
+            "consumption increases by more than $X .",
+            "saving increases by exactly $X .",
+            "saving remains constant."
+        ],
+        "random_incorrects": [
+            "125",
+            "Lower the discount rate risking inflation",
+            "Decrease in supply \u00a0\u00a0\u00a0 Rising",
+            "the investment demand curve is elastic"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Which of the following is true of automatic fiscal policy stabilizers?",
+        "correct_answer": "For a given level of government spending they produce a deficit during a recession and a surplus during an expansion.",
+        "other_choices": [
+            "They serve to prolong recessionary and inflationary periods.",
+            "The regressive tax system is a fundamental component of automatic stabilizers.",
+            "For a given level of government spending they produce a surplus during a recession and a surplus during an expansion."
+        ],
+        "random_incorrects": [
+            "Americans consumed more than they produced.",
+            "increase the price of automobiles and protect domestic producers at the expense of consumers.",
+            "this will cause the supply of the product to increase right now.",
+            "GDP increases and the price level increases."
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Assume the reserve requirement is 10 percent. If the FED sells $29 million worth of government securities in an open market operation then the money supply can",
+        "correct_answer": "decrease by $290 million.",
+        "other_choices": [
+            "increase by $2.9 million.",
+            "decrease by $2.9 million.",
+            "increase by $290 million."
+        ],
+        "random_incorrects": [
+            "A change in technology.",
+            "increase short-run output but it is the source of long-run inflation.",
+            "decreasing SRAS with constant AD.",
+            "the leftward shift in AD in response to the rising interest rates from expansionary fiscal policy."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Which of the following represents a combination of contractionary fiscal and expansionary monetary policy? FISCAL POLICY \u00a0\u00a0\u00a0 MONETARY POLICY",
+        "correct_answer": "Higher taxes \u00a0\u00a0\u00a0 Buying Treasury securities",
+        "other_choices": [
+            "Higher taxes \u00a0\u00a0\u00a0 Selling Treasury securities",
+            "Lower taxes \u00a0\u00a0\u00a0 Buying Treasury securities",
+            "Lower government spending \u00a0\u00a0\u00a0 Increasing the reserve ratio"
+        ],
+        "random_incorrects": [
+            "an increase in investment in capital",
+            "the FED should allow the money supply to grow at a constant rate.",
+            "The capital account",
+            "the nominal interest rate equals the real interest rate plus the inflation rate."
+        ]
+    },
+    {
+        "id": 9,
+        "question": "According to Keynesian theory a decrease in the money supply would",
+        "correct_answer": "raise interest rates which would discourage borrowing and therefore reduce spending.",
+        "other_choices": [
+            "lower interest rates which would encourage borrowing and therefore increase spending.",
+            "raise interest rates which would discourage borrowing and therefore increase spending.",
+            "lower interest rates which would discourage borrowing and therefore reduce spending."
+        ],
+        "random_incorrects": [
+            "I and II",
+            "Higher spending \u00a0\u00a0\u00a0 Higher taxes \u00a0\u00a0\u00a0 Lowering the discount rate",
+            "all of the above",
+            "You buy a 1957 Chevy from a friend."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Suppose real GDP increases. We can conclude without a doubt that",
+        "correct_answer": "production is higher.",
+        "other_choices": [
+            "prices are higher.",
+            "employment is higher.",
+            "prices and/or output is higher."
+        ],
+        "random_incorrects": [
+            "current-account or financial-account only",
+            "Higher spending \u00a0\u00a0\u00a0 Higher taxes \u00a0\u00a0\u00a0 Lowering the discount rate",
+            "result in higher domestic prices.",
+            "A decrease in taxes and a lower discount rate"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "If interest rates rise relatively more in country A than in country B then the value of country A's currency will",
+        "correct_answer": "appreciate.",
+        "other_choices": [
+            "depreciate.",
+            "remain unchanged.",
+            "change indeterminately."
+        ],
+        "random_incorrects": [
+            "unexpectedly higher resource prices.",
+            "Decreases it by $9 million",
+            "increased by 6 percent.",
+            "The FED sells government securities in the secondary market."
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Classical economists generally believe that I.   wages fluctuate quickly II.   Say's law does not hold III.   input and output prices will stay in line with each other IV.   the government should not worry about maintaining aggregate demand at an adequate level",
+        "correct_answer": "I III and IV only",
+        "other_choices": [
+            "II and IV only",
+            "I and IV only",
+            "II and III only"
+        ],
+        "random_incorrects": [
+            "A and C",
+            "the money supply should be increased steadily",
+            "An increase in demand increasing the interest rate.",
+            "To fight inflation"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Which of the following would lead to a decrease in the money supply?",
+        "correct_answer": "The FED sells government securities in the secondary market.",
+        "other_choices": [
+            "The FED lowers the discount rate.",
+            "The federal government spends less money.",
+            "The FED lowers reserve requirements."
+        ],
+        "random_incorrects": [
+            "5 percent increase",
+            "Discouraged workers are counted as \"out of the labor force\" thus the unemployment rate is understated making the economy look stronger than it is.",
+            "Depreciation of physical capital",
+            "The supply curve would shift down decreasing the equilibrium interest rate."
+        ]
+    },
+    {
+        "id": 14,
+        "question": "In the balance of payments the trade balance",
+        "correct_answer": "appears in the current account",
+        "other_choices": [
+            "is ignored.",
+            "appears in the capital account.",
+            "is included in the official reserves."
+        ],
+        "random_incorrects": [
+            "Increase taxes with a matching increase in government spending.",
+            "U.S. GDP falls and Brazil's GDP rises.",
+            "in the quantity theory of money\u2014that both the velocity and the quantity of goods and services sold per period are fairly stable",
+            "changes in the price level must be proportional to changes in the money supply."
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Suppose DVD players are a normal good and are exchanged in a competitive market. All else equal an increase in household income will",
+        "correct_answer": "increase the equilibrium quantity and increase the price.",
+        "other_choices": [
+            "decrease the equilibrium quantity and increase the price.",
+            "increase the equilibrium price but the change in quantity is ambiguous.",
+            "decrease the equilibrium quantity and decrease the price."
+        ],
+        "random_incorrects": [
+            "The equilibrium price will rise and the equilibrium quantity will fall.",
+            "Higher taxes \u00a0\u00a0\u00a0 Buying Treasury securities",
+            "II III and IV only",
+            "increases decreases surplus"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Which of the following would shift the aggregate demand curve to the right?",
+        "correct_answer": "Depreciation in the international value of the dollar",
+        "other_choices": [
+            "An increase in the price level",
+            "An increase in personal income tax rates",
+            "An increase in interest rates"
+        ],
+        "random_incorrects": [
+            "increased investment in capital",
+            "total spending equals income.",
+            "A decline in investment.",
+            "increase exports"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Allocative efficiency",
+        "correct_answer": "implies that resources are used to produce the goods and services society desires in just the right amounts.",
+        "other_choices": [
+            "means that no inferior products will be produced.",
+            "implies that the economy's output is distributed evenly.",
+            "means that those who work hardest will get more."
+        ],
+        "random_incorrects": [
+            "A higher rate of inflation relative to other nations.",
+            "is a Monetarist.",
+            "Higher interest rates that result from borrowing to conduct expansionary fiscal policy",
+            "Buying Treasury securities from commercial banks"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "The economy is in a deep recession. Given this economic situation which of the following statements about monetary policy is accurate?",
+        "correct_answer": "Expansionary policy greatly increases aggregate demand if investment is sensitive to changes in the interest rate.",
+        "other_choices": [
+            "Expansionary policy would only worsen the recession.",
+            "Contractionary policy is the appropriate stimulus for investment and consumption.",
+            "If the demand for money is perfectly elastic expansionary monetary policy might be quite effective."
+        ],
+        "random_incorrects": [
+            "Unemployment falls with little inflation.",
+            "can be held in a bank's vault or its account at the FED.",
+            "an increase in investment in capital",
+            "because interest rates change and so do many other factors that affect spending."
+        ]
+    },
+    {
+        "id": 19,
+        "question": "When a large increase in aggregate demand has an even greater increase in real GDP economists refer to this as",
+        "correct_answer": "the spending multiplier.",
+        "other_choices": [
+            "the balanced budget multiplier.",
+            "the money multiplier.",
+            "the foreign substitution effect."
+        ],
+        "random_incorrects": [
+            "can be held in a bank's vault or its account at the FED.",
+            "The equilibrium price level increases while the equilibrium quantity of output remains unchanged.",
+            "are marked by a sustained decline in output.",
+            "in control of the money supply."
+        ]
+    }
+]

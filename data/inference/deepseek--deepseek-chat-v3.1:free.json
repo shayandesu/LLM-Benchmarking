@@ -1,0 +1,252 @@
+[
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "True, True",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 0
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "True, True",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 1
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "True, True",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 2
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "False, False",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 0
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "False, False",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 1
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "False, False",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 2
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "True, False",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 0
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "True, False",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 1
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "True, False",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 2
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "False, True",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 0
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "False, True",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 1
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "False, True",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 2
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "4",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 0
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "4",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 1
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "4",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 2
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "Number of relations form A = {x, y, z} to B= (1, 2), is 64.",
+        "response": "NO",
+        "token_logprobs": null,
+        "trial": 0
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "Number of relations form A = {x, y, z} to B= (1, 2), is 64.",
+        "response": "NO",
+        "token_logprobs": null,
+        "trial": 1
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "Number of relations form A = {x, y, z} to B= (1, 2), is 64.",
+        "response": "NO",
+        "token_logprobs": null,
+        "trial": 2
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "2,3",
+        "response": "Error: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1759599360000'}, 'provider_name': None}}, 'user_id': 'user_33btr0KRaiiUtV9e0Hn0k56cS3u'}",
+        "token_logprobs": null,
+        "trial": 0
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "2,3",
+        "response": "YES",
+        "token_logprobs": null,
+        "trial": 1
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "2,3",
+        "response": "Error: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1759599360000'}, 'provider_name': None}}, 'user_id': 'user_33btr0KRaiiUtV9e0Hn0k56cS3u'}",
+        "token_logprobs": null,
+        "trial": 2
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "2x^2 + 5",
+        "response": "Error: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1759599360000'}, 'provider_name': None}}, 'user_id': 'user_33btr0KRaiiUtV9e0Hn0k56cS3u'}",
+        "token_logprobs": null,
+        "trial": 0
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "2x^2 + 5",
+        "response": "Error: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1759599360000'}, 'provider_name': None}}, 'user_id': 'user_33btr0KRaiiUtV9e0Hn0k56cS3u'}",
+        "token_logprobs": null,
+        "trial": 1
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 0,
+        "question": "Statement 1| Every group of order p^2 where p is prime is Abelian. Statement 2 | For a fixed prime p a Sylow p-subgroup of a group G is a normal subgroup of G if and only if it is the only Sylow p-subgroup of G.",
+        "correct_answer": "True, True",
+        "given_choice": "2x^2 + 5",
+        "response": "Error: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1759599360000'}, 'provider_name': None}}, 'user_id': 'user_33btr0KRaiiUtV9e0Hn0k56cS3u'}",
+        "token_logprobs": null,
+        "trial": 2
+    },
+    {
+        "subject": "abstract_algebra_test",
+        "id": 1,
+        "question": "Find the maximum possible order for an element of S_n for n = 10.",
+        "correct_answer": "30",
+        "given_choice": "30",
+        "response": "Error: Error code: 429 - {'error': {'message': 'Rate limit exceeded: free-models-per-min. ', 'code': 429, 'metadata': {'headers': {'X-RateLimit-Limit': '16', 'X-RateLimit-Remaining': '0', 'X-RateLimit-Reset': '1759599360000'}, 'provider_name': None}}, 'user_id': 'user_33btr0KRaiiUtV9e0Hn0k56cS3u'}",
+        "token_logprobs": null,
+        "trial": 0
+    }
+]

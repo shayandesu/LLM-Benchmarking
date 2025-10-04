@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Which describes an African butterfly species that exists in two strikingly different color patterns?",
+        "correct_answer": "disruptive selection",
+        "other_choices": [
+            "artificial selection",
+            "directional selection",
+            "stabilizing selection"
+        ],
+        "random_incorrects": [
+            "humans and chimpanzees are more closely related than humans and dogs",
+            "Innate immunity, also known as the adaptive immune response, relies on circulating phagocytes engulfing foreign substances.",
+            "a mechanism for evolution that was supported by evidence.",
+            "Apoptosis, a special type of cell division, requires multiple cell signaling."
+        ]
+    },
+    {
+        "id": 1,
+        "question": "DNA sequences in many human genes are very similar to the corresponding sequences in chimpanzees. Which statement gives the most likely explanation of this fact?",
+        "correct_answer": "Humans and chimpanzees evolved from a recent common ancestor\u2014about 6 million years ago.",
+        "other_choices": [
+            "Humans evolved from chimpanzees millions of year ago.",
+            "Chimpanzees evolved from humans millions of years ago.",
+            "Humans and chimpanzees evolved from a distant common ancestor about 4 billion years ago."
+        ],
+        "random_incorrects": [
+            "are not independent organisms",
+            "energy available to heterotrophs",
+            "Robert MacArthur and E. O. Wilson",
+            "Bb \u00d7 Bb"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Which of the following are traits that are affected by more than one gene?",
+        "correct_answer": "Polygenic traits",
+        "other_choices": [
+            "Heterozygous traits",
+            "Pleiotropic traits",
+            "Blended alleles"
+        ],
+        "random_incorrects": [
+            "Selection favors some phenotypes over others.",
+            "Biogeography",
+            "Lignin provides structural support, allowing plants to grow tall.",
+            "The frequency of the action potential increases."
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Which of the following statements best explains why Mendel's principle of segregation was deemed a law?",
+        "correct_answer": "The patterns of trait inheritance observed in pea plants were repeatedly demonstrated in other eukaryotes.",
+        "other_choices": [
+            "Mendel's work with pea plants and his conclusions have been described in many sources.",
+            "Chromosomes were found to contain the genetic information for traits.",
+            "The discovery of the structure of D N A supported Mendel's observations and laws."
+        ],
+        "random_incorrects": [
+            "a population's gene frequency",
+            "1/2",
+            "missense mutation.",
+            "insulin decreases storage of glycogen"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Viral transduction is the process by which viruses carry bacterial DNA from one bacterial cell to another. In what way does this process play a role in bacterial evolution?",
+        "correct_answer": "By increasing genetic variation of the bacteria",
+        "other_choices": [
+            "By making the bacterial cell more resistant to predators",
+            "By directly creating new species of bacteria",
+            "By selecting for viruses better able to infect bacteria"
+        ],
+        "random_incorrects": [
+            "Placing the substrate and enzyme in a container with double the capacity",
+            "The most energy is released during oxidative phosphorylation because in addition to the phosphorylation of ADP into ATP, all the potential energy held in NADH and FADH is transferred to ATP.",
+            "It occurs randomly.",
+            "increased peristalsis in the gastrointestinal tract"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "Which of the changes below following the start codon in an mRNA would most likely have the greatest deleterious effect?",
+        "correct_answer": "a deletion of a single nucleotide",
+        "other_choices": [
+            "a deletion of a nucleotide triplet",
+            "a single nucleotide substitution of the nucleotide occupying the first codon position",
+            "a single nucleotide substitution of the nucleotide occupying the third codon position"
+        ],
+        "random_incorrects": [
+            "Primers complementary to certain portions of the DNA",
+            "relative fitness.",
+            "DNA migrates from positive charge to negative charge.",
+            "It occurs randomly."
+        ]
+    },
+    {
+        "id": 6,
+        "question": "A heterotroph",
+        "correct_answer": "obtains its energy by oxidizing organic molecules",
+        "other_choices": [
+            "obtains its energy from sunlight, harnessed by pigments",
+            "makes organic molecules from CO2",
+            "obtains its energy by consuming exclusively autotrophs"
+        ],
+        "random_incorrects": [
+            "bacteria",
+            "The fires remove dead and decaying plant matter, reducing the risk of more intense and destructive fires.",
+            "Heterozygous individuals will show no symptoms.",
+            "Inbreeding and loss of genetic variation threaten a population."
+        ]
+    },
+    {
+        "id": 7,
+        "question": "High levels of estrogen from maturing follicles inhibit the release of gonadotropin releasing hormone (GnRH). Which of the following endocrine glands produces GnRH?",
+        "correct_answer": "Hypothalamus",
+        "other_choices": [
+            "Anterior pituitary",
+            "Posterior pituitary",
+            "Pineal gland"
+        ],
+        "random_incorrects": [
+            "Glycolysis",
+            "parthenogenesis",
+            "Allopatric isolation brought about reproductive isolation.",
+            "Poorly adapted individuals never produce offspring."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Which of the following principles is NOT part of Darwin's theory of evolution by natural selection?",
+        "correct_answer": "Mutations are the main source of all variation in a population.",
+        "other_choices": [
+            "Evolution is a gradual process that occurs over a long period of time.",
+            "Every population has tremendous variation.",
+            "Organisms will overpopulate area, giving rise to competition."
+        ],
+        "random_incorrects": [
+            "more recently they shared a common ancestor.",
+            "plasmolysis.",
+            "inserting it into a suitable bacterium in order to produce multiple copies",
+            "Characteristics acquired during an organism's life are generally not passed on through genes."
+        ]
+    },
+    {
+        "id": 9,
+        "question": "The pH of two lakes is measured. Lake A has a pH of 8.0; Lake B has a pH of 6.0. Which of the following statements is correct about these lakes?",
+        "correct_answer": "The pH of both lakes will decrease in response to acid rain.",
+        "other_choices": [
+            "Lake B is alkaline.",
+            "Lake B is 100 times more alkaline than Lake A.",
+            "The hydrogen ion concentration of Lake B is 104 M."
+        ],
+        "random_incorrects": [
+            "mutualism",
+            "negative gravitropism",
+            "Acetylcholine will not be degraded in the synaptic cleft.",
+            "increasing the surface area of the small intestine"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "A certain species of land snail exists as either a cream color or a solid brown color. Intermediate individuals are relatively rare. Which of the following terms best describes this?",
+        "correct_answer": "disruptive selection",
+        "other_choices": [
+            "artificial selection",
+            "directional selection",
+            "stabilizing selection"
+        ],
+        "random_incorrects": [
+            "They have a relative evolutionary fitness of zero.",
+            "The available niches that the Darwin's finches exploited on the Gal\u00e1pagos Islands were already occupied by other species of birds on the mainland.",
+            "All organisms use essentially the same genetic code.",
+            "the number of its offspring that survive to reproduce."
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Fossil evidence indicates that horses have gradually increased in size over geologic time. Which of the following terms best describes this?",
+        "correct_answer": "directional selection",
+        "other_choices": [
+            "artificial selection",
+            "stabilizing selection",
+            "disruptive selection"
+        ],
+        "random_incorrects": [
+            "In one species of rabbit, the ones that evolved in the cold, snowy north are white, while the ones that evolved in the south are brown.",
+            "fallopian tube",
+            "Random mating",
+            "bacteria"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "A change in a neuron membrane potential from +50 millivolts to -70 millivolts is considered",
+        "correct_answer": "repolarization",
+        "other_choices": [
+            "depolarization",
+            "hyperpolarization",
+            "an action potential"
+        ],
+        "random_incorrects": [
+            "BBee will be yellow.",
+            "The speed with which mRNA is degraded will determine how much protein is synthesized.",
+            "geographic isolation \u2192 reproductive isolation \u2192 differential changes in allele frequencies \u2192 reproductive barriers \u2192 new species",
+            "The available niches that the Darwin's finches exploited on the Gal\u00e1pagos Islands were already occupied by other species of birds on the mainland."
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Crop rotation is the successive planting of different crops on the same land in sequential seasons. Which of the following statements summarizes the most likely benefits of this practice?",
+        "correct_answer": "It increases crop yields and soil fertility and minimizes pathogen infection and pest infestation.",
+        "other_choices": [
+            "It allows the farmer to plant the crops with the greatest demand in the marketplace.",
+            "It allows the hybridization of successive crops and the development of newer varieties of crop plants.",
+            "It decreases the need for diverse harvesting equipment and minimizes production costs."
+        ],
+        "random_incorrects": [
+            "H2O diffuses out of the leaf faster than CO2 enters.",
+            "Mutation",
+            "The wings of a bird and those of an insect",
+            "individuals adapt to their environments and, thereby, evolve."
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Energy is harvested during cellular respiration in stages. Which of the following correctly states which phase of cellular respiration harvests the most energy and the correct explanation why?",
+        "correct_answer": "The most energy is released during oxidative phosphorylation because in addition to the phosphorylation of ADP into ATP, all the potential energy held in NADH and FADH is transferred to ATP.",
+        "other_choices": [
+            "The most energy is released during the Krebs cycle because it is here that pyruvate is completely broken down into CO2.",
+            "The most energy is released during the Krebs cycle because in addition to the production of ATP, both FADH2 and NADH are produced. Each of those molecules will release 2 ATPs and 3 ATPs, respectively.",
+            "The most energy is released during oxidative phosphorylation because H2O is completely broken down into H+ and O2."
+        ],
+        "random_incorrects": [
+            "Tropical rainforest",
+            "If parents 1 and 2 in row II have another child, the chance that the child would be afflicted with alkaptonuria is 25%.",
+            "Allopatric isolation brought about reproductive isolation.",
+            "Intraspecific competition"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "All of the following statements are true EXCEPT",
+        "correct_answer": "insulin decreases storage of glycogen",
+        "other_choices": [
+            "thyroxine increases the rate of metabolism",
+            "vasopressin stimulates water reabsorption in the kidney",
+            "epinephrine increases blood sugar levels and heart rate"
+        ],
+        "random_incorrects": [
+            "Allopatric isolation brought about reproductive isolation.",
+            "The surface water cools.",
+            "a higher mean weight compared with members of the original population",
+            "endotherm."
+        ]
+    },
+    {
+        "id": 16,
+        "question": "The Krebs cycle in humans occurs in the",
+        "correct_answer": "mitochondrial matrix",
+        "other_choices": [
+            "inner mitochondrial membrane",
+            "outer mitochondrial membrane",
+            "intermembrane space"
+        ],
+        "random_incorrects": [
+            "removing some of reactant C",
+            "Differences in the timing and expression levels of different genes leads to structural and functional differences.",
+            "Heterozygous individuals will show no symptoms.",
+            "Phytochrome"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Which group is composed entirely of individuals who maintained that species are fixed (i.e., unchanging)?",
+        "correct_answer": "Aristotle, Linnaeus, and Cuvier",
+        "other_choices": [
+            "Aristotle, Cuvier, and Lamarck",
+            "Linnaeus, Cuvier, and Lamarck",
+            "Lyell, Linnaeus, and Lamarck"
+        ],
+        "random_incorrects": [
+            "Mutation",
+            "Phenotype is often the result of compromise.",
+            "Earth is a few thousand years old, and populations are unchanging.",
+            "NAD+ + H+ + 2e- \u2192 NADH"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Heterozygote advantage should be most closely linked to which of the following?",
+        "correct_answer": "stabilizing selection",
+        "other_choices": [
+            "sexual selection",
+            "random selection",
+            "directional selection"
+        ],
+        "random_incorrects": [
+            "The bonds linking the monomers of starch differ in shape from the bonds linking the monomers of cellulose.",
+            "Lamarck.",
+            "5\u2032-C-A-U-3\u2032",
+            "longitudinal section of a shoot tip"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "The normal pH of the cytosol is about 7.2. Most enzymes in the lysosome, however, are only active at a pH of 5. This suggests that",
+        "correct_answer": "protons are actively pumped into the lysosome",
+        "other_choices": [
+            "only acidic substances can undergo enzymatic processing in lysosomes",
+            "most enzymes in the lysosome are incapable of catalyzing substrates inside the lysosome",
+            "enzymes in the lysosome are released to the cytosol"
+        ],
+        "random_incorrects": [
+            "mistakes in translation of structural genes.",
+            "The number of chromosomes is reduced.",
+            "Water moves from the surrounding water into the potato.",
+            "All cells are surrounded by a plasma membrane."
+        ]
+    }
+]

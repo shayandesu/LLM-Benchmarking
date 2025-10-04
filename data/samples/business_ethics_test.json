@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "The Anglo-American model being considered the best model in light of the recession in the late 2000s.",
+        "correct_answer": "1,2,3",
+        "other_choices": [
+            "1,3,4",
+            "2,3,4",
+            "1,2,3,4"
+        ],
+        "random_incorrects": [
+            "Environmental management systems, ISO14001, EMAS",
+            "Shareholders, Care and Skill, Diligence",
+            "Social accountability standard, SA 8000",
+            "To make a profit"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "What are the three differing types of stakeholder theory according to Donaldson and Preston (1995)?",
+        "correct_answer": "Normative, Descriptive and Instrumental",
+        "other_choices": [
+            "Normative, Descriptive and Economic",
+            "Normative, Moral and Instrumental",
+            "Political, Descriptive and Instrumental"
+        ],
+        "random_incorrects": [
+            "Absolutism, Relativism",
+            "Moral imagination",
+            "preference utilitarianism",
+            "Cryptocurrencies, Cheap, Secure, Financial crime"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "When negotiating using unethical practices, businesses can risk _______, if the negotiations are part of a longer-term business association, as well as a ___________ and __________, as negotiations can impact company image and stymy progress.",
+        "correct_answer": "Damaged relationships, Sullied reputation, Lost opportunities",
+        "other_choices": [
+            "Rigid negotiations, Enhanced reputation, Greater opportunities",
+            "Rigid negotiations, Sullied Reputation, Lost opportunities",
+            "Damaged relationships, Rigid negotiations, Lost opportunities"
+        ],
+        "random_incorrects": [
+            "Professional, Organizational, Personal, Organizational",
+            "Supermarket industry",
+            "Social Contract",
+            "Cryptocurrencies, Cheap, Secure, Financial crime"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Sustainability can broadly be defined as",
+        "correct_answer": "The long-term maintenance of systems according to environmental, economic and social considerations.",
+        "other_choices": [
+            "The short-term maintenance of systems according to environmental, economic and social considerations",
+            "The long-term maintenance of processes according to environmental, economic and cultural considerations.",
+            "The short-term maintenance of systems according to environmental, political and social considerations."
+        ],
+        "random_incorrects": [
+            "Independent, Perpetual, Owns its own assets",
+            "Damaged relationships, Sullied reputation, Lost opportunities",
+            "Globalisation, Cultural, Legal, Accountability",
+            "Proactive, Groups, Under-represented, Increase"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "A company may become insolvent if it",
+        "correct_answer": "cannot pay creditors in full after realisation of its assets",
+        "other_choices": [
+            "has negative working capital",
+            "cannot meet its budgeted level of profit",
+            "makes a loss"
+        ],
+        "random_incorrects": [
+            "Codes of ethics, Internet - social media and networking",
+            "1,3,4",
+            "Corporate rights, Corporate effect, Stakeholder",
+            "Gig, Flexibility, Risk, Social welfare structures"
+        ]
+    },
+    {
+        "id": 5,
+        "question": " ______ is an employee's preferred ratio between work-related and non-work-related activities which, due to intensification of work and technological shifts, has become a hotly contested issue in recent years.",
+        "correct_answer": "Work-life balance",
+        "other_choices": [
+            "Presenteeism",
+            "Absenteeism",
+            "Work-play balance"
+        ],
+        "random_incorrects": [
+            "Intrusive, Artificial, Consumerism, Insecurity, Social Stereotypes",
+            "Corporate political activity, Lobbying, Legal, Campaigning",
+            "Consumer privacy",
+            "Minimizing The Influence Of Stakeholder Information On The Firm"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Businesses engage in social accounting due to demands from _________, in order to identify ________, to improve ___________ and to encourage _________ and ___________",
+        "correct_answer": "Stakeholders, Risks, Stakeholder management, Accountability, Transparency",
+        "other_choices": [
+            "Stakeholders, Accountability, Transparency, Risks, Stakeholder Management",
+            "Stakeholders, Accountability, Risks, Stakeholders, Stakeholder Management",
+            "Stakeholders, Stakeholder Management, Transparency, Risks, Accountability"
+        ],
+        "random_incorrects": [
+            "Social consensus, Temporal immediacy, Proximity",
+            "Interest, Uncertain, Speculative, Tangible assets",
+            "Flexible",
+            "Absolutism, Relativism"
+        ]
+    },
+    {
+        "id": 7,
+        "question": " Although the benefit and contribution of civil society in encouraging sustainability, lobbying on important issues and helping the needy are taken for granted in many places, in many other countries, such as _____ and ______ civil society is far less developed than in, for instance, _______.",
+        "correct_answer": "Russia, China, Britain",
+        "other_choices": [
+            "Norway, China, Russia",
+            "Britain, United States, Australia",
+            "Canada, Russia, United States"
+        ],
+        "random_incorrects": [
+            "Minimizing The Influence Of Stakeholder Information On The Firm",
+            "Social responsibility, Collaboration, Process, Frameworks",
+            "Proactive, Groups, Under-represented, Increase",
+            "Personal values"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Which of the three following organisational characteristics of small businesses tend to characterise their engagement with business related issues?",
+        "correct_answer": "Informal relationships, owner and family member influence on the organisation, lack of organisational resources",
+        "other_choices": [
+            "Size and complexity, owner and family member influence on the organisation, shareholder and stakeholder power",
+            "Lack of organisational resources, size and complexity, owner and family member influence",
+            "Bureaucratic and formal organisational structure, lack of organisational resources, conflicts of interest"
+        ],
+        "random_incorrects": [
+            "Damaged relationships, Sullied reputation, Lost opportunities",
+            "Rehumanizing",
+            "Green Marketing",
+            "Russia, China, Britain"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "The ___________, otherwise known as _________ was launched in 1997 and is a global workplace standard that covers key labour rights such as working hours, forced labour and discrimination, with compliance being certified by independent auditors.",
+        "correct_answer": "Social accountability standard, SA 8000",
+        "other_choices": [
+            "Social accountability standard, SA 9000",
+            "Sarbanes-Oxley Act, SA 8000",
+            "Sarbanes-Oxley Act, SA 9000"
+        ],
+        "random_incorrects": [
+            "Increase Revenue",
+            "Consumer vulnerability",
+            "A theory which states that an action is morally right if it promotes the greatest good for the greatest number",
+            "Informal relationships, owner and family member influence on the organisation, lack of organisational resources"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "______ are the obligations of workers towards their employer, based on individual contracts and wider employment laws.",
+        "correct_answer": "Employee duties",
+        "other_choices": [
+            "Employee rights",
+            "Employee rights",
+            "Employer duties"
+        ],
+        "random_incorrects": [
+            "Down, Involvement, Remuneration, Compensation",
+            "Personal values",
+            "Consumer privacy",
+            "Gig, Flexibility, Risk, Social welfare structures"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Typical advertising regulatory bodies suggest, for example that adverts must not: encourage _________, cause unnecessary ________ or _____, and must not cause _______ offence.",
+        "correct_answer": "Unsafe practices, Distress, Fear, Serious",
+        "other_choices": [
+            "Unsafe practices, Wants, Fear, Trivial",
+            "Safe practices, Wants, Jealousy, Trivial",
+            "Safe practices, Distress, Jealousy, Serious"
+        ],
+        "random_incorrects": [
+            "Minimizing The Influence Of Stakeholder Information On The Firm",
+            "Social licence to operate",
+            "Shareholders, Care and Skill, Diligence",
+            "Moral imagination"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Factors that impact ethical decision making can be broadly broken down into ________ factors, related to the unique characteristics of a person, and _________ factors, which are features of the person's environment or the particular issue.",
+        "correct_answer": "Individual, Situational",
+        "other_choices": [
+            "Tailored, Individual",
+            "Situational, Individual",
+            "Situational, Tailored"
+        ],
+        "random_incorrects": [
+            "Absolutism, Relativism",
+            "1,2,3",
+            "Civil, Relations, Outcomes",
+            "To make a profit"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "According to Mitchell et al (1997) ______, the perceived ability of a stakeholder to influence organisational action, ________ whether the organisation perceives the stakeholder's actions as desirable, proper and appropriate and ________, the immediacy of attention the stakeholder claims require, determine stakeholder ________.",
+        "correct_answer": "Power, Legitimacy, Urgency, Salience",
+        "other_choices": [
+            "Power, Legitimacy, Salience Urgency",
+            "Legitimacy, Urgency, Salience, Power",
+            "Salience, Power, Urgency, Legitimacy"
+        ],
+        "random_incorrects": [
+            "The long-term maintenance of systems according to environmental, economic and social considerations.",
+            "Increase Revenue",
+            "Healthy and safe working conditions",
+            "Public services, social, economic and environmental"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "According to Evan and Freeman (1993), the Principle of ________ and the Principle of _______ can be used in a specific situation to determine who constitutes a _______.",
+        "correct_answer": "Corporate rights, Corporate effect, Stakeholder",
+        "other_choices": [
+            "Corporate deniability, Corporate effect, Stakeholder",
+            "Corporate rights, Corporate responsibility, Stakeholder",
+            "Corporate rights, Corporate effect, Shareholder"
+        ],
+        "random_incorrects": [
+            "That it is in an organization's own best interest to act in an ethical way",
+            "Boundaryless, Control information, Public spaces",
+            "Social policies, Social programmes and Social impacts",
+            "To make a profit"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Under ethical ________ objective moral principles can be rationally determined, while ethical under ________ morality is both context dependant and subjective.",
+        "correct_answer": "Absolutism, Relativism",
+        "other_choices": [
+            "Normativity, Relativism",
+            "Relativism, Absolutism",
+            "Absolutism, Normativity"
+        ],
+        "random_incorrects": [
+            "Damaged relationships, Sullied reputation, Lost opportunities",
+            "Social licence to operate",
+            "Social accounting, Financial accounting.",
+            "Moral imagination"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "The Private Sector Social Enterprise Model.",
+        "correct_answer": "1,2,3",
+        "other_choices": [
+            "1,2,4",
+            "2,3,4",
+            "1,2,3,4"
+        ],
+        "random_incorrects": [
+            "Power, Legitimacy, Urgency, Salience",
+            "Cryptocurrencies, Cheap, Secure, Financial crime",
+            "Consumer privacy",
+            "Social consensus, Temporal immediacy, Proximity"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "The degree to which corporate decisions, policies, activities and impacts are acknowledged and made visible to relevant stakeholders is known as ________",
+        "correct_answer": "Corporate Transparency",
+        "other_choices": [
+            "Corporate Opaqueness",
+            "Corporate Openness",
+            "Corporate Visibility"
+        ],
+        "random_incorrects": [
+            "The only social responsibility of business is to its shareholders",
+            "Denial of injury, Appeal to higher loyalties, Metaphor of the ledger",
+            "Cryptocurrencies, Cheap, Secure, Financial crime",
+            "Social Contract"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Which of the following is not one the underlying principles of the corporate governance Combined Code of Practice?",
+        "correct_answer": "Acceptability",
+        "other_choices": [
+            "Openness",
+            "Integrity",
+            "Availability"
+        ],
+        "random_incorrects": [
+            "Gig, Flexibility, Risk, Social welfare structures",
+            "The long-term maintenance of systems according to environmental, economic and social considerations.",
+            "Corporate rights, Corporate effect, Stakeholder",
+            "Damaged relationships, Sullied reputation, Lost opportunities"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "The enforcement of company privacy is complex as corporations are somewhat __________, as there are few clear barriers to define their limits, it is difficult to _________ due to the number of individuals involved and much corporate activity takes place in ________.",
+        "correct_answer": "Boundaryless, Control information, Public spaces",
+        "other_choices": [
+            "Boundaryless, Control information, Private spaces",
+            "Public spaces, Maintain individual privacy, Private spaces",
+            "Private spaces, Maintain individual privacy, Public spaces"
+        ],
+        "random_incorrects": [
+            "Globalisation, Cultural, Legal, Accountability",
+            "To make a profit",
+            "The only social responsibility of business is to its shareholders",
+            "That it is in an organization's own best interest to act in an ethical way"
+        ]
+    }
+]

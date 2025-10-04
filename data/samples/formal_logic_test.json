@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": " Identify the conclusion of the following argument. There are those who use predicate variables; the values of these variables are attributes. Predicates are wanted in all sentences regardless of whether there are attributes to refer to. The dummy predicate 'F' is wanted generally for expository purposes. If we are going to quantify over attributes and refer to them, then clarity is served by using recognizable variables and distinctive names for the purposes, and not mixing these up with the predicates. (Quine, Philosophy of Logic)",
+        "correct_answer": "If we are going to quantify over attributes and refer to them, then clarity is served by using recognizable variables and distinctive names for the purposes, and not mixing these up with the predicates.",
+        "other_choices": [
+            "There are those who use predicate variables; the values of these variables are attributes.",
+            "Predicates are wanted in all sentences regardless of whether there are attributes to refer to.",
+            "The dummy predicate 'F' is wanted generally for expository purposes."
+        ],
+        "random_incorrects": [
+            "Tdc",
+            "(F \u2283 E) \u2228 (~S \u2283 C)",
+            "(F \u2283 ~E) \u2228 (C \u2261 ~S)",
+            "Either Marina reads a Percy Jackson book or Ashleigh does not stop by just in case both Russell makes dinner and Izzy doesn't play Minecraft."
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Select the best translation into predicate logic: Cecilia breaks my heart if, and only if, Maria is either a problem or a girl.",
+        "correct_answer": "Bc \u2261 (Pm \u2228 Gm)",
+        "other_choices": [
+            "Bc \u2261 (Pm \u2022 Gm)",
+            "Bc \u2283 (Pm \u2228 Gm)",
+            "Cb \u2283 (Pm \u2022 Gm)"
+        ],
+        "random_incorrects": [
+            "Invalid. Counterexample when T and W are true and U is false",
+            "(\u2203x)(Ax \u2022 ~Ix)",
+            "Utilitarian theory is embarrassed by the possibility of utility monsters.",
+            "Some houses are bigger than every apartment."
+        ]
+    },
+    {
+        "id": 2,
+        "question": " Select the best translation into predicate logic. All jellybeans are sweeter than all fruit. (Fx: x is a fruit; Jx: x is a jellybean; Sxy: x is sweeter than y)",
+        "correct_answer": "(\u2200x)[Jx \u2283 (\u2200y)(Fy \u2283 Sxy)]",
+        "other_choices": [
+            "(\u2200x)[Fx \u2283 (\u2200y)(Jy \u2283 Sxy)]",
+            "(\u2200x)(\u2200y)[(Fx \u2022 Jy) \u2022 Sxy]",
+            "(\u2200x)(\u2200y)[Sxy \u2283 (Fy \u2022 Jx)]"
+        ],
+        "random_incorrects": [
+            "Invalid. Counterexample when E and F are true and G is false",
+            "~A",
+            "Invalid. Counterexample when I is true and H and J are false",
+            "Invalid. Counterexample when X is true and Y and Z are false"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Select the best translation into predicate logic: Abdul and Cleopatra are Egyptian.",
+        "correct_answer": "Ea \u2022 Ec",
+        "other_choices": [
+            "Ea \u2022 c",
+            "Ae \u2228 Ce",
+            "Ex \u2022 Ey"
+        ],
+        "random_incorrects": [
+            "(\u2203x)[(Hx \u2022 Bx) \u2022 Mx]",
+            "(\u2200x)(Fx \u2283 Sx)",
+            "We shouldn't abolish capital punishment.",
+            "(\u2203x)(Fx \u2022 Lx)"
+        ]
+    },
+    {
+        "id": 4,
+        "question": " Which of the given formulas of PL is the best symbolization of the following sentence?\nEither England's importing beef is a necessary condition for France's subsidizing agriculture or China promotes human rights given that South Africa doesn't supply diamonds.",
+        "correct_answer": "(F \u2283 E) \u2228 (~S \u2283 C)",
+        "other_choices": [
+            "(E \u2283 F) \u2228 (C \u2261 ~S)",
+            "(F \u2283 E) \u2228 (~S \u2261 C)",
+            "(E \u2283 F) \u2228 (S \u2283~C)"
+        ],
+        "random_incorrects": [
+            "P \u2261 (D \u2022 G)",
+            "~H",
+            "It is wrong for society to kill a murderer.",
+            "(\u2203x)[(Hx \u2022 Bx) \u2022 Mx]"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "Identify the conclusion of the following argument. The sense of a term is supposed to determine its reference. But reference can vary without any difference in thought. So, the senses of terms must be able to vary without variation in thought. So, our thoughts do not determine the meanings of our terms; meanings are not in the head. (Hilary Putnam)",
+        "correct_answer": "Our thoughts do not determine the meanings of our terms; meanings are not in the head.",
+        "other_choices": [
+            "The sense of a term is supposed to determine its reference.",
+            "But reference can vary without any difference in thought.",
+            "Reference can vary without any difference in thought."
+        ],
+        "random_incorrects": [
+            "Lt \u2228 Le",
+            "~H",
+            "(\u2203x)(Fx \u2022 Lx)",
+            "(\u2200x)[Kx \u2283 (\u2200y)(Py \u2283 Lxy)]"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Select the best translation into predicate logic. Earth isn't bigger than Jupiter. (e: Earth; j: Jupiter; Bxy: x is bigger than y)",
+        "correct_answer": "~Bej",
+        "other_choices": [
+            "~Bje",
+            "Bej",
+            "Bje~"
+        ],
+        "random_incorrects": [
+            "(\u2203x)[Cx \u2022 (\u2200y)(Py \u2283 Wxy)]",
+            "(\u2200x)(Rx \u2283 Ax)",
+            "(\u2200x)(Ax \u2283 ~Px)",
+            "Options A and B"
+        ]
+    },
+    {
+        "id": 7,
+        "question": " Which of the following propositions is not an immediate (one-step) consequence in PL of the given premises?\nI \u2283 (J \u2261 K)\n(J \u2261 K) \u2283 (L \u2228 M)\nI \u2283 ~L",
+        "correct_answer": "~L \u2283 (J \u2261 K)",
+        "other_choices": [
+            "~L",
+            "J \u2261 K",
+            "I \u2283 (L \u2228 M)"
+        ],
+        "random_incorrects": [
+            "Sc \u2261 Ej",
+            "Consistent. Consistent valuation when E is true and F, G, H, I, and J are false",
+            "(G \u2228 H) \u2283 ~I",
+            "Some cookies have oatmeal. If something's not being a cookie entails that it doesn't have chocolate chips, then this cookie doesn't have oatmeal. So this cookie doesn't have oatmeal."
+        ]
+    },
+    {
+        "id": 8,
+        "question": " Use the following key to translate the given formula of PL to natural, English sentences.\nA: Marina reads a Percy Jackson book.\nB: Izzy plays Minecraft.\nC: Emily stops working.\nD: Russell makes dinner.\nE: Ashleigh stops by.\n(A \u2228 ~E) \u2261 (D \u2022 ~B)",
+        "correct_answer": "Either Marina reads a Percy Jackson book or Ashleigh does not stop by just in case both Russell makes dinner and Izzy doesn't play Minecraft.",
+        "other_choices": [
+            "Either Marina reading a Percy Jackson book or Ashleigh not stopping by is a necessary condition for both Russell making dinner and Izzy not playing Minecraft.",
+            "Either Marina reading a Percy Jackson book or Ashleigh not stopping by is a necessary and sufficient condition for Russell making dinner and Izzy playing Minecraft.",
+            "Marina reads a Percy Jackson book unless Ashleigh stops by if, and only if, both Russell makes dinner and Izzy doesn't play Minecraft."
+        ],
+        "random_incorrects": [
+            "Invalid. Counterexample when E and F are true and G is false",
+            "Neither logically equivalent nor contradictory, but consistent",
+            "If it's both not the case that Izzy plays Minecraft and Ashleigh stops by then Russell makes dinner.",
+            "Ijwk"
+        ]
+    },
+    {
+        "id": 9,
+        "question": " Identify the antecedent of the following conditional proposition: The restaurant does not have peas, so instead they serve corn and potatoes.",
+        "correct_answer": "The restaurant does not have peas.",
+        "other_choices": [
+            "The restaurant has peas.",
+            "The restaurant serves corn.",
+            "The restaurant serves potatoes."
+        ],
+        "random_incorrects": [
+            "Lj",
+            "Invalid. Counterexample when E and F are true and G is false",
+            "(\u2200x)[Jx \u2283 (\u2200y)(Fy \u2283 Sxy)]",
+            "Either Marina not reading a Percy Jackson book or Izzy not playing Minecraft entails that Emily stops working."
+        ]
+    },
+    {
+        "id": 10,
+        "question": " Select the best English interpretation of the given proposition, using the following translation key: Ax: x is an apartment Hx: x is a house Lx: x is large Bxy: x is bigger than y (\u2203x)[(Ax \u2022 Lx) \u2022 (\u2203y)(Hy \u2022 Bxy)]",
+        "correct_answer": "Some large apartments are bigger than some houses.",
+        "other_choices": [
+            "Some large houses are bigger than some apartments.",
+            "Some houses are bigger than all large apartments.",
+            "Some houses are bigger thatn some large apartments."
+        ],
+        "random_incorrects": [
+            "It's not the case that Marina's reading a Percy Jackson book entails that Izzy plays Minecraft, but Izzy's playing Minecraft does entail that Ashleigh doesn't stop by.",
+            "Either Marina not reading a Percy Jackson book or Izzy not playing Minecraft entails that Emily stops working.",
+            "(\u2203x)(Ax \u2022 ~Ix)",
+            "Bl \u2283 Sk"
+        ]
+    },
+    {
+        "id": 11,
+        "question": " Select the best translation into predicate logic:: Some blue herons migrate.",
+        "correct_answer": "(\u2203x)[(Hx \u2022 Bx) \u2022 Mx]",
+        "other_choices": [
+            "(\u2200x)[(Hx \u2022 Bx) \u2022 Mx]",
+            "(\u2203x)[(Hx \u2022 Bx) \u2283 Mx]",
+            "(\u2200x)[(Hx \u2022 Bx) \u2283 Mx]"
+        ],
+        "random_incorrects": [
+            "Lj",
+            "Consistent. Consistent valuation when E is true and F, G, H, I, and J are false",
+            "(\u2203x)(Sx \u2022 Wx)",
+            "Consistent. Consistent valuation when A and D are true and B and C are false"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Construct a complete truth table for the following argument. Then, using the truth table, determine whether the argument is valid or invalid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)\nI \u2261 ~J\nI \u2228 J / I",
+        "correct_answer": "Invalid. Counterexample when J is true and I is false",
+        "other_choices": [
+            "Valid",
+            "Invalid. Counterexample when I and J are true",
+            "Invalid. Counterexample when I is true and J is false"
+        ],
+        "random_incorrects": [
+            "Invalid. Counterexample when Q, S, and R are false",
+            "(\u2203x)(Fx \u2022 Lx)",
+            "(\u2200x)(Ax \u2283 ~Px)",
+            "(\u2200x)[Bx \u2283 (\u2203y)(Ny \u2022 Lxy)]"
+        ]
+    },
+    {
+        "id": 13,
+        "question": " Use indirect truth tables to determine whether the following argument is valid. If the argument is invalid, choose an option which presents a counterexample. (There may be other counterexamples as well.)\nL \u2283 [(M \u2228 ~N) \u2283 O]\n(N \u2283 O) \u2283 (~P \u2283 Q)\nR \u2283 ~Q / L \u2283 (R \u2283 P)",
+        "correct_answer": "Invalid. Counterexample when L, N, and R are true and M, O, P, and Q are false",
+        "other_choices": [
+            "Valid",
+            "Invalid. Counterexample when L, M, O, Q, and R are true and N and P are false",
+            "Invalid. Counterexample when L, N, O, Q, and R are true and M and P are false"
+        ],
+        "random_incorrects": [
+            "Consistent. Consistent valuation when E is true and F, G, H, I, and J are false",
+            "Iwkj",
+            "(\u2203x)(Fx \u2022 Lx)",
+            "Sc \u2261 Ej"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Identify the antecedent of the following conditional proposition: The university raises tuition if both the governor approves of it and the board of trustees recommends it.",
+        "correct_answer": "The governor approves of it and the board of trustees recommends it.",
+        "other_choices": [
+            "The university raises tuition.",
+            "The governor approves of it.",
+            "The board of trustees recommends it."
+        ],
+        "random_incorrects": [
+            "U \u2283 (P \u2022 ~B)",
+            "Some large apartments are bigger than some houses.",
+            "Bl \u2283 Sk",
+            "Sc \u2261 Ej"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Select the best translation into predicate logic. David teaches Chris. (c: Chris; d: David; Txy: x teaches y)",
+        "correct_answer": "Tdc",
+        "other_choices": [
+            "Tcd",
+            "Tcc",
+            "dTc"
+        ],
+        "random_incorrects": [
+            "(\u2200x)(Ax \u2283 ~Px)",
+            "P",
+            "The Bees win their first game.",
+            "Ea \u2022 Ec"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Identify the conclusion of the following argument. Utilitarian theory is embarrassed by the possibility of utility monsters. A utility monster gets enormous gains in utility, greater than the utility lost by the sacrifices of others. The sacrifices of even large numbers of other people are outweighed by the gains of the utility monster. The theory seems to require that we all be sacrificed in the monste's maw in order to increase total utility. (Robert Nozick, Anarchy, State, and Utopia)",
+        "correct_answer": "Utilitarian theory is embarrassed by the possibility of utility monsters.",
+        "other_choices": [
+            "A utility monster gets enormous gains in utility.",
+            "A utility monster gets gains in utility greater than the utility lost by the sacrifices of others.",
+            "The sacrifices of even large numbers of other people are outweighed by the gains of the utility monster."
+        ],
+        "random_incorrects": [
+            "(\u2203x)[Cx \u2022 (\u2200y)(Py \u2283 Wxy)]",
+            "(G \u2228 H) \u2283 ~I",
+            "Bl \u2283 Sk",
+            "Psychology becomes again the path to fundamental problems."
+        ]
+    },
+    {
+        "id": 17,
+        "question": " Select the best translation into predicate logic: Some athletes don't get injured.",
+        "correct_answer": "(\u2203x)(Ax \u2022 ~Ix)",
+        "other_choices": [
+            "~Ia",
+            "~Ai",
+            "(\u2203x)(Ix \u2228 ~Ax)"
+        ],
+        "random_incorrects": [
+            "P \u2261 (D \u2022 G)",
+            "The governor approves of it and the board of trustees recommends it.",
+            "Either Marina not reading a Percy Jackson book or Izzy not playing Minecraft entails that Emily stops working.",
+            "Lt \u2228 Le"
+        ]
+    },
+    {
+        "id": 18,
+        "question": " Select the best translation into predicate logic. All kings are luckier than all paupers. (Kx: x is a king; Px: x is a pauper; Lxy: x is luckier than y)",
+        "correct_answer": "(\u2200x)[Kx \u2283 (\u2200y)(Py \u2283 Lxy)]",
+        "other_choices": [
+            "(\u2200x)[Kx \u2283 (\u2200y)(Lxy \u2283 Py)]",
+            "(\u2200x)(\u2200y)[(Kx \u2022 Py) \u2283 Lyx]",
+            "(\u2200x)[(Kx \u2022 (\u2200y)(Py)) \u2283 Lxy]"
+        ],
+        "random_incorrects": [
+            "U \u2283 (P \u2022 ~B)",
+            "None of the above",
+            "Invalid. Counterexample when I is true and H and J are false",
+            "L \u2228 ~L"
+        ]
+    },
+    {
+        "id": 19,
+        "question": " Construct a complete truth table for the following pairs of propositions. Then, using the truth tables, determine whether the statements are logically equivalent or contradictory. If neither, determine whether they are consistent or inconsistent. Justify your answers.\n~O \u2283 P and O \u2228 P",
+        "correct_answer": "Logically equivalent",
+        "other_choices": [
+            "Contradictory",
+            "Neither logically equivalent nor contradictory, but consistent",
+            "Inconsistent"
+        ],
+        "random_incorrects": [
+            "(\u2200x)[Cx \u2283 (\u2203y)(Sy \u2022 Gxy)]",
+            "The Bees win their first game.",
+            "U \u2283 (P \u2022 ~B)",
+            "Consistent. Consistent valuation when N and O are true and P and Q are false"
+        ]
+    }
+]

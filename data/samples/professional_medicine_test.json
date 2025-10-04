@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "A 42-year-old woman is brought to the emergency department 10 minutes after being involved in a high-speed motor vehicle collision in which she was a restrained passenger. On arrival, she has shortness of breath and abdominal pain. Her pulse is 135/min, respirations are 30/min, and blood pressure is 80/40 mm Hg. Breath sounds are decreased at the left lung base. An x-ray of the chest shows opacification of the left lower lung field with loss of the diaphragmatic shadow. Placement of a chest tube yields a small amount of air followed by greenish fluid. Which of the following is the most appropriate next step in management?",
+        "correct_answer": "Laparotomy",
+        "other_choices": [
+            "CT scan of the abdomen",
+            "CT scan of the chest",
+            "Thoracoscopy"
+        ],
+        "random_incorrects": [
+            "Erythromycin",
+            "indirect myofascial release",
+            "Bone marrow aspiration",
+            "Axillary-subclavian venous thrombosis"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "A 16-year-old high school student, whose prenatal course you have managed, delivers a 3256-g (7-lb 3-oz) baby girl during the night with the assistance of your associate. On morning rounds you note that the delivery records report that she had mildly elevated blood pressure during labor and sustained an estimated third-stage blood loss of 500 mL. Today blood pressure is 132/84 mm Hg, she is afebrile, and deep tendon reflexes are normal. The uterine fundus is firm and at the level of the umbilicus, and her perineum is slightly edematous. Hematocrit is 33%. She is cuddling her infant and normal bonding seems to be occurring. Which of the following is the most important next step in management?",
+        "correct_answer": "Provide education for well-baby care",
+        "other_choices": [
+            "Begin oral methyldopa",
+            "Institute fundal massage",
+            "Order daily sitz baths"
+        ],
+        "random_incorrects": [
+            "Pericardiocentesis",
+            "Refer the patient to a child psychiatrist",
+            "Avoids the concern for reversion to virulence",
+            "Clindamycin"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "A 22-year-old woman comes to the office because of a 3-day history of cold symptoms and a 1-week history of progressive fatigue. Six weeks ago, she received a kidney transplant from a living, related donor. Immediately after the operation, she received monoclonal anti-CD3 therapy. Current medications are azathioprine, cyclosporine, and prednisone. Her temperature is 39\u00b0C (102.2\u00b0F). Physical examination shows a well-healed surgical scar. Serum studies show that her urea nitrogen and creatinine concentrations have tripled. A diagnosis of allograft rejection is suspected. In addition, this patient's clinical presentation is best explained by an infection with which of the following agents?",
+        "correct_answer": "BK virus",
+        "other_choices": [
+            "Adenovirus",
+            "Epstein-Barr virus",
+            "Herpes simplex virus"
+        ],
+        "random_incorrects": [
+            "Vitamin D deficiency",
+            "Bipolar disorder",
+            "Inactivation of cellular p53",
+            "P2 louder than A2"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "A 32-year-old man and his 29-year-old wife come to the office for evaluation for infertility. The wife's gynecologist has reported that her anatomic and physiologic evaluation disclosed no abnormalities and that assessment of potential male factors is needed. The husband is 188 cm (6 ft 3 in) tall with fair skin and little facial hair. He has mild gynecomastia and small, firm testicles. No sperm are seen on semen analysis. Which of the following tests is most likely to establish the underlying cause of this couple's infertility?",
+        "correct_answer": "Karyotype from peripheral leukocytes",
+        "other_choices": [
+            "Serum estrogen and testosterone concentrations",
+            "Serum follicle-stimulating hormone and luteinizing hormone concentrations",
+            "Serum prolactin concentration"
+        ],
+        "random_incorrects": [
+            "Influenza virus vaccine",
+            "The infant has a 50% risk for hemophilia",
+            "Branch of the thyrocervical trunk",
+            "Normal development"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "A 22-year-old man comes to the physician for a routine health maintenance examination. He feels well. He has had a painless left scrotal mass since childhood. Examination shows a 6-cm, soft, nontender left scrotal mass that transilluminates; there are no bowel sounds in the mass. Examination of the testis shows no abnormalities. Which of the following is the most likely cause of the mass?",
+        "correct_answer": "Persistence of a patent processus vaginalis",
+        "other_choices": [
+            "Accumulation of scrotal adipose tissue",
+            "Cryptorchidism of the left testis",
+            "Dilation of the pampiniform plexus of veins around the testis"
+        ],
+        "random_incorrects": [
+            "Cyclin-dependent kinases",
+            "Advise the patient to discontinue his bedtime drink of alcohol",
+            "Do endotracheal intubation",
+            "Help the mother deal with her anger and educate her regarding the potential benefit to her son and others if the father's chromosome studies are done"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "A 29-year-old Hispanic woman, gravida 3, para 3, comes to the office because of recurrent low back pain during the past year. Rest and analgesics usually eradicate the pain within 2 weeks. However, the pain seems to recur every 2 to 3 months. Medical history is remarkable for gestational diabetes mellitus during her pregnancies. She takes no medications except for an oral contraceptive. She walks 3 miles daily for exercise and works as a sales representative for a computer software company. She is 165 cm (5 ft 5 in) tall and weighs 100 kg (220 lb); BMI is 37 kg/m2 . Vital signs are normal, and physical examination discloses no abnormalities. Which of the following is the most appropriate next step?",
+        "correct_answer": "Recommend beginning a weight loss program",
+        "other_choices": [
+            "Administer an epidural injection of methylprednisolone",
+            "Order MRI of the lumbosacral spine",
+            "Order x-rays of the lumbosacral spine"
+        ],
+        "random_incorrects": [
+            "Removal of the nail through endoscopic esophagogastroscopy",
+            "Somatic symptom disorder",
+            "Medication-induced suppression of central respiratory drive",
+            "Vitamin D deficiency"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "A 16-year-old boy is admitted to the emergency department because of a knife wound to the left side of his chest. An x-ray of the chest shows an air-fluid level in the left side of the chest, partial collapse of the left lung, and elevation of the stomach bubble. The mediastinum is in the midline. Which of the following is the most likely diagnosis?",
+        "correct_answer": "Hemopneumothorax, not under tension",
+        "other_choices": [
+            "Hemothorax, not under tension",
+            "Pneumothorax, not under tension",
+            "Tension hemopneumothorax"
+        ],
+        "random_incorrects": [
+            "fibromyalgia",
+            "Dissection of the aorta",
+            "chronic lymphocytic leukemia",
+            "Subarachnoid hemorrhage"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "A 64-year-old woman comes to the physician because of a 5-month history of increasing shortness of breath, sore throat, and a cough productive of a small amount of white phlegm. Over the past week, she has had nausea related to excess coughing. Over the past year, she has had a 3.2-kg (7-lb) weight loss. She has asthma treated with theophylline and inhaled \u03b2-adrenergic agonists and corticosteroids. She has smoked one pack of cigarettes daily for 44 years and drinks one alcoholic beverage daily. She appears thin. Examination shows a 2-cm, nontender lymph node in the right supraclavicular area. Examination shows no other abnormalities. An x-ray of the chest shows a large right lower lobe density. A CT scan of the chest shows a 7.5 x 7.5 x 6-cm right lower lobe mass with some scattered calcifications. The lesion abuts the posterior chest wall without clear invasion. There are right lower peritracheal, precarinal, right hilar, and subcarinal lymph nodes. There is a 1.5-cm mass in the right adrenal gland. A biopsy specimen of the lung mass is most likely to show which of the following?",
+        "correct_answer": "Non-small cell lung carcinoma",
+        "other_choices": [
+            "Mesothelioma",
+            "Metastatic adenocarcinoma of the breast",
+            "Multiple endocrine neoplasia"
+        ],
+        "random_incorrects": [
+            "Foramen ovale",
+            "aortic stenosis",
+            "Nortriptyline",
+            "Acting out"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "A 33-year-old woman comes to the physician because of a 2-day history of mild nausea, increased urinary urgency and frequency, and constipation. She also has had a 4.5-kg (10-lb) weight loss during the past 2 weeks and a 3-week history of vaginal bleeding. Pelvic examination shows a nodular cervix with an irregular, friable posterior lip, and a rock-hard, irregular, immobile pelvic mass that extends across the pelvis. Examination of biopsy specimens from the cervix and anterior wall of the vagina show well-differentiated keratinizing squamous cell carcinoma. Which of the following best describes the pathogenesis of this patient's disease?",
+        "correct_answer": "Inactivation of cellular p53",
+        "other_choices": [
+            "Insertion of viral promotors adjacent to cellular growth factor genes",
+            "Specialized transduction",
+            "Transactivation of cellular growth factor genes by TAX"
+        ],
+        "random_incorrects": [
+            "P2 louder than A2",
+            "Basement membrane",
+            "Medication-induced suppression of central respiratory drive",
+            "No treatment is needed at this time"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "A 15-year-old girl is brought to the office by her mother because of abdominal pain and constipation for the past several weeks. Her mother says, \"She is getting almost all A's in school and she is on the track team.\" You ask the patient about her diet and she responds, \"I'm kind of a picky eater.\" She requests a laxative to help with her constipation. She is 158 cm (5 ft 2 in) tall and weighs 43 kg (95 lb); BMI is 18 kg/m2 . Pulse is 65/min. Specific additional history should be obtained regarding which of the following?",
+        "correct_answer": "Menstrual history",
+        "other_choices": [
+            "Color, caliber, and frequency of bowel movements",
+            "Exposure to sexually transmitted diseases",
+            "Family history of irritable bowel syndrome"
+        ],
+        "random_incorrects": [
+            "Attention-deficit/hyperactivity disorder",
+            "The patient's perception that the physician is uncaring",
+            "Treat the symptoms",
+            "Help the mother deal with her anger and educate her regarding the potential benefit to her son and others if the father's chromosome studies are done"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "A 22-year-old male presents to the office with a\u00a05-day\u00a0history of diarrhea after completing his third course of antibiotics for mastoiditis. Physical examination reveals vague generalized abdominal pain on palpation. Culture on hektoen enteric agar is positive. The most likely etiologic agent causing the diarrhea is",
+        "correct_answer": "Salmonella typhi",
+        "other_choices": [
+            "Clostridium difficile",
+            "Entamoeba histolytica",
+            "Giardia lamblia"
+        ],
+        "random_incorrects": [
+            "Superficial inguinal",
+            "Inability of leukocytes to kill intracellular microorganisms",
+            "Presynaptic neuromuscular junction",
+            "Dermatomyositis"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "During a study of renal glomeruli, a healthy animal kidney is kept in a vascular bath preparation at a constant afferent arterial pressure of 100 mm Hg. If the efferent arteriole is constricted with a vascular clamp, which of the following Starling forces is most likely to change in the glomeruli?",
+        "correct_answer": "Increased hydrostatic pressure",
+        "other_choices": [
+            "Decreased filtration coefficient (Kf)",
+            "Decreased hydrostatic pressure",
+            "Decreased oncotic pressure"
+        ],
+        "random_incorrects": [
+            "Determination of serum digoxin level",
+            "Adverse effect of fluoxetine therapy",
+            "Dermatomyositis",
+            "Vitamin D deficiency"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "A 37-year-old woman with right lower extremity edema is evaluated because of the sudden onset of shortness of breath and pleuritic chest pain. A diagnosis of pulmonary embolism is made. Which of the following signs, if present on physical examination, would be the most specific indicator of pulmonary arterial hypertension in this patient?",
+        "correct_answer": "P2 louder than A2",
+        "other_choices": [
+            "Increased jugular venous pressure",
+            "Peripheral edema",
+            "Presence of an S3"
+        ],
+        "random_incorrects": [
+            "Ceftriaxone",
+            "Fatty acid oxidation",
+            "Chance of a type II error",
+            "Increased peripheral vascular resistance"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "A 25-year-old woman who is 19 weeks pregnant comes to the office for a prenatal examination. Her father had classic hemophilia. A karyotype obtained from an amniotic fluid sample of the patient shows that the fetus is XY. Which of the following should you tell the patient regarding her infant?",
+        "correct_answer": "The infant has a 50% risk for hemophilia",
+        "other_choices": [
+            "The infant will neither have hemophilia nor be a carrier",
+            "The infant has a 50% risk for being a carrier",
+            "The infant has a 75% risk for hemophilia"
+        ],
+        "random_incorrects": [
+            "Vitamin B12 (cyanocobalamin)",
+            "Recommend beginning a weight loss program",
+            "Case series",
+            "peripheral hyperalimentation"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "A 37-year-old Anglo-American man is admitted to the hospital for treatment for cocaine dependency. He says he has tried repeatedly to abstain from cocaine use but lives in a part of town where there are heavy drug sales. He did not like his hospital outpatient group but liked his single session at Cocaine Anonymous. Vital signs are temperature 37.0\u00b0C (98.6\u00b0F), pulse 70/min, respirations 16/min, and blood pressure 125/85 mm Hg. Physical examination shows a thin man with good muscle strength and no focal neurologic deficits. The patient is using insurance coverage through his wife but does not wish for his diagnosis to be disclosed to anyone. He is on probation after a conviction for aggravated robbery 3 years ago. There is also a warrant for his arrest for assault and battery. After listening to his requests and weighing your obligations, you should disclose this patient's diagnosis only to which of the following?",
+        "correct_answer": "Insurance company",
+        "other_choices": [
+            "His Cocaine Anonymous sponsor",
+            "His probation officer",
+            "His wife"
+        ],
+        "random_incorrects": [
+            "Cryotherapy",
+            "P2 louder than A2",
+            "Stage of disease",
+            "No treatment is needed at this time"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "An 8-year-old boy is brought to the office by his mother because of a 3-day history of fever, sore throat, and itchy eyes. He just returned from a weeklong summer camp that included hiking trips and swimming lessons in the camp-owned swimming pool. He has no history of major medical illness and receives no medications. He appears tired. His temperature is 39.4\u00b0C (102.9\u00b0F); other vital signs are within normal limits. Physical examination shows conjunctival injection and discharge and oropharyngeal erythema. The public health department reports an outbreak of similar symptoms among the other campers and camp volunteers. Which of the following is the most likely cause of this patient\u2019s symptoms?",
+        "correct_answer": "Adenovirus",
+        "other_choices": [
+            "Cytomegalovirus",
+            "Epstein-Barr virus",
+            "Influenza virus"
+        ],
+        "random_incorrects": [
+            "Hypogonadotropic hypogonadism",
+            "Paroxetine",
+            "P2 louder than A2",
+            "The patient's perception that the physician is uncaring"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "A 6-month-old male Hispanic infant is brought to the office by his parents because of intermittent swelling of his right scrotum that is more pronounced when he cries. The swelling has never been red or \"stuck.\" Vital signs are normal. A right inguinal hernia is confirmed on physical examination. In discussing repair of the hernia with the parents, it is most appropriate to inform them of which of the following?",
+        "correct_answer": "Herniorrhaphy should be scheduled at the earliest convenient time",
+        "other_choices": [
+            "Herniorrhaphy can be postponed until age 2 years because many hernias close spontaneously",
+            "Herniorrhaphy can be postponed until age 12 years because oligospermia does not develop before age 12",
+            "Herniorrhaphy should be scheduled as an emergency operation"
+        ],
+        "random_incorrects": [
+            "Adopt",
+            "Spleen",
+            "Transient tachypnea of newborn",
+            "Chronic lymphocytic thyroiditis (Hashimoto disease)"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "A 4-year-old boy is brought for a follow-up examination. He has a history of chronic recurrent otitis media and recently completed a 10-day course of antibiotics. His vital signs are within normal limits. Examination shows clear ear canals and intact tympanic membranes; a brown, irregular mass is visualized behind the tympanic membrane. Which of the following is the most likely explanation for these findings?",
+        "correct_answer": "Epithelial tissue proliferation",
+        "other_choices": [
+            "Lingual papillae loss",
+            "Middle ear effusion",
+            "Midface hypoplasia"
+        ],
+        "random_incorrects": [
+            "augment the labor with oxytocin",
+            "Urine protein concentration",
+            "The patient is at no increased risk",
+            "Neuroleptic malignant syndrome"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "While you are on rounds at a local nursing facility, the nurse mentions that your patient, a 79-year-old woman, appears to be a \"poor eater.\" She was admitted to the nursing facility 3 months ago from the hospital where she was treated for congestive heart failure. Her daughter had moved away from the area, and nursing home placement was necessary because the patient could no longer function independently. Her present medications include furosemide and digoxin. Physical examination is normal except for a weight loss of 3.5 kg (7 lb) during the past 3 months. In your conversation with the patient, she says, \"No, I'm not depressed, I just don't have an appetite anymore. Nothing tastes good to me. I have a little bit of nausea most of the time.\" Which of the following is the most appropriate initial diagnostic study?",
+        "correct_answer": "Determination of serum digoxin level",
+        "other_choices": [
+            "Chest x-ray",
+            "Complete blood count",
+            "Determination of serum albumin concentration"
+        ],
+        "random_incorrects": [
+            "Intraoperative angiography",
+            "Help the mother deal with her anger and educate her regarding the potential benefit to her son and others if the father's chromosome studies are done",
+            "referral for an upper endoscopy with biopsy",
+            "Superficial inguinal"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "A 19-year-old college student comes to the physician because of vaginal irritation and pain with urination for 5 days. Two weeks ago, she had streptococcal pharyngitis treated with amoxicillin. She has been sexually active with two partners over the past year; she uses condoms for contraception. Her last menstrual period was 1 week ago. Her temperature is 37.2\u00b0C (99\u00b0F), and blood pressure is 90/60 mm Hg. Pelvic examination shows erythema of the vulva and vagina and a thick white vaginal discharge. The pH of the discharge is 4. Which of the following is the most likely cause of these findings?",
+        "correct_answer": "Candidiasis",
+        "other_choices": [
+            "Bacterial vaginosis",
+            "Chlamydia trachomatis infection",
+            "Escherichia coli infection"
+        ],
+        "random_incorrects": [
+            "Preterm labor and delivery",
+            "Cyclin-dependent kinases",
+            "malabsorption of vitamins A, D, E, and K",
+            "Do endotracheal intubation"
+        ]
+    }
+]

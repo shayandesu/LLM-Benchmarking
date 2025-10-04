@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "The term 'culture industry', used by members of the Frankfurt School, referred to:",
+        "correct_answer": "the way in which cultural products were bought and sold for profit",
+        "other_choices": [
+            "the globalization of culture through new technologies",
+            "the development of subcultures and counter-cultures in society",
+            "the way in which industrialization had created new means of communication"
+        ],
+        "random_incorrects": [
+            "it has increased and is no longer confined to a hedonistic youth subculture",
+            "working at home for an outside employer, using information technology",
+            "Auguste Comte",
+            "King's Grandsons, Lord High Treasurer, Companions of the Bath"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "The concept of gemeinschaft developed by Ferdinand T\u00f6nnies describes basically the same relational characteristics as",
+        "correct_answer": "mechanical solidarity",
+        "other_choices": [
+            "organic solidarity",
+            "gesellschaft",
+            "anomie"
+        ],
+        "random_incorrects": [
+            "power, domination, and conflict",
+            "putting an end to privatization",
+            "participant observation",
+            "an image of how people in the wider society might perceive our behaviour"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Which of the following policies did the New Labour government not pursue?",
+        "correct_answer": "supporting LEAs that appeared to be failing",
+        "other_choices": [
+            "setting and streaming pupils by ability",
+            "parental choice of school",
+            "state regulation and control of the curriculum"
+        ],
+        "random_incorrects": [
+            "a unit with a division of labour that extends across ethnic and cultural groups",
+            "putting an end to privatization",
+            "power-driven machinery and the concentration of workers in large workplaces",
+            "six small towns surrounded by green belts and linked to a larger central city"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "The introduction of market principles to educational policy in the 1980s resulted in:",
+        "correct_answer": "increased state regulation through national testing and inspections",
+        "other_choices": [
+            "more funding for students in higher education",
+            "the delegation of power and budgetary control to LEAs",
+            "a reduction in parental choice of school"
+        ],
+        "random_incorrects": [
+            "school character far outweighed ethnic background in determining educational success",
+            "Emergent-norm",
+            "self-governing trusts competing for purchasing contracts from health authorities",
+            "a subtler form of prejudice, masked by nationalist pride"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "A major car accident occurs. One man stops his car and starts helping people. After seeing him stop, others also stop and start helping. Which of the following theories best explains the scenario?",
+        "correct_answer": "Emergent-norm",
+        "other_choices": [
+            "Convergence",
+            "Contagion",
+            "Value-added"
+        ],
+        "random_incorrects": [
+            "The government of a large city",
+            "increases in the age of marriage and the age at which childbearing begins",
+            "active non-work and independence after retirement",
+            "They are monotheistic."
+        ]
+    },
+    {
+        "id": 5,
+        "question": "Sutherland's study of the 'professional thief' suggested that:",
+        "correct_answer": "people are socialized into a life of crime by associating with others who define it in positive terms",
+        "other_choices": [
+            "the majority of crime is committed by middle class people in professional occupations",
+            "those who were arrested and charged with theft did not define themselves as thieves",
+            "the most dangerous criminals on the street were those who were highly skilled thieves"
+        ],
+        "random_incorrects": [
+            "movement into different occupational categories between generations",
+            "gender is performed through bodily gestures and styles to create 'sex'",
+            "economically dependent on the wealthy countries that exploited them",
+            "they make a rational choice to combine employment with their 'home-centred' lives"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Walt Disney, Sony and Time Warner are examples of:",
+        "correct_answer": "transnational corporations",
+        "other_choices": [
+            "multi-media empires",
+            "ownership concentrated within one medium",
+            "government-owned companies"
+        ],
+        "random_incorrects": [
+            "affectual",
+            "mechanical solidarity",
+            "a person's position in the capital, product and labour markets, based on their economic resources",
+            "assimilation"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Pluralist theories suggest that:",
+        "correct_answer": "political parties must compete for the votes of 'consumers' in the electorate",
+        "other_choices": [
+            "the state's power can be exercised through several different administrative structures",
+            "the ruling elite is composed of people from various class backgrounds",
+            "there is a close alignment between class background and party preference"
+        ],
+        "random_incorrects": [
+            "Emergent-norm",
+            "selective schools could still 'cream off' the most able pupils, while the comprehensives put children into ability streams",
+            "shared ideas and moral values, often symbolized by an object or figurehead",
+            "generous financial benefits for single parents, students and the unemployed"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Role-learning theory suggests that\u0085",
+        "correct_answer": "we internalise and take on social roles from a pre-existing framework",
+        "other_choices": [
+            "we create and negotiate our roles through interaction with others",
+            "social roles are not fixed or stable but fluid and pluralistic",
+            "roles have to be learned to suppress unconscious motivations"
+        ],
+        "random_incorrects": [
+            "its knowledge is accumulated from many different research contexts",
+            "a unit with a division of labour that extends across ethnic and cultural groups",
+            "the exploitation process",
+            "Calvinists who engaged in ascetic practices to gain signs of salvation"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Becker proclaimed that cannabis use was:",
+        "correct_answer": "learned gradually through the social processes of a deviant career",
+        "other_choices": [
+            "increasing throughout all sections of youth in the 1970s",
+            "a dangerous pastime that young people should not be allowed to pursue",
+            "not as enjoyable as other sociologists had suggested"
+        ],
+        "random_incorrects": [
+            "self-governing trusts competing for purchasing contracts from health authorities",
+            "social stratification",
+            "characteristic of professionals and skilled workers, whose work interests spilled over into leisure time",
+            "Suburbanization will develop because the time it takes to commute to the city has been decreased."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Class segregation was apparent in mid-twentieth century Britain insofar as:",
+        "correct_answer": "working class communities formed in the inner cities, while the middle classes moved out to the suburbs",
+        "other_choices": [
+            "middle class owner-occupiers moved into the inner city through gentrification",
+            "the middle classes lived in the countryside while the working class lived in the city",
+            "the upper and middle classes dominated public space, while working class people were more home-centred"
+        ],
+        "random_incorrects": [
+            "a unit with a division of labour that extends across ethnic and cultural groups",
+            "a fixed geographical location",
+            "the affluent working class is adopting middle class values and ways of life",
+            "children deprived of an early, secure attachment to their mother are prone to suffer physically, intellectually and socially in later life"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Which of the following was not defined by Giddens (1998) as part of New Labour's 'third way':",
+        "correct_answer": "putting an end to privatization",
+        "other_choices": [
+            "the democratization of the family",
+            "positive welfare: 'a hand up, not a hand-out'",
+            "the strengthening of civil society"
+        ],
+        "random_incorrects": [
+            "The family",
+            "Emergent-norm",
+            "chronic, degenerative diseases, such as cancer, heart disease, and strokes",
+            "participant observation"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "The trend of decarceration involves:",
+        "correct_answer": "community alternatives to imprisonment and institutional care",
+        "other_choices": [
+            "the increased use of imprisonment as the main form of punishment",
+            "transferring the management of prisons to private companies",
+            "decentralized organization due to the mobility of capital"
+        ],
+        "random_incorrects": [
+            "work can be subcontracted out to independent suppliers and retailers",
+            "increases in the age of marriage and the age at which childbearing begins",
+            "non-probability sampling",
+            "active non-work and independence after retirement"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "In the context of the labour movement in the nineteenth century, 'incorporation' meant:",
+        "correct_answer": "including working class organizations in political bargaining and representation",
+        "other_choices": [
+            "including union representatives in processes of policy decision making",
+            "creating links between the state and corporate organizations",
+            "recruiting women into full time paid employment"
+        ],
+        "random_incorrects": [
+            "Glass ceiling",
+            "those in non-manual occupations, exercising authority on behalf of the state",
+            "Auguste Comte",
+            "owned companies and financial assets that generated wealth through corporations"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "The 'new racism' refers to:",
+        "correct_answer": "a subtler form of prejudice, masked by nationalist pride",
+        "other_choices": [
+            "a post-modern deconstruction of racist ideas to reveal their lack of depth",
+            "racist practices found in newly emerging areas of social life, such as cyberspace",
+            "an anti-fascist movement which challenges nationalist politics"
+        ],
+        "random_incorrects": [
+            "it goes undetected in the context of everyday business transactions",
+            "deceiving the respondents as to the reason for your presence",
+            "how social groups colonized different areas of the city and competed for resources",
+            "adolescence and gender roles varied between societies and so were culturally determined"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Pre-testing a questionnaire is useful for:",
+        "correct_answer": "identifying any problems with the question wording and routing",
+        "other_choices": [
+            "finding out which topics are important to the respondents",
+            "testing out your computer and printer",
+            "deciding which respondents to leave out of the final sample"
+        ],
+        "random_incorrects": [
+            "basic beliefs and orientation toward politics that are shared widely by the members of a culture",
+            "Calvinists who engaged in ascetic practices to gain signs of salvation",
+            "growing unemployment made more people dependent on welfare benefits",
+            "all of the above"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Traditional working class identity was based around:",
+        "correct_answer": "local communities, extended kinship networks and shared leisure pursuits",
+        "other_choices": [
+            "shared working conditions in the manufacturing industry",
+            "the class consciousness of members of the proletariat",
+            "collective aspirations to move into the middle class"
+        ],
+        "random_incorrects": [
+            "it has increased and is no longer confined to a hedonistic youth subculture",
+            "African-Americans who felt excluded from the 'ethnic melting pot' in the USA",
+            "employment depended on performance rather than trust and commitment",
+            "including working class organizations in political bargaining and representation"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Which of the following best describes the practice of placing the blame for the problems of a society on one particular group?",
+        "correct_answer": "Scapegoating",
+        "other_choices": [
+            "Ethnocentrism",
+            "Stereotyping",
+            "Institutionalization"
+        ],
+        "random_incorrects": [
+            "a growing gap between rich and poor, resulting in class consciousness",
+            "a fixed geographical location",
+            "disengagement and disenchantment",
+            "learned gradually through the social processes of a deviant career"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Telework is a form of employment that involves:",
+        "correct_answer": "working at home for an outside employer, using information technology",
+        "other_choices": [
+            "running one's own business through telephone helplines or hotlines",
+            "babysitting and other jobs within a local network, through the informal economy",
+            "combining non-manual work with the leisure activity of watching television"
+        ],
+        "random_incorrects": [
+            "they represent images of women as both domesticated and independent",
+            "most ethnic groups were integrated into mainstream society, but the black population remained in the city's ghettos",
+            "children deprived of an early, secure attachment to their mother are prone to suffer physically, intellectually and socially in later life",
+            "car manufacturing in assembly plants"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "Ethnographic research produces qualitative data because:",
+        "correct_answer": "it uncovers rich, detailed accounts from an insider's perspective",
+        "other_choices": [
+            "the findings are amenable to statistical analysis",
+            "it is conducted over a period of several years",
+            "it compares findings from a number of different cases"
+        ],
+        "random_incorrects": [
+            "active non-work and independence after retirement",
+            "a unit with a division of labour that extends across ethnic and cultural groups",
+            "growing unemployment made more people dependent on welfare benefits",
+            "An aggregate"
+        ]
+    }
+]

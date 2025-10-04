@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Which of the following is a disadvantage of the random effects approach to estimating a panel model?",
+        "correct_answer": "The approach may not be valid if the composite error term is correlated with one or more of the explanatory variables",
+        "other_choices": [
+            "The number of parameters to estimate may be large, resulting in a loss of degrees of freedom",
+            "The random effects approach can only capture cross-sectional heterogeneity and not temporal variation in the dependent variable.",
+            "All of (a) to (c) are potential disadvantages of the random effects approach."
+        ],
+        "random_incorrects": [
+            "They use a different method of transforming the model so that the probabilities lie between zero and one",
+            "Unit root process",
+            "The difference between the actual value, y, and the fitted value, y-hat",
+            "In theory, the sample could be larger than the population"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Which one of the following statements is true concerning alternative forecast accuracy measures?",
+        "correct_answer": "Mean squared error penalises large forecast errors disproportionately more than small forecast errors",
+        "other_choices": [
+            "Mean squared error is usually highly correlated with trading rule profitability",
+            "Mean absolute error provides a quadratic loss function",
+            "Mean absolute percentage error is a useful measure for evaluating asset return forecasts"
+        ],
+        "random_incorrects": [
+            "1 x 1",
+            "The b and d coefficients significant",
+            "It is not possible to determine the value of the autocovariances without knowing the disturbance variance.",
+            "Subtracting the mean of each entity away from each observation on that entity"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Which of the following are alternative names for the independent variable (usually denoted by x) in linear regression analysis?\n\n(i) The regressor\n\n(ii) The regressand\n\n(iii) The causal variable\n\n(iv) The effect variable",
+        "correct_answer": "(i) and (iii) only",
+        "other_choices": [
+            "(ii) and (iv) only",
+            "(i), (ii), and (iii) only",
+            "(i), (ii), (iii), and (iv)"
+        ],
+        "random_incorrects": [
+            "The least squares dummy variables approach",
+            "The final model may lack theoretical interpretation",
+            "Take logarithms of each of the variables",
+            "Mean squared error penalises large forecast errors disproportionately more than small forecast errors"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Which one of the following is examined by looking at a goodness of fit statistic?",
+        "correct_answer": "How well the sample regression function fits the data",
+        "other_choices": [
+            "How well the population regression function fits the data",
+            "How well the sample regression function fits the population regression function",
+            "How well the population regression function fits the sample regression function."
+        ],
+        "random_incorrects": [
+            "Such an estimator will always be unbiased",
+            "Determining whether a simultaneous framework is needed for a particular variable",
+            "The variables are not cointegrated",
+            "(i), (ii), and (iii) only"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Under the matrix notation for the classical linear regression model, $y = X \\beta + u$, what are the dimensions of $u$?",
+        "correct_answer": "T x 1",
+        "other_choices": [
+            "T x k",
+            "k x 1",
+            "1 x 1"
+        ],
+        "random_incorrects": [
+            "It would rise more quickly for negative disturbances than for positive ones of the same magnitude",
+            "They have no trend",
+            "Uncorrelated",
+            "An AR and an ARMA model"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "Which of the following could result in autocorrelated residuals?\n\ni) Slowness of response of the dependent variable to changes in the values of the independent variables\n\nii) Over-reactions of the dependent variable to changes in the independent variables\n\niii) Omission of relevant explanatory variables that are autocorrelated\n\niv) Outliers in the data",
+        "correct_answer": "(i), (ii), and (iii) only",
+        "other_choices": [
+            "(ii) and (iv) only",
+            "(i) and (iii) only",
+            "(i), (ii), (iii), and (iv)"
+        ],
+        "random_incorrects": [
+            "Excluding a relevant variable from a linear regression model",
+            "Subtracting the mean of each entity away from each observation on that entity",
+            "They are not theoretically motivated",
+            "The Breusch-Godfrey test"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Consider the OLS estimator for the standard error of the slope coefficient. Which of the following statement(s) is (are) true?\n\n(i) The standard error will be positively related to the residual variance\n\n(ii) The standard error will be negatively related to the dispersion of the observations on the explanatory variable about their mean value\n\n(iii) The standard error will be negatively related to the sample size\n\n(iv) The standard error gives a measure of the precision of the coefficient estimate.",
+        "correct_answer": "(i), (ii), (iii), and (iv)",
+        "other_choices": [
+            "(ii) and (iv) only",
+            "(i) and (iii) only",
+            "(i), (ii), and (iii) only"
+        ],
+        "random_incorrects": [
+            "Subtracting the mean of each entity away from each observation on that entity",
+            "Remove any large outliers from the data.",
+            "The roots of the characteristic equation must all lie outside the unit circle",
+            "The test result is inconclusive"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Consider the following sample autocorrelation estimates obtained using 250 data points:\n\n1) Lag 1 2 3\n\n2) Coefficient 0.2 -0.15 -0.1\n\n3) Assuming that the coefficients are approximately normally distributed, which of the coefficients are statistically significant at the 5% level?",
+        "correct_answer": "1 and 2 only",
+        "other_choices": [
+            "1 only",
+            "1, 2 and 3 only",
+            "It is not possible to determine the statistical significance since no standard errors have been given"
+        ],
+        "random_incorrects": [
+            "Close to minus one",
+            "The roots of the characteristic equation must all lie outside the unit circle",
+            "Between 0 and 1",
+            "OLS minimises the sum of the squares of the vertical distances from the points to the line"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Which of the following is a DISADVANTAGE of using pure time-series models (relative to structural models)?",
+        "correct_answer": "They are not theoretically motivated",
+        "other_choices": [
+            "They cannot produce forecasts easily",
+            "They cannot be used for very high frequency data",
+            "It is difficult to determine the appropriate explanatory variables for use in pure time-series models"
+        ],
+        "random_incorrects": [
+            "It will be consistent, unbiased and efficient",
+            "Produce 1, 2, 3, ..., 10 step ahead conditional variance forecasts and add them up and take the square root",
+            "How well the sample regression function fits the data",
+            "VARs often produce better forecasts than simultaneous equation structural models"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "If there were a leverage effect in practice, what would be the shape of the news impact curve for as model that accounted for that leverage?",
+        "correct_answer": "It would rise more quickly for negative disturbances than for positive ones of the same magnitude",
+        "other_choices": [
+            "It would be symmetrical about zero",
+            "It would rise less quickly for negative disturbances than for positive ones of the same magnitude",
+            "It would be zero for all positive disturbances"
+        ],
+        "random_incorrects": [
+            "Unit root process",
+            "1 and 2 only",
+            "Remove any large outliers from the data.",
+            "No"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "If a series, y, follows a random walk with drift b, what is the optimal one-step ahead forecast of the change in y?",
+        "correct_answer": "The average value of the change in y over the in-sample period",
+        "other_choices": [
+            "The current value of y",
+            "Zero",
+            "One"
+        ],
+        "random_incorrects": [
+            "Ensure that there is no autocorrelation in the test regression residuals",
+            "The diagonal VECH model does not ensure a positive-definite variance-covariance matrix",
+            "It would rise more quickly for negative disturbances than for positive ones of the same magnitude",
+            "They have no trend"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Which of the following statements is INCORRECT concerning the classical hypothesis testing framework?",
+        "correct_answer": "If the null hypothesis is rejected, the alternative is accepted",
+        "other_choices": [
+            "The null hypothesis is the statement being tested while the alternative encompasses the remaining outcomes of interest",
+            "The test of significance and confidence interval approaches will always give the same conclusions",
+            "Hypothesis tests are used to make inferences about the population parameters."
+        ],
+        "random_incorrects": [
+            "Remove any large outliers from the data.",
+            "They can be added across a portfolio of assets to give portfolio returns",
+            "\\hat{y}_t = \\hat{\\alpha} + \\hat{\\beta}x_t",
+            "A necessary but not sufficient condition for identification"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "For an autoregressive process to be considered stationary",
+        "correct_answer": "The roots of the characteristic equation must all lie outside the unit circle",
+        "other_choices": [
+            "The roots of the characteristic equation must all lie inside the unit circle",
+            "The roots of the characteristic equation must all lie on the unit circle",
+            "The roots of the characteristic equation must all be less than one in absolute value"
+        ],
+        "random_incorrects": [
+            "Includes too many variables",
+            "Take logarithms of each of the variables",
+            "The difference between the actual value, y, and the fitted value, y-hat",
+            "Subtracting the mean of each entity away from each observation on that entity"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Which of the following statements are true concerning the standardised residuals (residuals divided by their respective conditional standard deviations) from an estimated GARCH model?\n\ni) They are assumed to be normally distributed\n\n\nii) Their squares will be related to their lagged squared values if the GARCH model is\n\nappropriate\n\n\niii) In practice, they are likely to have fat tails\n\n\niv) If the GARCH model is adequate, the standardised residuals and the raw residuals\n\nwill be identical",
+        "correct_answer": "(i) and (iii) only",
+        "other_choices": [
+            "(ii) and (iv) only",
+            "(i), (ii), and (iii) only",
+            "(i), (ii), (iii), and (iv)"
+        ],
+        "random_incorrects": [
+            "2.06",
+            "The number of parameters to estimate may be large, resulting in a loss of degrees of freedom",
+            "An acf and pacf that both decline geometrically",
+            "How well the sample regression function fits the data"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "The \"within transform\" involves",
+        "correct_answer": "Subtracting the mean of each entity away from each observation on that entity",
+        "other_choices": [
+            "Taking the average values of the variables",
+            "Estimating a panel data model using least squares dummy variables",
+            "Using both time dummies and cross-sectional dummies in a fixed effects panel model"
+        ],
+        "random_incorrects": [
+            "The Q test has better small-sample properties than the Q*",
+            "The PRF is a description of the process thought to be generating the data.",
+            "(i), (ii), and (iii) only",
+            "It is not possible to perform tests about the cointegrating relationship"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "What is the main difference between the Dickey Fuller (DF) and Phillips-Perron (PP) approaches to unit root testing?",
+        "correct_answer": "The PP test incorporates an automatic correction for autocorrelated residuals in the test regression",
+        "other_choices": [
+            "ADF is a single equation approach to unit root testing while PP is a systems approach",
+            "PP tests reverse the DF null and alternative hypotheses so that there is stationarity under the null hypothesis of the PP test",
+            "PP tests have good power in small samples whereas DF tests do not."
+        ],
+        "random_incorrects": [
+            "How well the sample regression function fits the data",
+            "The test result is inconclusive",
+            "Such an estimator will always be unbiased",
+            "The Q test has better small-sample properties than the Q*"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Under which of the following situations would bootstrapping be preferred to pure simulation?\n\ni) If it is desired that the distributional properties of the data in the experiment\n\nare the same as those of some actual data\n\n\nii) If it is desired that the distributional properties of the data in the experiment\n\nare known exactly\n\n\niii) If the distributional properties of the actual data are unknown\n\n\niv) If the sample of actual data available is very small",
+        "correct_answer": "(i) and (iii) only",
+        "other_choices": [
+            "(ii) and (iv) only",
+            "(i), (ii), and (iv) only",
+            "(i), (ii), (iii), and (iv)"
+        ],
+        "random_incorrects": [
+            "The roots of the characteristic equation must all lie outside the unit circle",
+            "An alternating pattern in the residuals",
+            "The Q test has better small-sample properties than the Q*",
+            "It will be consistent, unbiased and efficient"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Which of the following is correct concerning logit and probit models?",
+        "correct_answer": "They use a different method of transforming the model so that the probabilities lie between zero and one",
+        "other_choices": [
+            "The logit model can result in too many observations falling at exactly zero or exactly one",
+            "For the logit model, the marginal effect of a change in one of the explanatory variables is simply the estimate of the parameter attached to that variable, whereas this is not the case for the probit model",
+            "The probit model is based on a cumulative logistic function"
+        ],
+        "random_incorrects": [
+            "The diagonal VECH model does not ensure a positive-definite variance-covariance matrix",
+            "A necessary but not sufficient condition for identification",
+            "The variance of the errors is not constant",
+            "1 and 0.5"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "If a Johansen \"trace\" test for a null hypothesis of 2 cointegrating vectors is applied to a system containing 4 variables is conducted, which eigenvalues would be used in the test?",
+        "correct_answer": "The smallest 2",
+        "other_choices": [
+            "All of them",
+            "The largest 2",
+            "The second largest"
+        ],
+        "random_incorrects": [
+            "The approach may not be valid if the composite error term is correlated with one or more of the explanatory variables",
+            "36",
+            "77.07",
+            "It is the probability of failing to reject a null hypothesis that was wrong"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "The order condition is",
+        "correct_answer": "A necessary but not sufficient condition for identification",
+        "other_choices": [
+            "A necessary and sufficient condition for identification",
+            "A sufficient but not necessary condition for identification",
+            "A condition that is nether necessary nor sufficient for identification"
+        ],
+        "random_incorrects": [
+            "Biased but consistent coefficient estimates",
+            "(i) and (iii) only",
+            "An AR and an ARMA model",
+            "The explanatory variable is fixed in repeated samples"
+        ]
+    }
+]

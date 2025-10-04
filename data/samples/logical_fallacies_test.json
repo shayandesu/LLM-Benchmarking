@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "_A priori_ is a fallacy that involves",
+        "correct_answer": "reasoning that determines the conclusion one wants first, then accepts only evidence supporting that conclusion, or interprets all evidence as support for that conclusion.",
+        "other_choices": [
+            "asking a question that includes either an unproven assumption or more than one question, thus making a straightforward yes or no answer meaningless.",
+            "arguing something is inferior just because it doesn't do something it was never intended to do.",
+            "arguing that a claim must be true because there is no evidence that it is false."
+        ],
+        "random_incorrects": [
+            "complex cause",
+            "Using emotionally charged language to create an impression about the subject of a claim, without making an argument that the language fits the subject.",
+            "poisoning the well",
+            "Inconsistency"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Which of the following is another name for the fallacy of amphiboly?",
+        "correct_answer": "Misusing ambiguity",
+        "other_choices": [
+            "Reification",
+            "Figure of speech",
+            "Special pleading"
+        ],
+        "random_incorrects": [
+            "arguing that someone should do something to be loyal to a person or a group",
+            "It is a formally valid conditional syllogism",
+            "Reprehensible personality",
+            "responding to charges of wrongdoing by saying the accuser does the same thing"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Another name for the fallacy of accident is",
+        "correct_answer": "Sweeping generalization",
+        "other_choices": [
+            "Black-or-white fallacy",
+            "Petitio principii",
+            "False dichotomy"
+        ],
+        "random_incorrects": [
+            "either A or B",
+            "appeal to the people",
+            "Circular reasoning",
+            "arguing actions should be taken to avoid exaggerated, unlikely, or irrelevant negative results"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "\" _Ad crumenam_ \" is a specific kind of",
+        "correct_answer": "False sign",
+        "other_choices": [
+            "False analogy",
+            "Hasty Generalization",
+            "Hasty Conclusion"
+        ],
+        "random_incorrects": [
+            "Reprehensible personality",
+            "arguing against a position only based on personal feelings toward the position",
+            "Inconsisteny",
+            "reasoning that a conclusion is true because it's been claimed so often"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "\" _Ad antiquitatem_ \" is",
+        "correct_answer": "a specific type of false sign fallacy that reasons something is necessarily better because it is old, or is worse because it is new",
+        "other_choices": [
+            "a specific type of false cause fallacy that argues that since two event happened at the same time one event must have caused the other",
+            "a specific type of false sign fallacy that reasons something is necessarily better because it is new, or is worse because it is old",
+            "arguing that what is true of an individual part of an object must be true of the entire object"
+        ],
+        "random_incorrects": [
+            "causing confusion during refutation because of a real or feigned lack of the ability to engage in refutation",
+            "Confusing figurative language with literal language.",
+            "reasoning that determines the conclusion one wants first, then accepts only evidence supporting that conclusion, or interprets all evidence as support for that conclusion.",
+            "false consolation"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "Which of the following describes the fallacy of appeal to loyalty?",
+        "correct_answer": "arguing that someone should do something to be loyal to a person or a group",
+        "other_choices": [
+            "arguing that someone should do something because it will make him or her better liked by others",
+            "responding to an argument with an expression of derision",
+            "arguing that an idea should be accepted only because of who originated the idea"
+        ],
+        "random_incorrects": [
+            "Slippery Slope",
+            "either A or B",
+            "including more than one claim in the proposition and treating proof for one claim as proof for all the claims.",
+            "both B and C"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Which fallacy happens when someone argues in favor of a two part proposition, only supports one part of the proposition, then asserts that the entire proposition has been supported.",
+        "correct_answer": "Complex proposition",
+        "other_choices": [
+            "a priori",
+            "Extension",
+            "Appeal to ignorance"
+        ],
+        "random_incorrects": [
+            "Not reasonable",
+            "Laudatory personality",
+            "A formally valid syllogism must be materially true",
+            "reasoning by sign when there is really not a direct relationship between the alleged sign and the subject of the argument"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Asking a question that includes an unproven assumption may lead to which of the following fallacies?",
+        "correct_answer": "Complex question",
+        "other_choices": [
+            "Appeal to ignorance",
+            "Extension",
+            "a priori"
+        ],
+        "random_incorrects": [
+            "Hasty Generalization",
+            "Reasoning that ideas presented in an appealing manner are correct, regardless of the content of the message.",
+            "includes two or more alternatives",
+            "A form of loaded language that uses an emotionally charged restatement of the claim, often in the form of name calling, in place of support for the claim."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "The fallacy of extension consists of",
+        "correct_answer": "arguing something is flawed because it doesn't do what it was never intended to do.",
+        "other_choices": [
+            "asking a question that includes either an unproven assumption or more than one question, thus making a straightforward yes or no answer meaningless.",
+            "arguing about something when you don't know what you're talking about",
+            "including more than one claim in the proposition and treating proof for one claim as proof for all the claims."
+        ],
+        "random_incorrects": [
+            "False Dilemma",
+            "arguing against a position only based on personal feelings toward the position",
+            "a priori",
+            "reasoning by sign when there is really not a direct relationship between the alleged sign and the subject of the argument"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "The hasty conclusion fallacy is",
+        "correct_answer": "making an argument without enough evidence to support the conclusion",
+        "other_choices": [
+            "arguing that a single event caused another when the cause is really several events",
+            "substituting individual stories for a larger sample in support of a claim",
+            "reasoning that applies irrelevant criteria to the subject of the argument."
+        ],
+        "random_incorrects": [
+            "arguing someone should do something only because that person dislikes someone else",
+            "both B and C",
+            "Accident",
+            "complex cause"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Which of the following describes the fallacy of appeal to indignation?",
+        "correct_answer": "arguing against a position only based on personal feelings toward the position",
+        "other_choices": [
+            "attacking the character or background of someone making an argument instead of his or her evidence and reasoning",
+            "responding to charges of wrongdoing by saying other people do the same thing",
+            "responding to an argument with an expression of derision instead of a counter argument"
+        ],
+        "random_incorrects": [
+            "Confusing figurative language with literal language.",
+            "Complex question",
+            "categorical",
+            "making an argument without enough evidence to support the conclusion"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "When someone treats an imaginary concept as if it was something tangible that person might commit the fallacy of",
+        "correct_answer": "Hypostatization",
+        "other_choices": [
+            "Question begging epithets",
+            "Misusing ambiguity",
+            "Amphiboly"
+        ],
+        "random_incorrects": [
+            "reasoning that determines the conclusion one wants first, then accepts only evidence supporting that conclusion, or interprets all evidence as support for that conclusion.",
+            "saying an opposing arguer has taken a position that you can easily defeat, when he or she has not taken that position, then going on to defeat that position and claim to have done significant damage to that arguer's overall argument",
+            "Amphiboly",
+            "a priori"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "The complex proposition fallacy involves",
+        "correct_answer": "including more than one claim in the proposition and treating proof for one claim as proof for all the claims.",
+        "other_choices": [
+            "asking a question that includes either an unproven assumption or more than one question, thus making a straightforward yes or no answer meaningless.",
+            "arguing that a claim must be true because there is no evidence that it is false.",
+            "arguing something is inferior just because it doesn't do something it was never intended to do."
+        ],
+        "random_incorrects": [
+            "appeal to common practice",
+            "Compound proposition",
+            "the conclusion must affirm the consequent",
+            "False dilemma"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "The fallacy of appeal to the person is rejecting a claim by...",
+        "correct_answer": "Criticizing the person who makes it",
+        "other_choices": [
+            "Using rhetoric",
+            "Making false statements",
+            "Ignoring the person"
+        ],
+        "random_incorrects": [
+            "ignoring another person's arguments and attacking her character instead",
+            "a specific type of false sign fallacy that reasons someone is necessarily better because he or she is wealthy, or is worse because he or she is poor",
+            "Hypostatization",
+            "arguing that a claim must be true because there is no evidence that it is false."
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Arguing that someone couldn't have done something good because he is incapable of doing good commits the fallacy of",
+        "correct_answer": "Begging the question",
+        "other_choices": [
+            "False dilemma",
+            "Accident",
+            "False dichotomy"
+        ],
+        "random_incorrects": [
+            "Equivocation",
+            "tu quoque",
+            "reasoning that a claim must be true because it's been believed in the past",
+            "false criteria"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Which of the following best describes the fallacy of special pleading?",
+        "correct_answer": "Referring to an act committed by an opponent in negative terms while referring to the same act committed by the arguer or supporters in favorable terms",
+        "other_choices": [
+            "Reasoning that ideas presented in an appealing manner are correct, regardless of the content of the message.",
+            "Using language and punctuation in a way that a statement can have multiple interpretations, so it's not really clear what is meant.",
+            "Confusing figurative language with literal language."
+        ],
+        "random_incorrects": [
+            "Complex question",
+            "Inconsisteny",
+            "Unacceptable premises",
+            "Reasoning that ideas presented in an appealing manner are correct, regardless of the content of the message."
+        ]
+    },
+    {
+        "id": 16,
+        "question": "When someone uses highly emotionally charged terms during an argument, without giving any reasons why those terms fit the subject, that person may have committed which of the following fallacies?",
+        "correct_answer": "Loaded language",
+        "other_choices": [
+            "Special pleading",
+            "Amphiboly",
+            "Equivocation"
+        ],
+        "random_incorrects": [
+            "Begging the Question",
+            "Special pleading",
+            "Questionable Analogy",
+            "a specific type of false sign fallacy that reasons someone is necessarily better because he or she is wealthy, or is worse because he or she is poor"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Which of the following best describes the fallacy of style over substance?",
+        "correct_answer": "Reasoning that ideas presented in an appealing manner are correct, regardless of the content of the message.",
+        "other_choices": [
+            "Changing the meaning of a word or phrase from one part of the argument to another.",
+            "Confusing figurative language with literal language.",
+            "Using emotionally charged language to create an impression about the subject of a claim, without making an argument that the language fits the subject."
+        ],
+        "random_incorrects": [
+            "solid slope",
+            "a specific type of false sign that argues there is necessarily an inverse relationship between cost and quality, so something is necessarily a better value because it costs less",
+            "Affirming the Consequent",
+            "Complex question"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Which of the following fallacies happens when someone argues that a choice must be made among a certain set of alternatives, when there are really other alternatives to choose from?",
+        "correct_answer": "False dilemma",
+        "other_choices": [
+            "Laudatory personality",
+            "Accident",
+            "Circular reasoning"
+        ],
+        "random_incorrects": [
+            "Circular reasoning",
+            "drawing a conclusion based on a comparison when the items being compared are not similar enough to support the conclusion.",
+            "irrelevant conclusion",
+            "a priori"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "Arguing in favor of a claim based only on the evidence that some regular people believe the claim is one way to commit which of the following fallacies?",
+        "correct_answer": "common person appeal",
+        "other_choices": [
+            "poisoning the well",
+            "ad numerum",
+            "suppressed evidence"
+        ],
+        "random_incorrects": [
+            "argument by consensus",
+            "genetic fallacy",
+            "the fallacy of accident",
+            "reasoning that a claim must be true because it's been believed in the past"
+        ]
+    }
+]

@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": " Where did people believe in the goddess known as Holy Mother of Mount Fairy Peach?",
+        "correct_answer": "Silla",
+        "other_choices": [
+            "China",
+            "Goguryeo",
+            "Joseon"
+        ],
+        "random_incorrects": [
+            "Divine power",
+            "Hukam",
+            "Mencius",
+            "Ashoka"
+        ]
+    },
+    {
+        "id": 1,
+        "question": " What was one of the distinctive beliefs or practices of the southerners (Digambara)?",
+        "correct_answer": "They believed that nakedness was an elemental expression of non-attachment",
+        "other_choices": [
+            "They worshipped exclusively outside of the temple",
+            "They included women within the ranks of the leadership",
+            "They believed that the omniscient Jina must eat and sleep"
+        ],
+        "random_incorrects": [
+            "Direction of prayer",
+            "Gregory",
+            "hand gestures",
+            "Digambara"
+        ]
+    },
+    {
+        "id": 2,
+        "question": " To whom did ordinary folk appeal during a drought in the time of the Han Dynasty?",
+        "correct_answer": "The Queen Mother of the West",
+        "other_choices": [
+            "The Buddha",
+            "Laozi",
+            "Confucius"
+        ],
+        "random_incorrects": [
+            "\"White-clad\"",
+            "In the life of the householder",
+            "Gregory",
+            "Deepavali"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "The philosopher Laozi is associated with which tradition?",
+        "correct_answer": "Daoism",
+        "other_choices": [
+            "Jainism",
+            "Buddhism",
+            "Confucianism"
+        ],
+        "random_incorrects": [
+            "Izanagi",
+            "Heart-mind",
+            "Islamic identity",
+            "Mahayana"
+        ]
+    },
+    {
+        "id": 4,
+        "question": " The socio-political alliance between the kshatriyas and the shramanas was rooted in their shared opposition to which of the following?",
+        "correct_answer": "Brahminic orthodoxy",
+        "other_choices": [
+            "Legalistic asceticism",
+            "Bhakti devotionals",
+            "Unorthodox practices"
+        ],
+        "random_incorrects": [
+            "Mencius",
+            "Hwanung",
+            "Langar",
+            "Thunderbolt"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "The widely adored Egyptian goddess Hathor was depicted as which of the following?",
+        "correct_answer": "Cow",
+        "other_choices": [
+            "Serpent",
+            "Eagle",
+            "Cheetah"
+        ],
+        "random_incorrects": [
+            "Ocean of Wisdom",
+            "of the same substance",
+            "Harmony and balance",
+            "\"Great Hero\""
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Which of the following does the term \"Arhats\" refer to?",
+        "correct_answer": "Enlightened being",
+        "other_choices": [
+            "Worthy ones",
+            "Saintly ones",
+            "Sages"
+        ],
+        "random_incorrects": [
+            "Orthodox",
+            "Toward the end of the second millennium BCE",
+            "A ritual circumciser",
+            "Islamic identity"
+        ]
+    },
+    {
+        "id": 7,
+        "question": " What is the name of a recent revivalist movement in Turkey led by Fetullah G\u00fclen?",
+        "correct_answer": "Hizmet",
+        "other_choices": [
+            "Nation of Islam",
+            "Muslim Brotherhood",
+            "Sufism"
+        ],
+        "random_incorrects": [
+            "Matthew, Mark, Luke",
+            "God is eternal and merciful to those who offer worship",
+            "Temple-dwelling renouncers",
+            "Toward the end of the second millennium BCE"
+        ]
+    },
+    {
+        "id": 8,
+        "question": " Mani referred to God by which of the following names?",
+        "correct_answer": "Father of Goodness",
+        "other_choices": [
+            "Mother of Light",
+            "Ineffable Lover",
+            "Eternal Spirit"
+        ],
+        "random_incorrects": [
+            "\"White-clad\"",
+            "Heart-mind",
+            "Orthodox",
+            "Honen"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Why is Mahavira a significant person in the Jaina traditions?",
+        "correct_answer": "He is the last of the ascetic prophets.",
+        "other_choices": [
+            "He is the first of the ascetic prophets",
+            "He is the most learned of the ascetic prophets",
+            "He is the most holy of the ascetic prophets"
+        ],
+        "random_incorrects": [
+            "Langar",
+            "Polygyny",
+            "Andal",
+            "The Classic of Changes"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "What is the most important prayer in Judaism?",
+        "correct_answer": "The Shema",
+        "other_choices": [
+            "The Sefirot",
+            "Deuteronomy",
+            "The Decalogue"
+        ],
+        "random_incorrects": [
+            "Soto Zen",
+            "Confucianism",
+            "27",
+            "Reconstructionist Judaism"
+        ]
+    },
+    {
+        "id": 11,
+        "question": " In Buddhism, what are ordained women known as?",
+        "correct_answer": "Bhikshunis",
+        "other_choices": [
+            "Bhikshus",
+            "The Sangha",
+            "Arhats"
+        ],
+        "random_incorrects": [
+            "No-self",
+            "Obon",
+            "Mishnah",
+            "596 CE"
+        ]
+    },
+    {
+        "id": 12,
+        "question": " Which Hindu festival involves decorating the house with lights, setting off firecrackers and wearing new clothes?",
+        "correct_answer": "Deepavali",
+        "other_choices": [
+            "Holi",
+            "Diwali",
+            "Navaratri"
+        ],
+        "random_incorrects": [
+            "24",
+            "Spontaneity",
+            "Temple-dwelling renouncers",
+            "Heart-mind"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Which deity is the Roman counterpart to the Greek god Zeus?",
+        "correct_answer": "Jupiter",
+        "other_choices": [
+            "Juno",
+            "Dionysius",
+            "Neptune"
+        ],
+        "random_incorrects": [
+            "Pure Land",
+            "Zohar",
+            "Julian of Norwich",
+            "Sri Lakshmi"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Which branch of Judaism founded by Zacharias Frankel is known for its \"Positive-Historical Judaism\"?",
+        "correct_answer": "Conservative",
+        "other_choices": [
+            "Reformed",
+            "Reconstructionism",
+            "Orthodox"
+        ],
+        "random_incorrects": [
+            "Polygyny",
+            "1948",
+            "Wrathful and merciful",
+            "Cow"
+        ]
+    },
+    {
+        "id": 15,
+        "question": " Which of the following does the Qur'an permit?",
+        "correct_answer": "Polygyny",
+        "other_choices": [
+            "Honor Killing",
+            "Stoning",
+            "Adultery"
+        ],
+        "random_incorrects": [
+            "Bhikshunis",
+            "Sexual union",
+            "Sri Lakshmi",
+            "Confucianism"
+        ]
+    },
+    {
+        "id": 16,
+        "question": " The term vajrya means diamond and which of the following?",
+        "correct_answer": "Thunderbolt",
+        "other_choices": [
+            "Emerald",
+            "Brilliance",
+            "Lightning"
+        ],
+        "random_incorrects": [
+            "27",
+            "Digambara",
+            "Enlightened being",
+            "Caliph"
+        ]
+    },
+    {
+        "id": 17,
+        "question": " Naturalists who concentrated on natural elements and processes are associated with which of the following?",
+        "correct_answer": "Yin-Yang School",
+        "other_choices": [
+            "Daoism",
+            "Mengzi",
+            "Humanistic Buddhism"
+        ],
+        "random_incorrects": [
+            "Sri (Lakshmi)",
+            "Palestine and Babylonia",
+            "27",
+            "Khalsa"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "The first of the Four Noble Truths teaches which of the following cannot be escaped?",
+        "correct_answer": "Suffering",
+        "other_choices": [
+            "Pride",
+            "Hatred",
+            "Fate"
+        ],
+        "random_incorrects": [
+            "Epic of Creation",
+            "tafsir",
+            "Ban Zhao",
+            "Zen Buddhism"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "For whom are the Hindu Vedas most significant?",
+        "correct_answer": "Brahmins",
+        "other_choices": [
+            "Kshatriyas",
+            "Shiva",
+            "Yogis"
+        ],
+        "random_incorrects": [
+            "Vishnu",
+            "of the same substance",
+            "Pentecostalism",
+            "Suffering"
+        ]
+    }
+]

@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Which statement best describes Tom Regan's 'sentimental anthropomorphicism' in support of animals rights?",
+        "correct_answer": "Animals have inherent worth which entitles them to the absolute right to live their lives with respect and autonomy.",
+        "other_choices": [
+            "The social contract includes animals and their welfare.",
+            "The suffering of a few animals may in principle be justified by the pleasure of or benefit to the many.",
+            "Cruelty to animals is a reflection of the barbarity of a society."
+        ],
+        "random_incorrects": [
+            "Because any definition of punishment should be value-neutral.",
+            "The law is inextricably bound up with morals.",
+            "Moral values are both independent and objective.",
+            "They differ in respect of their account of life before the social contract."
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Who defined jurisprudence as the knowledge of things divine and human, the science of right and wrong",
+        "correct_answer": "Ulpian",
+        "other_choices": [
+            "Austin",
+            "Holland",
+            "Allen"
+        ],
+        "random_incorrects": [
+            "Law as medium' describes law as a body of formal, general rules that control the state and the economy; 'law as institution' inhabits the 'lifeworld' and expresses its shared values and norms in institutional form.",
+            "Social life is similar to chess because individual actions are often related to a common idea of rules.",
+            "Analytical",
+            "That law is essentially an artefact or social construction."
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Lex iniusta non est lex' has which of the following meanings?",
+        "correct_answer": "An unjust law is not law.",
+        "other_choices": [
+            "The law is not valid unless it is formally enacted.",
+            "Law has lexical priority over morality.",
+            "No-one is above the law."
+        ],
+        "random_incorrects": [
+            "Because he conceives of laws in a pragmatic rather than a conceptual manner.",
+            "It is misleading to pigeon-hole judges in this way.",
+            "The international recognition of human rights after World War II",
+            "Command, sovereign and sanction"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "The United States Supreme Court's decision in Roe v Wade is highly controversial because:",
+        "correct_answer": "The majority held that the abortion law of Texas was unconstitutional because it violated a woman's right to privacy.",
+        "other_choices": [
+            "It failed to consider the rights of fathers.",
+            "It overlooked the common law relating to abortion.",
+            "The court failed to consider the medical evidence."
+        ],
+        "random_incorrects": [
+            "Animals have inherent worth which entitles them to the absolute right to live their lives with respect and autonomy.",
+            "Gemeinschaft is a society based on community, Gesellschaft one based on association",
+            "Salmond",
+            "Hobbes"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Which statement below is the least likely to follow logically from Dworkin's notion of law as integrity?",
+        "correct_answer": "It opens the door to authoritarianism.",
+        "other_choices": [
+            "It is likely to generate more individual rights and greater liberty.",
+            "It renders a community more genuine.",
+            "It improves the moral justification for the exercise of political power."
+        ],
+        "random_incorrects": [
+            "It is misinterpreted as a prediction.",
+            "Legal fiction",
+            "Laski",
+            "It illuminates the concept of a rule."
+        ]
+    },
+    {
+        "id": 5,
+        "question": "Why does a Marxist account of law reject individual rights?",
+        "correct_answer": "Because they are an expression of a capitalist economy and are unnecessary in a socialist society.",
+        "other_choices": [
+            "Because they are inconsistent with state control.",
+            "Because the concept of rights is philosophically unsound.",
+            "Because Marx, Engels, and Lenin failed to provide a coherent analysis of rights."
+        ],
+        "random_incorrects": [
+            "He claims that by giving priority to the needs of the poor, we can increase equality.",
+            "Mechanical solidarity leads to repressive law. Organic solidarity leads to restitutive law.",
+            "It rejects the Kantian concern with individual rights, equality, and justice.",
+            "interpret"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Which of the factors below contributed significantly to the revival of natural law in the 20th century?",
+        "correct_answer": "The international recognition of human rights after WWII.",
+        "other_choices": [
+            "The Depression of the 1930s.",
+            "The rise of Fascism.",
+            "The Bolshevik revolution."
+        ],
+        "random_incorrects": [
+            "A command confers power to change one's legal status.",
+            "Sociological",
+            "To examine the central questions of legal and political philosophy.",
+            "It both confers power and imposes duties on judges to decide cases."
+        ]
+    },
+    {
+        "id": 7,
+        "question": "What is the main reason why many Critical Race Theorists are hostile to concepts such as 'justice', 'neutrality', and 'truth'?",
+        "correct_answer": "Because they have failed to produce racial justice.",
+        "other_choices": [
+            "Because of their vagueness.",
+            "Because they are unrelated to contemporary conditions.",
+            "Because these ideas are alien to most people of colour."
+        ],
+        "random_incorrects": [
+            "Being obliged and having an obligation",
+            "When no-one would prefer another's bundle of resources to his or her own.",
+            "Critical Legal Studies",
+            "The law is inextricably bound up with morals."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "According to Austin the science of jurisprudence is concerned with",
+        "correct_answer": "Positive law",
+        "other_choices": [
+            "Morality",
+            "Divine law",
+            "Natural law"
+        ],
+        "random_incorrects": [
+            "Because it attempts to give effect to personal choice over individual luck.",
+            "Rousseau",
+            "Because the American realists exposed the limitations of a doctrinal account of law without a proper empirical investigation of the way it functions thereby paving the way to a sociological approach to law.",
+            "Command, sovereign and sanction"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Hart writes: '[T]he certification of something as legally valid is not conclusive of the question of obedience ... however great the aura of majesty or authority which the official system may have, its demands must in the end be submitted to a moral scrutiny.' What does this say about the nature of legal positivism?",
+        "correct_answer": "That there is no moral duty to obey an unjust law.",
+        "other_choices": [
+            "That legal positivism is unconcerned about the morality of the law.",
+            "That validly enacted law should always be obeyed.",
+            "That moral issues fall outside the official legal system."
+        ],
+        "random_incorrects": [
+            "Historical",
+            "Gemeinschaft is a society based on community, Gesellschaft one based on association",
+            "The Nazi law in question was validly enacted.",
+            "Because Aristotle believed that man is a 'social animal'"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Lyotard's dictum 'I define postmodern as incredulity toward meta-narratives' means:",
+        "correct_answer": "Universal values are meaningless.",
+        "other_choices": [
+            "Individual stories are suspect.",
+            "The law is static.",
+            "Literature reproduces repression."
+        ],
+        "random_incorrects": [
+            "Because it fails to address the actual capabilities people have to benefit from his theory of justice.",
+            "Sociological",
+            "Principles describe rights, policies describe goals.",
+            "It makes women into men."
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Which of the following criticisms of Llewellyn's distinction between the grand and formal styles of legal reasoning is the most compelling?",
+        "correct_answer": "It is misleading to pigeon-hole judges in this way.",
+        "other_choices": [
+            "There is no distinction between the two forms of legal reasoning.",
+            "Judges are appointed to interpret the law, not to make it.",
+            "Judicial reasoning is always formal."
+        ],
+        "random_incorrects": [
+            "Analytical",
+            "Laski",
+            "The international recognition of human rights after WWII.",
+            "A presupposition that facilitates our understanding of the legal system."
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Why does communitarianism resemble Aristotle's philosophy more than Kant's?",
+        "correct_answer": "Because Aristotle believed that man is a 'social animal'",
+        "other_choices": [
+            "Because Aristotle justified slavery.",
+            "Because Kant failed to distinguish individual from social morality?",
+            "Because Kant regarded the individual as unimportant."
+        ],
+        "random_incorrects": [
+            "When no-one would prefer another's bundle of resources to his or her own.",
+            "By distinguishing certain features of the English legal system that facilitated the development of capitalism.",
+            "Extent of responsibility multiplied by actual harm done.",
+            "Greek Thinking"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Which of the following factors contributed significantly to the revival of natural law in the 20th century?",
+        "correct_answer": "The international recognition of human rights after World War II",
+        "other_choices": [
+            "Depression of the 1930",
+            "The rise of Fascism",
+            "The Bolshevik Revolution"
+        ],
+        "random_incorrects": [
+            "Principles describe rights, policies describe goals.",
+            "Hart",
+            "Because they are an expression of a capitalist economy and are unnecessary in a socialist society.",
+            "Judges exercise strong discretion."
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Why is it important to separate the concept of punishment from its justification?",
+        "correct_answer": "Because any definition of punishment should be value-neutral.",
+        "other_choices": [
+            "Because its justification depends on the concept employed.",
+            "Because the concept of punishment is controversial.",
+            "Because the practice of punishment is separate from its justification."
+        ],
+        "random_incorrects": [
+            "Jeremy Bentham",
+            "It is misinterpreted as a prediction.",
+            "Analytical School",
+            "That law is essentially an artefact or social construction."
+        ]
+    },
+    {
+        "id": 15,
+        "question": "The philosophers of the ________ School of jurisprudence believe that the law is a set of rules developed, communicated, and enforced by the ruling party rather than a reflection of the society's morality, history, logic, or sociology.",
+        "correct_answer": "Command",
+        "other_choices": [
+            "Law and Economics",
+            "Natural Law",
+            "Critical Legal Studies"
+        ],
+        "random_incorrects": [
+            "Its principal concern is with moral or political values.",
+            "Moral values are both independent and objective.",
+            "The POP will choose wealth over a compassionate society.",
+            "Sanction."
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Hart dismissed American realism as 'the claim that talk of rules is a myth, cloaking the truth that law consists simply of the decisions of courts and predictions of them.' What is the strongest reason for regarding this remark as unfair?",
+        "correct_answer": "Because the American realists exposed the limitations of a doctrinal account of law without a proper empirical investigation of the way it functions thereby paving the way to a sociological approach to law.",
+        "other_choices": [
+            "Because American realism was not concerned with the predictions of what courts will do but more interested in the rights and duties of parties involved in litigation.",
+            "Because American realists were preoccupied with the concept of justice and its application in American courts.",
+            "Because the principal focus of the American realist 'school' was legal education."
+        ],
+        "random_incorrects": [
+            "Women look to context, whereas men appeal to neutral, abstract notions of justice.'",
+            "Because it attempts to give effect to personal choice over individual luck.",
+            "Ulpian",
+            "Salmond"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "The body of law which establishes rights between persons and provides for redress for violation of those rights is known as:",
+        "correct_answer": "Civil Law.",
+        "other_choices": [
+            "Criminal Law",
+            "The Uniform Commercial Code.",
+            "Stare decisis."
+        ],
+        "random_incorrects": [
+            "The international recognition of human rights after World War II",
+            "Social life is similar to chess because individual actions are often related to a common idea of rules.",
+            "Legal fiction",
+            "The POP will choose wealth over a compassionate society."
+        ]
+    },
+    {
+        "id": 18,
+        "question": "The ________ School proposes that legal rules are unnecessary and are used as an obstacle by the powerful to maintain the status quo.",
+        "correct_answer": "Critical Legal Studies",
+        "other_choices": [
+            "Law and Economics",
+            "Historical",
+            "Natural Law"
+        ],
+        "random_incorrects": [
+            "Because the American realists exposed the limitations of a doctrinal account of law without a proper empirical investigation of the way it functions thereby paving the way to a sociological approach to law.",
+            "It distinguishes social rules from mere group habits.",
+            "Law as medium' describes law as a body of formal, general rules that control the state and the economy; 'law as institution' inhabits the 'lifeworld' and expresses its shared values and norms in institutional form.",
+            "That human reason can help us to determine what constitutes a worthwhile life."
+        ]
+    },
+    {
+        "id": 19,
+        "question": "The will theory of rights maintains that the enforcement of Y's duty requires the exercise of will by X. It assumes the correlativity of rights and duties. Which of the following succeeds in formulating the interest theory without this correlativity?",
+        "correct_answer": "Accepting that conferring right means that the interest represented by that right ought to be recognized.",
+        "other_choices": [
+            "Regarding X's interest as directly related to Y's duty.",
+            "Treating an interest as the exercise of choice.",
+            "Asserting that X has a right whenever the protection of his interest is recognized as a reason for imposing duties -only when they are actually imposed."
+        ],
+        "random_incorrects": [
+            "An unjust law is not law.",
+            "Critical Legal Studies",
+            "Command",
+            "By distinguishing certain features of the English legal system that facilitated the development of capitalism."
+        ]
+    }
+]

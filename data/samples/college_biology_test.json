@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Which of the following agents will induce polyploidy in a dividing eukaryote?",
+        "correct_answer": "Colchicine",
+        "other_choices": [
+            "Penicillin",
+            "Tetracycline",
+            "Puromycin"
+        ],
+        "random_incorrects": [
+            "spiral cleavage",
+            "tracheids and vessel elements",
+            "nucleosome",
+            "transposons"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "In the formation of the earliest cells, which of the following components most likely arose first?",
+        "correct_answer": "Plasma membrane",
+        "other_choices": [
+            "Nucleus",
+            "Mitochondrion",
+            "Flagellum"
+        ],
+        "random_incorrects": [
+            "Plants have both chloroplasts and mitochondria; animals and fungi have only mitochondria.",
+            "thrombin",
+            "Synthesis of ATP",
+            "IgE"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Gene flow between populations results in",
+        "correct_answer": "an increase in genetic homogeneity in the metapopulation",
+        "other_choices": [
+            "an increase in the rate of deleterious mutations in the metapopulation",
+            "an increased likelihood of speciation",
+            "disruption of Hardy-Weinberg equilibrium in the metapopulation"
+        ],
+        "random_incorrects": [
+            "high competitive ability",
+            "Three",
+            "Tyrosine kinase",
+            "clathrin"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "The target of digestion of a nucleosome dimer to nucleosome monomers by DNase is",
+        "correct_answer": "linker DNA",
+        "other_choices": [
+            "the H1 histone",
+            "histones H2A, H2B, H3, and H4",
+            "the nucleosome core"
+        ],
+        "random_incorrects": [
+            "microfilaments in the microspike to undergo reversible depolymerization",
+            "dominant sporophyte alternates with an independent gametophyte",
+            "males in order to obtain mates",
+            "Whale"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "The amino acid ornithine is regenerated during each turn of the urea cycle in a similar manner to which of the following participants in the citric acid cycle?",
+        "correct_answer": "Oxaloacetate",
+        "other_choices": [
+            "Succinate",
+            "Fumarate",
+            "Citrate"
+        ],
+        "random_incorrects": [
+            "a base pair is either inserted or deleted in a gene",
+            "a DNA or RNA primer and reverse transcriptase",
+            "photosynthesis to produce glucose",
+            "heterochromatin"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "A subunit of DNA and protein consisting of 134-base-pair long stretches of DNA surrounding a protein octomer is called (a)",
+        "correct_answer": "nucleosome",
+        "other_choices": [
+            "histone",
+            "chromatin",
+            "solenoid"
+        ],
+        "random_incorrects": [
+            "genetic drift",
+            "Synthesis of ATP",
+            "Pith; primary xylem; secondary xylem; vascular cambium; secondary phloem; primary phloem; cortex",
+            "Chitin"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Cleavage symmetry arising from early cell divisions that occur at an oblique angle to the polar axis is known as",
+        "correct_answer": "spiral cleavage",
+        "other_choices": [
+            "meroblastic cleavage",
+            "radial cleavage",
+            "superficial cleavage"
+        ],
+        "random_incorrects": [
+            "if the trait reaps the best return for the cost relative to alternative forms of the trait, that trait will win out over the alternative forms",
+            "Capacity for long-distance dispersal",
+            "endosperm",
+            "parenchyma"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Mobile regions of DNA capable of inserting themselves into an existing genome are",
+        "correct_answer": "transposons",
+        "other_choices": [
+            "prions",
+            "cistrons",
+            "introns"
+        ],
+        "random_incorrects": [
+            "Oxaloacetate",
+            "linker DNA",
+            "Photosynthesis",
+            "It increases diffusion of H+ from the intermembrane space to the matrix."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "A female fruit fly bearing linked genes that produce the phenotype gray body and normal wings mates with a male fruit fly of phenotype black body and vestigial wings. The presence of gray-bodied, vestigialwinged flies among the progeny is best explained by",
+        "correct_answer": "crossing over",
+        "other_choices": [
+            "independent assortment",
+            "segregation of alleles",
+            "penetrance"
+        ],
+        "random_incorrects": [
+            "both instinctive and learned",
+            "Double fertilization",
+            "Palisade mesophyll",
+            "I, II, and III"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "The first groups of animals to develop lung tissue adequate to support their respiratory requirements without the use of supplementary gas exchange organs were the",
+        "correct_answer": "reptiles",
+        "other_choices": [
+            "amphibians",
+            "mammals",
+            "trematoda"
+        ],
+        "random_incorrects": [
+            "thigmotropism",
+            "Remove ants and measure subsequent leaf damage.",
+            "Increasing the total surface area available for diffusion",
+            "Archaea and Eukarya diverged after their common ancestor diverged from Bacteria."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "In garden peas, the allele for tall plants (D) is completely dominant to the allele for dwarf plants (d) and the allele for violet flower color (W) is completely dominant to the allele for white flower color (w). In a cross between a tall violet plant, with the genotype DDWw, and a dwarf white plant, what phenotypic ratio of the progeny would be expected from this cross?",
+        "correct_answer": "1 tall violet: 1 tall white",
+        "other_choices": [
+            "All tall violet",
+            "1 tall violet: 1 dwarf violet",
+            "1 tall violet: 1 tall white: 1 dwarf violet: 1 dwarf white"
+        ],
+        "random_incorrects": [
+            "zero population growth",
+            "They lower the activation energy, thereby speeding up the conversion of reactants to products.",
+            "Some are photosynthetic.",
+            "Photosynthesis"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Ferns undergo alternation of generations in which a",
+        "correct_answer": "dominant sporophyte alternates with an independent gametophyte",
+        "other_choices": [
+            "dominant gametophyte alternates with a dependent sporophyte",
+            "sporophyte and a gametophyte have equal life spans",
+            "gametophyte produces gametes by meiosis"
+        ],
+        "random_incorrects": [
+            "Pith; primary xylem; secondary xylem; vascular cambium; secondary phloem; primary phloem; cortex",
+            "reptiles",
+            "Archaea and Eukarya diverged after their common ancestor diverged from Bacteria.",
+            "parenchyma"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Double fertilization is a unique feature of flowering plants. In this process, one sperm unites with the egg to yield a zygote. The second sperm unites with the polar nuclei to initiate the formation of the",
+        "correct_answer": "endosperm",
+        "other_choices": [
+            "megagametophyte",
+            "endodermis",
+            "embryo"
+        ],
+        "random_incorrects": [
+            "spiral cleavage",
+            "In the relaxed position tropomyosin impedes myosin's access to the binding site of actin.",
+            "occurs in the absence of sensory feedback",
+            "Ovary, oviduct, uterus, vagina"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "In the growth of a population, the point at which natality and mortality rates are equal to one another is referred to as",
+        "correct_answer": "zero population growth",
+        "other_choices": [
+            "a population crash",
+            "a population explosion",
+            "exponential growth"
+        ],
+        "random_incorrects": [
+            "thigmotropism",
+            "It increases diffusion of H+ from the intermembrane space to the matrix.",
+            "Thylakoid membrane, inner membrane, outer membrane",
+            "inheritance of both \"fit\" and \"unfit\" genes"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "A frameshift mutation is created when",
+        "correct_answer": "a base pair is either inserted or deleted in a gene",
+        "other_choices": [
+            "telomeric sequences are removed from DNA",
+            "a codon's nucleotide sequence changes so that it calls for production of a different amino acid than the original one",
+            "a codon's nucleotide sequence is changed so that instead of coding for a given amino acid it acts to terminate translation"
+        ],
+        "random_incorrects": [
+            "They are excised from the primary transcript before it gains a 5' cap and a 3' poly(A)tail.",
+            "amnion",
+            "Archaea and Eukarya diverged after their common ancestor diverged from Bacteria.",
+            "acetylcholine"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Stabilization of the unique coiled structure of an alpha helix in a protein is primarily attributed to (A) hydrogen bonding between the peptide backbone atoms",
+        "correct_answer": "hydrogen bonding between the peptide backbone atoms",
+        "other_choices": [
+            "disulfide bridges between cysteine side chains",
+            "carbohydrate moieties attached to polar amino acids",
+            "peptide linkages that covalently bond amino acids"
+        ],
+        "random_incorrects": [
+            "crossing over",
+            "Chitin",
+            "IgE",
+            "heterochromatin"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "The soils of which of the following biomes has the highest rate of leaching and cycling of nutrients?",
+        "correct_answer": "Tropical rain forest",
+        "other_choices": [
+            "Tundra",
+            "Taiga",
+            "Desert"
+        ],
+        "random_incorrects": [
+            "endoderm",
+            "Inositol triphosphate",
+            "The descendants would regain the ability to reproduce sexually because chromosomes could pair normally.",
+            "Chitin"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "The first point of entry of water at the roots of a monocot plant is through the cytoplasm of cells of the",
+        "correct_answer": "endoderm",
+        "other_choices": [
+            "root cap",
+            "Casparian strip",
+            "pericycle"
+        ],
+        "random_incorrects": [
+            "Bundle sheath, phloem parenchyma, companion cell, sieve tube",
+            "dominant sporophyte alternates with an independent gametophyte",
+            "cortical reaction",
+            "hydrogen bonding between the peptide backbone atoms"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Which of the following characteristics distinguishes angiosperms from gymnosperms?",
+        "correct_answer": "Seeds enclosed in ovaries",
+        "other_choices": [
+            "Perennial growth",
+            "True roots",
+            "Apical growth"
+        ],
+        "random_incorrects": [
+            "The descendants would regain the ability to reproduce sexually because chromosomes could pair normally.",
+            "can prevent superior competitors from driving inferior competitors to local extinction",
+            "reptiles",
+            "adhesion plaques"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "Which of the following active pools of carbon is the largest on Earth and contributes the most to carbon cycling?",
+        "correct_answer": "The oceans",
+        "other_choices": [
+            "The atmosphere",
+            "Rain-forest vegetation",
+            "Recoverable fossil fuels"
+        ],
+        "random_incorrects": [
+            "A monoclonal antiserum contains antibodies secreted from the descendants of a single B lymphocyte; a polyclonal antiserum contains antibodies secreted from the descendants of different B lymphocytes.",
+            "Chloroplast",
+            "their realistic niche only",
+            "They are eukaryotic."
+        ]
+    }
+]

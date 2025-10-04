@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Which of these is true of equity but not of bonds?",
+        "correct_answer": "Their payouts (i.e. dividend or coupons) are made after corporation tax has already been deducted.",
+        "other_choices": [
+            "They can be issued by firms.",
+            "Their payouts (i.e. dividends or coupons) are made before corporation tax has been deducted.",
+            "They can be traded on the secondary market."
+        ],
+        "random_incorrects": [
+            "$23.7 million",
+            "Withdraw from the compilation engagement and provide no further services concerning these financial statements.",
+            "$1,200",
+            "$644,000"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "A partner in a general partnership is usually not entitled to which of the following?",
+        "correct_answer": "To be liable only for personal negligence.",
+        "other_choices": [
+            "To participate in management.",
+            "To review accounting records.",
+            "To enter into a contract with a third party without the consent of the other partners."
+        ],
+        "random_incorrects": [
+            "$3",
+            "9.4% and 11.2%",
+            "Planned reliance on the prescribed control.",
+            "Neither Rose nor Jave."
+        ]
+    },
+    {
+        "id": 2,
+        "question": "An auditor of a nonissuer should design tests of details to ensure that sufficient audit evidence supports which of the following?",
+        "correct_answer": "The planned level of assurance at the relevant assertion level.",
+        "other_choices": [
+            "The planned level of control risk.",
+            "Management\u2019s assertions that internal controls exist and are operating efficiently.",
+            "The effectiveness of internal controls."
+        ],
+        "random_incorrects": [
+            "$150,000",
+            "Inquiry and other procedures such as observation.",
+            "No, because Long did not have authority to enter into the contract.",
+            "$10,000"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Smythe Co. invested $200 in a call option for 100 shares of Gin Co. $.50 par common stock, when the market price was $10 per share. The option expired in three months and had an exercise price of $9 per share. What was the intrinsic value of the call option at the time of initial investment?",
+        "correct_answer": "$100",
+        "other_choices": [
+            "$50",
+            "$200",
+            "$900"
+        ],
+        "random_incorrects": [
+            "$12.20",
+            "Payments mailed to the client that have not been recorded.",
+            "Arrangements regarding fees and billing.",
+            "The seller knows the particular purpose for which the buyer will use the goods and knows the buyer is relying on the seller\u2019s skill or judgment to select suitable goods."
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Decker a 62-year-old single individual sold his principal residence for the net amount of $500000 after all selling expenses. Decker bought the house 15 years ago and occupied it until it was sold. On the date of sale the house had a cost basis of $200000. Within six months Decker purchased a new house for $600000. What amount of gain should Decker recognize from the sale of the residence?",
+        "correct_answer": "$50,000",
+        "other_choices": [
+            "$0",
+            "$175,000",
+            "300000"
+        ],
+        "random_incorrects": [
+            "37800",
+            "Auditor plans to give greater representation to large recorded amounts.",
+            "It is reasonable to believe that the position would more likely that not be upheld.",
+            "100"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "On January 1, a company enters into an operating lease for office space and receives control of the property to make leasehold improvements. The company begins alterations to the property on March 1 and the company\u2019s staff moves into the property on May 1. The monthly rental payments begin on July 1. The recognition of rental expense for the new offices should begin in which of the following months?",
+        "correct_answer": "January.",
+        "other_choices": [
+            "March.",
+            "May.",
+            "July."
+        ],
+        "random_incorrects": [
+            "Developing performance reports emphasizing costs and revenues that managers can control.",
+            "Negative assurance on whether unaudited condensed financial information complies in form with the accounting requirements of the SEC.",
+            "Demonstrating appropriate behavior by example.",
+            "Expensed as incurred in the current period"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Elan Co. has two employees. Each employee receives two weeks of paid vacation each year. Vacation rights accumulate. One employee whose weekly salary is $600 took a two-week vacation during the year but the other employee who earns $800 per week took no vacation during the year. In its year-end financial statements what amount should Elan report as vacation liability and expense? Liability Expense",
+        "correct_answer": "$1600 $2800",
+        "other_choices": [
+            "$1600 $1200",
+            "$0 $1200",
+            "$0 $2800"
+        ],
+        "random_incorrects": [
+            "Issue a report on findings based on specified procedures performed.",
+            "Compare the latest available interim financial statements with the statements being audited.",
+            "Monitoring.",
+            "$18.75"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "The primary purpose of a not-for-profit organization's statement of activities is to provide relevant information to its",
+        "correct_answer": "Resource providers.",
+        "other_choices": [
+            "Managers.",
+            "Beneficiaries.",
+            "State regulatory body."
+        ],
+        "random_incorrects": [
+            "Current liabilities of $400,000; long-term liabilities of $900,000",
+            "A contract was formed on the day Sands mailed the acceptance to Jackson",
+            "Statements on Standards for Attestation Engagements",
+            "$190,000"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Which of the following statements is correct regarding the Federal Unemployment Tax Act?",
+        "correct_answer": "The unemployment insurance system is administered by the states through their employment laws.",
+        "other_choices": [
+            "An employee who resigns regardless of cause is eligible for unemployment benefits.",
+            "The federal unemployment system is funded by both employer and employee taxes.",
+            "The Act is intended to assist workers who are permanently out of work and need assistance in supporting themselves."
+        ],
+        "random_incorrects": [
+            "Matters that may facilitate the evaluation of financial reporting consistency between the current and prior years.",
+            "$22,500",
+            "Obtaining a listing of all current-year additions, vouching significant additions to original invoices, and determining that they have been placed in service.",
+            "$0 $25000 $0"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Parent gave securities with an adjusted basis of $10000 and fair market value of $9000 to a child. Later the child sold the securities for $7000. What is the child's basis for the securities sold?",
+        "correct_answer": "$9,000",
+        "other_choices": [
+            "$10,000",
+            "$7,000",
+            "0"
+        ],
+        "random_incorrects": [
+            "$13,000",
+            "Theory of constraints.",
+            "Nonsampling risk can arise because an auditor failed to recognize misstatements.",
+            "Trace the authorization for the options granted to the board of directors' approval."
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Dawn Corp. uses a standard cost system. During the year both the labor rate variance and the labor efficiency variance were unfavorable. Dawn wrote the variances off directly to cost of goods sold. If Dawn had allocated the variances to work in process finished goods and cost of goods sold instead what would have been the effects on current ratio and net income? Current Net ratio income",
+        "correct_answer": "Increases Increases",
+        "other_choices": [
+            "Increases Decreases",
+            "Decreases Increases",
+            "Decreases Decreases"
+        ],
+        "random_incorrects": [
+            "$30,000",
+            "Rigg Steele and Urco.",
+            "$21.40",
+            "$25.00"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "What is the process by which products and services of a business entity are measured and evaluated relative to the best possible levels of performance?",
+        "correct_answer": "Benchmarking",
+        "other_choices": [
+            "Measuring the performance gap",
+            "Standard measurement",
+            "Variance management"
+        ],
+        "random_incorrects": [
+            "$22,000",
+            "Deviations from pertinent controls at a given rate ordinarily result in misstatements at a lower rate.",
+            "$60.20",
+            "$190"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Best County's capital projects fund had the following receipts during the year: Transfer from the general fund $100000 Federal capital grant $75000 Special assessment for capital improvements $300000 What amount of revenues should Best County report in its capital projects fund at the end of the year?",
+        "correct_answer": "$375,000",
+        "other_choices": [
+            "$75,000",
+            "$300,000",
+            "475000"
+        ],
+        "random_incorrects": [
+            "Obtain a letter of representation from the former client's management.",
+            "Scienter and justifiable reliance.",
+            "Few responses may occur because more effort is required of recipients.",
+            "$25,000"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "The city of Cobb has two trust funds for the benefit of the city's library trust fund A and trust fund B. Only the earnings from trust fund A can be expended and both the principal and interest from trust fund B can be expended. How should the city of Cobb report each trust fund? Trust fund A Trust fund B",
+        "correct_answer": "Permanent Special revenue",
+        "other_choices": [
+            "Permanent Permanent",
+            "Special revenue Permanent",
+            "Special revenue Special revenue"
+        ],
+        "random_incorrects": [
+            "1.125",
+            "It will be valued at historical cost.",
+            "As a $60000 debit to insurance expense a $120000 debit to prepaid asset and $180000 credit to retained earnings.",
+            "The procedures to be applied on a particular engagement are a matter of the auditor\u2019s professional judgment."
+        ]
+    },
+    {
+        "id": 14,
+        "question": "In the current year Vinton exchanged unimproved land for an apartment building. The land had a basis of $300000 and a fair market value (FMV) of $420000 and was encumbered by a $100000 mortgage. The apartment building had an FMV of $550000 and was encumbered by a $230000 mortgage. Each party assumed the other's mortgage. What is Vinton's basis in the office building?",
+        "correct_answer": "$430,000",
+        "other_choices": [
+            "$300,000",
+            "$320,000",
+            "550000"
+        ],
+        "random_incorrects": [
+            "33000",
+            "Computer activity logs that indicate failed transactions.",
+            "Collusion of employees in circumventing internal controls.",
+            "$200,000"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "The expected selling price for a new product is $19.00. Management's goal is to obtain a 20% contribution margin on all sales. If the new product has variable selling and distribution costs of $3.00 per unit what is the product's target variable manufacturing cost?",
+        "correct_answer": "$12.20",
+        "other_choices": [
+            "$12.80",
+            "$15.80",
+            "18.2"
+        ],
+        "random_incorrects": [
+            "Operating income.",
+            "Sales journal to the shipping documents.",
+            "Yes Yes",
+            "$2.87"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Which of the following statements is correct as it relates to changes in accounting estimates?",
+        "correct_answer": "Whenever it is impossible to determine whether a change in accounting estimate or a change in accounting principle has occurred, the change should be considered a change in estimate.",
+        "other_choices": [
+            "Most changes in accounting estimates are accounted for retrospectively.",
+            "Whenever it is impossible to determine whether a change in an estimate or a change in accounting principle occurred, the change should be considered a change in principle.",
+            "It is easier to differentiate between a change in accounting estimate and a change in accounting principle than it is to differentiate between a change in accounting estimate and a correction of an error."
+        ],
+        "random_incorrects": [
+            "Debit prepaid services and credit services expense for $60,000.",
+            "List of the procedures performed (or reference thereto) and Mill's findings.",
+            "Indications that reports of asset misappropriation are not investigated by management.",
+            "Plant assets were retired during the current year."
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Which of the following financial instruments may be considered a derivative financial instrument?",
+        "correct_answer": "Option contract.",
+        "other_choices": [
+            "Municipal bond.",
+            "Bank certificate of deposit.",
+            "Money market fund."
+        ],
+        "random_incorrects": [
+            "Providing factual accounts in testimony explaining positions taken during the performance of any services provided to the client.",
+            "Review that service auditor\u2019s report on controls placed in operations.",
+            "$166,400",
+            "$30,000"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "The capital structure of Merritt Co. is 20% common equity and debt equal to 80%. The cost of common equity is 10% and the pretax cost of debt is 5%. Merritt's tax rate is 21%. What is Merritt's weighted-average cost of capital?",
+        "correct_answer": "5.16%",
+        "other_choices": [
+            "6.00%",
+            "6.98%",
+            "7.50%"
+        ],
+        "random_incorrects": [
+            "Two employees, who work in different departments, are circumventing an internal control.",
+            "Acceptance of a client relationship.",
+            "Receiving reports for items received before year end but not yet recorded.",
+            "There are unusual discrepancies between the entity's records and confirmation replies."
+        ]
+    },
+    {
+        "id": 19,
+        "question": "Prime Corp. is an accrual-basis calendar-year C corporation. Its current-year reported book income before federal income taxes was $300000 which included $17000 corporate bond interest income. A $20000 expense for term life insurance premiums on corporate officers was incurred. Prime was the policy owner and beneficiary. What was Prime's current-year taxable income as reconciled on Prime's Schedule M-1 Reconciliation of Income (Loss) per Books With Income per Return of Form 1120 U.S. Corporation Income Tax Return?",
+        "correct_answer": "$320,000",
+        "other_choices": [
+            "$300,000",
+            "$283,000",
+            "280000"
+        ],
+        "random_incorrects": [
+            "Tracking the number of products reworked.",
+            "estimates the alpha of stock returns and their dependence on the market returns.",
+            "100",
+            "Cost of equity will likely decrease."
+        ]
+    }
+]

@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Suppose the number of neutrons in a reactor that is starting up doubles each minute reaching one billion neutrons in 10 minutes. When did the number of neutrons reach half a billion?",
+        "correct_answer": "9 minutes.",
+        "other_choices": [
+            "1 minute.",
+            "2 minutes.",
+            "5 minutes."
+        ],
+        "random_incorrects": [
+            "along and parallel to the wave",
+            "2000 J",
+            "sometimes.",
+            "the earth\u2019s magnetic field at any point and the horizontal"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "The blueness of the daytime sky is due mostly to light",
+        "correct_answer": "scattering",
+        "other_choices": [
+            "absorption",
+            "transmission",
+            "reflection"
+        ],
+        "random_incorrects": [
+            "Both speed and wavelength",
+            "in one direction",
+            "Both",
+            "Both of these"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "When a proton is plucked from an atomic nucleus, the atom has a decrease in",
+        "correct_answer": "all of these",
+        "other_choices": [
+            "charge",
+            "energy",
+            "mass"
+        ],
+        "random_incorrects": [
+            "reflects red",
+            "four times as strong",
+            "radioactivity.",
+            "7 N"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "When a cannonball is fired from a cannon, both the cannonball and the cannon experience equal",
+        "correct_answer": "amounts of force",
+        "other_choices": [
+            "accelerations",
+            "Both",
+            "Neither"
+        ],
+        "random_incorrects": [
+            "average translational kinetic energy.",
+            "Earth formed",
+            "a value between zero and g",
+            "all of these"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Regelation occurs due to water\u2019s",
+        "correct_answer": "open-structured ice crystals",
+        "other_choices": [
+            "high specific heat",
+            "high rate of expansion",
+            "slight tendency to freeze when its temperature is lowered"
+        ],
+        "random_incorrects": [
+            "doesn\u2019t become radioactive",
+            "more than 10 V",
+            "electrons",
+            "decreased atmospheric pressure"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "Radioactivity has been around on Earth since the",
+        "correct_answer": "Earth formed",
+        "other_choices": [
+            "middle of the 1900s",
+            "Industrial Revolution",
+            "advent of medical technology"
+        ],
+        "random_incorrects": [
+            "the work done on them",
+            "positive",
+            "radioactivity.",
+            "solar eclipse."
+        ]
+    },
+    {
+        "id": 6,
+        "question": "The amount of air drag on an 0.8-N flying squirrel dropping vertically at terminal velocity is",
+        "correct_answer": "0.8 N",
+        "other_choices": [
+            "less than 0.8 N",
+            "greater than 0.8 N",
+            "dependent on the orientation of its body"
+        ],
+        "random_incorrects": [
+            "de-excitation.",
+            "red light.",
+            "the same in all uniformly moving frames of reference.",
+            "the same"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "The lowest possible temperature is absolute zero, at",
+        "correct_answer": "Both are the same",
+        "other_choices": [
+            "0 kelvin",
+            "\u2212273\u00b0C",
+            "None of these"
+        ],
+        "random_incorrects": [
+            "interference",
+            "younger.",
+            "push particles apart",
+            "in one direction"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "When small pieces of material are assembled into a larger piece, the combined surface area",
+        "correct_answer": "decreases",
+        "other_choices": [
+            "greatly increases",
+            "slightly increases",
+            "is unchanged"
+        ],
+        "random_incorrects": [
+            "frequency does not change, the wavelength increases, and the speed increases",
+            "taller",
+            "period",
+            "more than doubles"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "When you buy a pipe in a hardware store, the water isn\u2019t included. When you buy copper wire, electrons",
+        "correct_answer": "are included in the wire",
+        "other_choices": [
+            "must be supplied by you",
+            "may fall out\u2014hence insulation",
+            "None of these"
+        ],
+        "random_incorrects": [
+            "hydrogen.",
+            "decreases",
+            "reflects red",
+            "opposite"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Carbon-14 is primarily produced by cosmic radiation in the",
+        "correct_answer": "atmosphere",
+        "other_choices": [
+            "food we eat",
+            "Earth\u2019s interior",
+            "fallout of nuclear bomb tests"
+        ],
+        "random_incorrects": [
+            "density",
+            "red light.",
+            "100 times greater",
+            "your distance in front of the mirror"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "The process of boiling water tends to",
+        "correct_answer": "cool the water",
+        "other_choices": [
+            "warm the water",
+            "Both",
+            "Neither"
+        ],
+        "random_incorrects": [
+            "shorter in the direction of travel.",
+            "taller",
+            "stretches with speed.",
+            "a value between zero and g"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Thermal convection involves mainly",
+        "correct_answer": "fluids",
+        "other_choices": [
+            "radiant energy",
+            "insulators",
+            "All of these"
+        ],
+        "random_incorrects": [
+            "7 N",
+            "circles",
+            "de-excitation",
+            "yellow-green"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "The direction of natural processes is from states of",
+        "correct_answer": "higher order to lower order",
+        "other_choices": [
+            "lower order to higher order",
+            "disorganization to organization",
+            "disorder to equilibrium"
+        ],
+        "random_incorrects": [
+            "changes",
+            "becomes an atom of a different element always.",
+            "amounts of force",
+            "natural background radiation"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "During the time an aircraft produces a sonic boom, the aircraft is",
+        "correct_answer": "flying faster than sound",
+        "other_choices": [
+            "breaking the sound barrier",
+            "pulling out of a subsonic dive",
+            "All of these"
+        ],
+        "random_incorrects": [
+            "25 cm",
+            "tension.",
+            "ejected neutrons",
+            "speed"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Polarization is a property of",
+        "correct_answer": "transverse waves.",
+        "other_choices": [
+            "longitudinal waves.",
+            "all waves.",
+            "None of these."
+        ],
+        "random_incorrects": [
+            "32q.",
+            "Both",
+            "push particles apart",
+            "reduces by 2"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "Refraction occurs when a wave crosses a boundary and changes",
+        "correct_answer": "speed and direction",
+        "other_choices": [
+            "intensity",
+            "frequency",
+            "amplitude"
+        ],
+        "random_incorrects": [
+            "Oxygen-16",
+            "Both of these",
+            "wavelength",
+            "pushes hardest on the ground"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "The electric field inside the dome of a Van de Graaff generator is zero when the dome is",
+        "correct_answer": "Either of these",
+        "other_choices": [
+            "charged",
+            "uncharged",
+            "Neither of these"
+        ],
+        "random_incorrects": [
+            "decreases.",
+            "None is outside the family; all are electromagnetic waves",
+            "3000 N",
+            "cold to hot without external energy"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Find the speed of a wave by multiplying its frequency by its",
+        "correct_answer": "wavelength",
+        "other_choices": [
+            "period",
+            "amplitude",
+            "None of these"
+        ],
+        "random_incorrects": [
+            "All of these",
+            "0.8 N",
+            "sometimes.",
+            "increases."
+        ]
+    },
+    {
+        "id": 19,
+        "question": "The principal source of Earth\u2019s internal energy is",
+        "correct_answer": "radioactivity",
+        "other_choices": [
+            "tidal friction",
+            "gravitational pressure",
+            "geothermal heat"
+        ],
+        "random_incorrects": [
+            "Archimedes\u2019 principle",
+            "100 times greater",
+            "hydrogen",
+            "air temperature."
+        ]
+    }
+]

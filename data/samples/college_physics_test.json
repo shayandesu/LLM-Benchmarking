@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "An observer O at rest midway between two sources of light at x = 0 and x = 10 m observes the two sources to flash simultaneously. According to a second observer O', moving at a constant speed parallel to the x-axis, one source of light flashes 13 ns before the other. Which of the following gives the speed of O' relative to O?",
+        "correct_answer": "0.36c",
+        "other_choices": [
+            "0.13c",
+            "0.15c",
+            "0.53c"
+        ],
+        "random_incorrects": [
+            "1/3",
+            "The entropy of the system and its environment remains unchanged.",
+            "8k",
+            "1,000,000 J"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "A single-electron atom has the electron in the l = 2 state. The number of allowed values of the quantum number m_l is",
+        "correct_answer": "5",
+        "other_choices": [
+            "1",
+            "2",
+            "3"
+        ],
+        "random_incorrects": [
+            "an average of 10 times, with an rms deviation of about 3",
+            "3kT",
+            "10:00 PM",
+            "10"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "A photon strikes an electron of mass m that is initially at rest, creating an electron-positron pair. The photon is destroyed and the positron and two electrons move off at equal speeds along the initial direction of the photon. The energy of the photon was",
+        "correct_answer": "4mc^2",
+        "other_choices": [
+            "mc^2",
+            "2mc^2",
+            "3mc^2"
+        ],
+        "random_incorrects": [
+            "4 W",
+            "10 eV",
+            "0.24 mJ",
+            "427 Hz"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "The energy from electromagnetic waves in equilibrium in a cavity is used to melt ice. If the Kelvin temperature of the cavity is increased by a factor of two, the mass of ice that can be melted in a fixed amount of time is increased by a factor of",
+        "correct_answer": "16",
+        "other_choices": [
+            "2",
+            "4",
+            "8"
+        ],
+        "random_incorrects": [
+            "Electron",
+            "0.5c",
+            "tetrahedron",
+            "3/2"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "The speed of light inside of a nonmagnetic dielectric material with a dielectric constant of 4.0 is",
+        "correct_answer": "1.5 x 10^8 m/s",
+        "other_choices": [
+            "1.2 x 10^9 m/s",
+            "3.0 x 10^8 m/s",
+            "1.0 x 10^8 m/s"
+        ],
+        "random_incorrects": [
+            "10 V",
+            "2 x 10^-5 N",
+            "3 N",
+            "450 m"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "The best type of laser with which to do spectroscopy over a range of visible wavelengths is",
+        "correct_answer": "a dye laser",
+        "other_choices": [
+            "a helium-neon laser",
+            "an excimer laser",
+            "a ruby laser"
+        ],
+        "random_incorrects": [
+            "4mc^2",
+            "sqrt(2)",
+            "1.5 x 10^8 m/s",
+            "an average of 10 times, with an rms deviation of about 3"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Protons used in cancer therapy are typically accelerated to about 0.6c . How much work must be done on a particle of mass m in order for it to reach this speed, assuming it starts at rest?",
+        "correct_answer": "0.25mc^2",
+        "other_choices": [
+            "0.60mc^2",
+            "0.67mc^2",
+            "1.25mc^2"
+        ],
+        "random_incorrects": [
+            "612 Hz",
+            "the electrons form a degenerate Fermi gas",
+            "24.6 eV",
+            "1.0 GeV/c^2"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "A rod measures 1.00 m in its rest system. How fast must an observer move parallel to the rod to measure its length to be 0.80 m?",
+        "correct_answer": "0.60c",
+        "other_choices": [
+            "0.50c",
+            "0.70c",
+            "0.80c"
+        ],
+        "random_incorrects": [
+            "Fermions have antisymmetric wave functions and obey the Pauli exclusion principle.",
+            "45\u00b0",
+            "5",
+            "Lines in the infrared, visible, and ultraviolet regions of the spectrum reveal primarily the nuclear structure of the sample."
+        ]
+    },
+    {
+        "id": 8,
+        "question": "A uniform solid disk starts from rest and rolls down an inclined plane without slipping. After some time, what fraction of the disk\u2019s total kinetic energy is rotational kinetic energy?",
+        "correct_answer": "1/3",
+        "other_choices": [
+            "1/4",
+            "1/2",
+            "2/3"
+        ],
+        "random_incorrects": [
+            "proportional to R^(3/2)",
+            "10",
+            "19.6 m",
+            "45\u00b0"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Electromagnetic radiation provides a means to probe aspects of the physical universe. Which of the following statements regarding radiation spectra is NOT correct?",
+        "correct_answer": "Lines in the infrared, visible, and ultraviolet regions of the spectrum reveal primarily the nuclear structure of the sample.",
+        "other_choices": [
+            "The wavelengths identified in an absorption spectrum of an element are among those in its emission spectrum.",
+            "Absorption spectra can be used to determine which elements are present in distant stars.",
+            "Spectral analysis can be used to identify the composition of galactic dust."
+        ],
+        "random_incorrects": [
+            "393 Hz",
+            "0.242 m",
+            "5",
+            "427 Hz"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "A uniform solid disk starts from rest and rolls down an inclined plane without slipping. After some time, what fraction of the disk\u2019s total kinetic energy is rotational kinetic energy?",
+        "correct_answer": "1/3",
+        "other_choices": [
+            "1/4",
+            "1/2",
+            "2/3"
+        ],
+        "random_incorrects": [
+            "Hall coefficient",
+            "0.5 mm",
+            "0.242 m",
+            "1.00032"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Which of the following is true about any system that undergoes a reversible thermodynamic process?",
+        "correct_answer": "The entropy of the system and its environment remains unchanged.",
+        "other_choices": [
+            "There are no changes in the internal energy of the system.",
+            "The temperature of the system remains constant during the process.",
+            "The entropy of the system and its environment must increase."
+        ],
+        "random_incorrects": [
+            "potential difference necessary to stop the emitted electrons is a linear function of the frequency above the threshold frequency",
+            "rate of change of the electric flux through S",
+            "10",
+            "1,000 J"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "White light is normally incident on a puddle of water (index of refraction 1.33). A thin (500 nm) layer of oil (index of refraction 1.5) floats on the surface of the puddle. Of the following, the most strongly reflected wavelength is",
+        "correct_answer": "600 nm",
+        "other_choices": [
+            "500 nm",
+            "550 nm",
+            "650 nm"
+        ],
+        "random_incorrects": [
+            "Mass of the moon",
+            "The Pauli exclusion principle",
+            "40 m/s down",
+            "0.5 mm"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Under certain conditions, a beam of electrons impinging on a crystal surface will diffract and a scattering pattern of the beam can be obtained. What is the approximate kinetic energy of the electrons needed in order to see the pattern? (Assume the lattice spacing of the crystal to be 0.4 nm.)",
+        "correct_answer": "10 eV",
+        "other_choices": [
+            "0.1 eV",
+            "1 eV",
+            "100 eV"
+        ],
+        "random_incorrects": [
+            "0.5c",
+            "Hall coefficient",
+            "600 nm",
+            "The Pauli exclusion principle"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Electromagnetic radiation emitted from a nucleus is most likely to be in the form of",
+        "correct_answer": "gamma rays",
+        "other_choices": [
+            "microwaves",
+            "ultraviolet radiation",
+            "visible light"
+        ],
+        "random_incorrects": [
+            NaN,
+            "sqrt(2)",
+            "16",
+            "10 V"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "Blue light of wavelength 480 nanometers is most strongly reflected off a thin film of oil on a glass slide when viewed near normal incidence. Assuming that the index of refraction of the oil is 1.2 and that of the glass is 1.6, what is the minimum thickness of the oil film (other than zero) ?",
+        "correct_answer": "200 nm",
+        "other_choices": [
+            "150 nm",
+            "300 nm",
+            "400 nm"
+        ],
+        "random_incorrects": [
+            "Electron",
+            "The entropy of the system and its environment remains unchanged.",
+            "24.6 eV",
+            "four hydrogen atoms and one helium atom"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "An astronomer observes a very small moon orbiting a planet and measures the moon\u2019s minimum and maximum distances from the planet\u2019s center and the moon\u2019s maximum orbital speed. Which of the following CANNOT be calculated from these measurements?",
+        "correct_answer": "Mass of the moon",
+        "other_choices": [
+            "Mass of the planet",
+            "Minimum speed of the moon",
+            "Period of the orbit"
+        ],
+        "random_incorrects": [
+            "tetrahedron",
+            "gamma rays",
+            "450 m",
+            "5,000 s"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "An object is thrown horizontally from the open window of a building. If the initial speed of the object is 20 m/s and it hits the ground 2.0 s later, from what height was it thrown? (Neglect air resistance and assume the ground is level.)",
+        "correct_answer": "19.6 m",
+        "other_choices": [
+            "4.9 m",
+            "9.8 m",
+            "10.0 m"
+        ],
+        "random_incorrects": [
+            "The Pauli exclusion principle",
+            "interactions with the ionic lattice",
+            "the electrons form a degenerate Fermi gas",
+            "612 Hz"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "The mean kinetic energy of the conduction electrons in metals is ordinarily much higher than kT because",
+        "correct_answer": "the electrons form a degenerate Fermi gas",
+        "other_choices": [
+            "electrons have many more degrees of freedom than atoms do",
+            "the electrons and the lattice are not in thermal equilibrium",
+            "electrons in metals are highly relativistic"
+        ],
+        "random_incorrects": [
+            "0.5c",
+            "3/2",
+            "Fermions have antisymmetric wave functions and obey the Pauli exclusion principle.",
+            "5"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "A single-electron atom has the electron in the l = 2 state. The number of allowed values of the quantum number m_l is",
+        "correct_answer": "5",
+        "other_choices": [
+            "4",
+            "3",
+            "2"
+        ],
+        "random_incorrects": [
+            "45\u00b0",
+            "10",
+            "16",
+            "24.6 eV"
+        ]
+    }
+]

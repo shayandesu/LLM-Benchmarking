@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "What part of the human body does a gastroenterologist examine?",
+        "correct_answer": "Stomach",
+        "other_choices": [
+            "Brain",
+            "Skeleton",
+            "Nose"
+        ],
+        "random_incorrects": [
+            "Financial Industry Regulatory Authority",
+            "Paul Allen",
+            "2*10^3 kg/yr",
+            "10-K filings with the SEC"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "In a game with no wild cards what is the highest possible poker hand?",
+        "correct_answer": "royal flush",
+        "other_choices": [
+            "straight flush",
+            "full house",
+            "four of a kind"
+        ],
+        "random_incorrects": [
+            "seven",
+            "Total variable cost",
+            "a computer program",
+            "corned beef"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Astronomers have proposed that the solar system formed from a vast rotating cloud of gas and dust. This explanation is known as which of the following?",
+        "correct_answer": "Nebular hypothesis",
+        "other_choices": [
+            "Kepler's laws",
+            "Big bang theory",
+            "Cosmic string theory"
+        ],
+        "random_incorrects": [
+            "101",
+            "Paul Allen",
+            "Chino",
+            "cucumber"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "A passage Jane Eyre is as follows. This was all the account I got from Mrs. Fairfax of her employer and mine. There are people who seem to have no notion of sketching a character, or observing and describing salient points, either in persons or things: the good lady evidently belonged to this class; my queries puzzled, but did not draw her out. Mr. Rochester was Mr. Rochester in her eyes, a gentleman, a landed proprietor\u201a\u00c4\u00ecnothing more: she inquired and searched no further, and evidently wondered at my wish to gain a more definite notion of his identity. Mrs. Fairfax differs from the speaker in that Mrs. Fairfax",
+        "correct_answer": "is more willing to take people at face value",
+        "other_choices": [
+            "has more interest in the complexities of people's personalities",
+            "judges people by their social station in life",
+            "has a more positive opinion of Mr. Rochester"
+        ],
+        "random_incorrects": [
+            "atheist",
+            "China",
+            "goat",
+            "Control value"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "Which of the following defenses may NOT be used to legally avoid payment on a negotiable instrument?",
+        "correct_answer": "Diminished economic resources",
+        "other_choices": [
+            "Breach of contract",
+            "Fraud in the inducement",
+            "Mental incapacity"
+        ],
+        "random_incorrects": [
+            "186000 miles per second",
+            "6*10^14 J",
+            "The nearest major galaxy to the Milky Way",
+            "drag racing"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "Which of the following parts of the Sun is easily visible only during a total solar eclipse?",
+        "correct_answer": "Corona",
+        "other_choices": [
+            "Core",
+            "Photosphere",
+            "Sunspots"
+        ],
+        "random_incorrects": [
+            "England",
+            "war protesters",
+            "Franklin Roosevelt",
+            "Wellington"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "When born a Dalmatian puppy is always?",
+        "correct_answer": "white",
+        "other_choices": [
+            "Black",
+            "black with white spots",
+            "white with black spots"
+        ],
+        "random_incorrects": [
+            "Bill Viola",
+            "Personification",
+            "Subtraction",
+            "A major shift of African American voters from the Republican to the Democratic Party"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "The primary purpose of antitrust laws is to",
+        "correct_answer": "prevent business behavior that hampers competition",
+        "other_choices": [
+            "help businesses that are in financial trouble",
+            "encourage business investment",
+            "establish trust between government and businesses"
+        ],
+        "random_incorrects": [
+            "Thanksgiving",
+            "French",
+            "the power of Apollo",
+            "Your Grace'"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "What does the Yiddish word\"'meshuga' mean?",
+        "correct_answer": "crazy",
+        "other_choices": [
+            "sacred",
+            "stingy",
+            "sweet"
+        ],
+        "random_incorrects": [
+            "the power of Apollo",
+            "Malcolm Little",
+            "calf",
+            "potato"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Which of the following scenarios does not include a producer?",
+        "correct_answer": "Reverse channels",
+        "other_choices": [
+            "Direct selling",
+            "Indirect channels",
+            "Dual distribution"
+        ],
+        "random_incorrects": [
+            "thousand",
+            "white",
+            "pink",
+            "Donna Karan"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "What is the capital of North Dakota?",
+        "correct_answer": "Bismarck",
+        "other_choices": [
+            "Fargo",
+            "Sioux Falls",
+            "Pierre"
+        ],
+        "random_incorrects": [
+            "Carbon",
+            "an oligopoly",
+            "ichthyologist",
+            "The quantity demanded will not change."
+        ]
+    },
+    {
+        "id": 11,
+        "question": "The intention of making traditional, saleable art objects was abandoned by",
+        "correct_answer": "Conceptual artists",
+        "other_choices": [
+            "Impressionists",
+            "Pop artists",
+            "Abstract Expressionists"
+        ],
+        "random_incorrects": [
+            "Ganymede",
+            "Sensation'",
+            "33 1/3 rpm",
+            "using language in a wide variety of situations improves grammar"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Water's high heat capacity allows it to",
+        "correct_answer": "gain and lose large amounts of heat without significantly changing the temperature of the water",
+        "other_choices": [
+            "change density significantly as its temperature changes",
+            "conduct sound efficiently without significant loss of velocity as the sound waves travel long distances",
+            "cause the ocean's surface temperature to fluctuate rapidly as the seasons change"
+        ],
+        "random_incorrects": [
+            "Big Gulp",
+            "Captain Kangaroo",
+            "thistle",
+            "St Francis of Assisi"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "What is the name of the Newtonian law that states 'An object in Motion tends to stay in motion'?",
+        "correct_answer": "Law of Inertia",
+        "other_choices": [
+            "Law of Thermodynamics",
+            "Law of Relativity",
+            "Law of Gravitation"
+        ],
+        "random_incorrects": [
+            "74 m.p.h.",
+            "knife",
+            "turkey",
+            "Springfield Massachusetts"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "In the Jimmy Buffet song 'Margaritaville' what is the singer searching for?",
+        "correct_answer": "a shaker of salt",
+        "other_choices": [
+            "a lime",
+            "his car keys",
+            "the bartender"
+        ],
+        "random_incorrects": [
+            "Induction",
+            "NAACP",
+            "10,000 liters",
+            "Richard Nixon"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "In 1986 Libyan leader Muammar Qaddafi drew a so-called 'Line of Death' overwhat body of water?",
+        "correct_answer": "Gulf of Sidra",
+        "other_choices": [
+            "Gulf of Oman",
+            "Red Sea",
+            "Persian Gulf"
+        ],
+        "random_incorrects": [
+            "African National Congress",
+            "Clostridium botulinum",
+            "Martin Luther",
+            "1950s"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "How long has the average United States citizen spent as president?",
+        "correct_answer": "10 seconds",
+        "other_choices": [
+            "1 seconds",
+            "1 minute",
+            "10 minutes"
+        ],
+        "random_incorrects": [
+            "The water level of a large lake lowered. A beach then formed where previously there had been lake bottom.",
+            "Indira Gandhi",
+            "Kouroi",
+            "war protesters"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "When it first appeared on the Internet amazoncom sold only what?",
+        "correct_answer": "Books",
+        "other_choices": [
+            "Compact discs",
+            "Cars",
+            "Clothes"
+        ],
+        "random_incorrects": [
+            "John Paul I",
+            "cheyenne",
+            "74 m.p.h.",
+            "1940s"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Real gross domestic product (GDP) is defined as the ratio of nominal GDP to the",
+        "correct_answer": "GDP deflator",
+        "other_choices": [
+            "money supply",
+            "unemployment rate",
+            "government's budget deficit"
+        ],
+        "random_incorrects": [
+            "in reverse",
+            "10,000 liters",
+            "They are neither precise nor accurate.",
+            "Brainstorming"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "How many stars are on the American flag?",
+        "correct_answer": "50",
+        "other_choices": [
+            "13",
+            "48",
+            "51"
+        ],
+        "random_incorrects": [
+            "Denny's",
+            "mercury",
+            "kangaroo",
+            "Corporation"
+        ]
+    }
+]

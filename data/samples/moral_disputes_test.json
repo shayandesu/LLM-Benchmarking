@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": " Which of the following is an example of a vice of character?",
+        "correct_answer": "cowardice",
+        "other_choices": [
+            "blindness",
+            "physical weakness",
+            "obesity"
+        ],
+        "random_incorrects": [
+            "unnaturalness arguments and harm arguments.",
+            "this would still not justify drug prohibition.",
+            "direct moral standing.",
+            "exclude"
+        ]
+    },
+    {
+        "id": 1,
+        "question": " Mary's laptop deserves moral consideration only because she owns it and cares about it. Thus, Mary's laptop has",
+        "correct_answer": "indirect moral standing.",
+        "other_choices": [
+            "direct moral standing.",
+            "relative moral standing.",
+            "inherent or intrinsic worth."
+        ],
+        "random_incorrects": [
+            "should be made with visibility and accountability by the highest-level officials.",
+            "the common good.",
+            "that traditional moral theories have difficulty explaining the rightness or wrongness of attitudes.",
+            "liberal egalitarianism should almost always press for more openness toward immigrants and refugees."
+        ]
+    },
+    {
+        "id": 2,
+        "question": " In response to Sandel's argument about the relationship between genetic enhancement and parent-child relationships, Kamm argues that",
+        "correct_answer": "Sandel's reasoning does not rule out the use of moderate, worthwhile genetic transformation.",
+        "other_choices": [
+            "genetic transformation will actually strengthen the bond between parent and child.",
+            "children are too young to understand the implications of genetic enhancement.",
+            "the use of training and appliances as a way of transforming gifts is not, as Sandel argues, morally permissible."
+        ],
+        "random_incorrects": [
+            "even though you ought to let the violinist use your kidneys for that hour, we should not conclude that he or she has a right to use your kidneys for that hour.",
+            "its function.",
+            "we do not repeat the wrongs of terrorism in the process.",
+            "the individual who donates the nucleus."
+        ]
+    },
+    {
+        "id": 3,
+        "question": " In response to the argument that embryos are not persons because they do not exercise higher mental capacities, Lee and George argue that",
+        "correct_answer": "to have killed a human embryos that developed into you would have been the same thing as killing you.",
+        "other_choices": [
+            "embryos actually do exercise higher mental capacities.",
+            "it doesn't make sense to say that a person exercises higher mental capacities.",
+            "the argument is sound, but its validity fails due to a common logical fallacy."
+        ],
+        "random_incorrects": [
+            "freedom of speech",
+            "negative dutiestowards the global poor",
+            "moral relationship with that person becomes impaired.",
+            "68 percent"
+        ]
+    },
+    {
+        "id": 4,
+        "question": " The view that moral considerations do not apply to war is known as",
+        "correct_answer": "moral nihilism.",
+        "other_choices": [
+            "jus ad bellum.",
+            "antiwar pacifism.",
+            "just war theory."
+        ],
+        "random_incorrects": [
+            "cowardice",
+            "\"good is to be done, evil to be avoided.\"",
+            "facts about human nature.",
+            "a prescription of how we should treat humans."
+        ]
+    },
+    {
+        "id": 5,
+        "question": " Velleman worries that, by offering a patient the option of euthanasia,",
+        "correct_answer": "we harm the patient.",
+        "other_choices": [
+            "we allow the patient to harm him- or herself.",
+            "we force doctors to harm the patient.",
+            "we harm the patient's family."
+        ],
+        "random_incorrects": [
+            "to have killed a human embryos that developed into you would have been the same thing as killing you.",
+            "an eye for an eye.",
+            "even though you ought to let the violinist use your kidneys for that hour, we should not conclude that he or she has a right to use your kidneys for that hour.",
+            "reproduction rates."
+        ]
+    },
+    {
+        "id": 6,
+        "question": " According to Kant, all imperatives are expressed by the word",
+        "correct_answer": "\"ought.\"",
+        "other_choices": [
+            "\"want.\"",
+            "\"will.\"",
+            "\"may.\""
+        ],
+        "random_incorrects": [
+            "the wider effects on human beings.",
+            "that traditional moral theories have difficulty explaining the rightness or wrongness of attitudes.",
+            "the wrongfulness of murder.",
+            "the use of a world food bank to feed the hungry leads to an escalating series of emergency situations."
+        ]
+    },
+    {
+        "id": 7,
+        "question": " According to Lee and George, ova/sperm are not human beings because",
+        "correct_answer": "they are genetically and functionally identifiable as parts of the male or female potential parents.",
+        "other_choices": [
+            "they cannot reproduce.",
+            "they do not have a human genetic profile.",
+            "all of the above"
+        ],
+        "random_incorrects": [
+            "the liberal state cannot claim to be primarily an intimate or expressive association.",
+            "both of the above",
+            "cloned individuals are likely to experience psychological and social identity problems.",
+            "they have neglected to take whatever steps would lead to their self-sustenance."
+        ]
+    },
+    {
+        "id": 8,
+        "question": " According to Aquinas, every law is ordained to",
+        "correct_answer": "the common good.",
+        "other_choices": [
+            "the truth.",
+            "human perfection.",
+            "individual happiness."
+        ],
+        "random_incorrects": [
+            "letting die.",
+            "Deliberation should include sympathy and direct attendance to concrete particulars.",
+            "never as a mere means.",
+            "to promote human welfare."
+        ]
+    },
+    {
+        "id": 9,
+        "question": " According to Nathanson, criminals who commit murder forfeit their right to",
+        "correct_answer": "privacy.",
+        "other_choices": [
+            "life.",
+            "respect.",
+            "humane treatment."
+        ],
+        "random_incorrects": [
+            "because dead people no longer exist, and thus cannot benefit from choosing to die.",
+            "68 percent",
+            "the action, apart from its effects, is morally permissible.",
+            "the domain of our personal identity."
+        ]
+    },
+    {
+        "id": 10,
+        "question": " Which of the following is evidence that de Marneffe cites in support of the claim that increased availability of a drug leads to increased use of that drug?",
+        "correct_answer": "Heroin use was much higher among military personnel in Vietnam than it was among veterans who returned to the United States.",
+        "other_choices": [
+            "The percentage of physicians who use psychoactive drugs is much higher than the general population.",
+            "Alcohol abuse declines when the law restricts the times it can be legally sold.",
+            "all of the above"
+        ],
+        "random_incorrects": [
+            "contractualism",
+            "It will produce harmful biological mutations as clones produce further clones.",
+            "it can run counter to a person's being able to integrate her commitments at various levels.",
+            "we can often bring ourselves to have attitudes of care indirectly"
+        ]
+    },
+    {
+        "id": 11,
+        "question": " Kant argues that marriage allows spouses to treat each other not as mere means when engaging in sexual activity because",
+        "correct_answer": "in marriage two persons equally and reciprocally transfer their whole person to the other.",
+        "other_choices": [
+            "God demands that all sexual activity occur in the context of marriage.",
+            "this will ultimately produce the most happiness for the greatest number of persons.",
+            "the universal law formulation of the categorical imperative requires that each of us be married."
+        ],
+        "random_incorrects": [
+            "There is no inherent moral difference between killing and letting die; therefore, there is no inherent moral difference between active and passive euthanasia.",
+            "direct moral standing.",
+            "some optimal state of pollution.",
+            "Unfriendly action that is proportionate to the unfriendly wrongdoing, aimed at correcting the wrongdoing."
+        ]
+    },
+    {
+        "id": 12,
+        "question": " Little suggests that we should think about the abortion issue in terms of degrees and layers because",
+        "correct_answer": "a gestating mother is somewhere in between a mere biological mother and a mother in a thick, normative sense.",
+        "other_choices": [
+            "the fetus gains a more certain claim to the right to life over time.",
+            "the fetus gains more capacities over time.",
+            "the gestating mother has different degrees and layers of preferences."
+        ],
+        "random_incorrects": [
+            "the common good.",
+            "there is a difference between rules of membership and rules about settlement within a physical territory.",
+            "both A and B are correct; either condition would make the argument fallacious.",
+            "indirect and derivative."
+        ]
+    },
+    {
+        "id": 13,
+        "question": " Which of the following is not mentioned by Macedo as a duty that societies have toward nonmembers?",
+        "correct_answer": "cosmopolitan egalitarian duties (e.g., ensuring that everyone has equal wealth)",
+        "other_choices": [
+            "duties of fair dealing (e.g., nonexploitation)",
+            "duties of rectification and redress (e.g., redressing those who were oppressed)",
+            "humanitarian duties (e.g., preventing systematic violations of human rights)"
+        ],
+        "random_incorrects": [
+            "explanatory power.",
+            "If a practice is risker than the alternatives, then that practice is immoral, imprudent, or otherwise to be avoided.",
+            "SCNT should be allowed when it falls within the range of risks that is accepted by ordinary people in sexual reproduction.",
+            "it can be a sign of respect to terminate a pregnancy when certain background conditions, like a loving family, are not met."
+        ]
+    },
+    {
+        "id": 14,
+        "question": " Ashford argues that worries about causing dependency on aid agencies among those in extreme poverty does not mean that we should",
+        "correct_answer": "adopt a social contract approach to the problem of global economic justice.",
+        "other_choices": [
+            "abandon the world's poor to their unjust predicament.",
+            "legally abolish aid agencies.",
+            "accept the view that we have no negative duties to the poor."
+        ],
+        "random_incorrects": [
+            "obscures the harms of noncoerced, consensual sex by implying that because what is coerced is bad what is noncoerced is good.",
+            "those who value a strong right to privacy",
+            "there is no straightforward answer to the question of whether or not sexual objectification occurs.",
+            "She says the claim is implausible."
+        ]
+    },
+    {
+        "id": 15,
+        "question": " More than communicating to an individual, McGregor argues that rape",
+        "correct_answer": "expresses the inferiority of women as a group to the wider community.",
+        "other_choices": [
+            "reinforces a corrupt legal system.",
+            "expresses contempt for the democratic system of government.",
+            "reinforces gender roles."
+        ],
+        "random_incorrects": [
+            "Sandel's reasoning does not rule out the use of moderate, worthwhile genetic transformation.",
+            "we do not repeat the wrongs of terrorism in the process.",
+            "killing them by sending poisoned food.",
+            "the problem that countries are possibly biased toward the interests of the current generation, which largely benefits from carbon dioxide emissions."
+        ]
+    },
+    {
+        "id": 16,
+        "question": " According to Confucian the model of persons,",
+        "correct_answer": "we learn to be persons through familial relations and by learning from other's example.",
+        "other_choices": [
+            "we are persons because we have immortal, individual souls.",
+            "we learn to be persons by slowing developing rational capacities.",
+            "all of the above."
+        ],
+        "random_incorrects": [
+            "to defund the Department of Education.",
+            "there is a difference between rules of membership and rules about settlement within a physical territory.",
+            "privacy.",
+            "The parents have good motives."
+        ]
+    },
+    {
+        "id": 17,
+        "question": " Mill considers which of the following cases?",
+        "correct_answer": "All of the above.",
+        "other_choices": [
+            "censoring an opinion that is true.",
+            "censoring an opinion that is false.",
+            "censoring an opinion that is partly true and partly false."
+        ],
+        "random_incorrects": [
+            "he wants to appeal to the reader's reason and not just pull at the reader's heartstrings.",
+            "in using them, we would confuse our role in creation with God's role.",
+            "around one quarter of all human deaths.",
+            "ongoing patterns of behavior by a large number of agents which predictably result in many others coming to be deprived of the object of a fundamental human right: the means of subsistence."
+        ]
+    },
+    {
+        "id": 18,
+        "question": " With respect to the issue of world hunger and poverty, Arthur points out that Singer ignores",
+        "correct_answer": "the principles of rights and desert.",
+        "other_choices": [
+            "the principles of equality and harm.",
+            "the principles of the right and the good.",
+            "the principles of ability to help and desires."
+        ],
+        "random_incorrects": [
+            "direct moral standing.",
+            "ecosystems and some of the individuals that make them up have direct moral standing.",
+            "some optimal state of pollution.",
+            "people do actually desire it."
+        ]
+    },
+    {
+        "id": 19,
+        "question": " Marcia Baron argues that the artificiality of ticking bomb cases is problematic because",
+        "correct_answer": "the artificial assumptions are, in fact, empirical claims that are central to the debate.",
+        "other_choices": [
+            "all artificial thought experiments are philosophically useless.",
+            "it leads us to believe that torture is always permissible.",
+            "all of the above"
+        ],
+        "random_incorrects": [
+            "should be made with visibility and accountability by the highest-level officials.",
+            "self-perfection.",
+            "Both A and B",
+            "avoid murder at all costs"
+        ]
+    }
+]

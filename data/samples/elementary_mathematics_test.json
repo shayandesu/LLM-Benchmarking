@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Peter is in a group of 25 people. All 25 people went fishing in boats. There were 5 people in each boat. How can Peter find the number of boats the group used?",
+        "correct_answer": "Divide 25 by 5",
+        "other_choices": [
+            "Add 5 to 25",
+            "Multiply 25 by 5",
+            "Subtract 5 from 25"
+        ],
+        "random_incorrects": [
+            "687",
+            "28",
+            "125",
+            "$5 profit"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Which statement is true?",
+        "correct_answer": "All octagons are polygons because they have at least 3 sides.",
+        "other_choices": [
+            "All hexagons are triangles because they have at least 3 sides.",
+            "All parallelograms are rectangles because they have 2 sets of parallel sides.",
+            "All rhombi are squares because they have 4 sides that are all the same length."
+        ],
+        "random_incorrects": [
+            "125",
+            "All the numbers in the pattern can be divided equally by 7.",
+            "30",
+            "50"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Lisa owns a small business. There was a loss of $14 on Monday and a profit of $18 on Tuesday. On Wednesday there was a loss of $6 and on Thursday there was a profit of $7. Find the total profit or loss.",
+        "correct_answer": "$5 profit",
+        "other_choices": [
+            "$15 profit",
+            "$45 loss",
+            "$10 profit"
+        ],
+        "random_incorrects": [
+            "2.5",
+            "130 minutes",
+            "10",
+            "(60\u201412)/6=a"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "A group of hikers climbed from Salt Flats (elevation \u221255 feet)to Talon Bluff (elevation 620 feet). What is the difference in elevation between Talon Bluff and Salt Flats?",
+        "correct_answer": "675 feet",
+        "other_choices": [
+            "565 feet",
+            "575 feet",
+            "665 feet"
+        ],
+        "random_incorrects": [
+            "\u221293",
+            "160",
+            "the total number of points if a player made 7 shots and each shot was worth 2 points",
+            "10-Sep"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "What is the value of the expression 28 x 42?",
+        "correct_answer": "1,176",
+        "other_choices": [
+            "420",
+            "816",
+            "1,166"
+        ],
+        "random_incorrects": [
+            "643",
+            "w < 3.3",
+            "30x + 15y",
+            "642"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "There are 230 calories in 4 ounces of a type of ice cream. How many calories are in 6 ounces of that ice cream?",
+        "correct_answer": "345",
+        "other_choices": [
+            "232",
+            "236",
+            "460"
+        ],
+        "random_incorrects": [
+            "The value of the 4 in the tenths place is 10 times greater than the value of the 4 in the hundredths place.",
+            "77 km/h",
+            "8:03",
+            "100 \u2014 5d"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "It takes a machine 12 minutes to fill 200 bottles of soda. At this rate, how many minutes will it take the machine to fill 500 bottles of soda?",
+        "correct_answer": "30 minutes",
+        "other_choices": [
+            "25 minutes",
+            "28 minutes",
+            "40 minutes"
+        ],
+        "random_incorrects": [
+            "\u221245",
+            "\u22121",
+            "0.261",
+            "2.5"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Identify a solution for the equation x + 2.7 = 8.4 from the given numbers.",
+        "correct_answer": "5.7",
+        "other_choices": [
+            "11.1",
+            "3.7",
+            "22.68"
+        ],
+        "random_incorrects": [
+            "ounces",
+            "\u22125 > \u22123",
+            "24",
+            "$32.30 "
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Solve the equation x \u2212 10.5 = \u221211.6.",
+        "correct_answer": "\u22121.1",
+        "other_choices": [
+            "\u221222.1",
+            "1.1",
+            "22.1"
+        ],
+        "random_incorrects": [
+            "7",
+            "12 over 11",
+            "2^4 \u2022 3",
+            "300"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "Which two numbers both round to 1,500 when rounded to the nearest hundred?",
+        "correct_answer": "1,457 and 1,547",
+        "other_choices": [
+            "1,399 and 1,599",
+            "1,449 and 1,549",
+            "1,489 and 1,589"
+        ],
+        "random_incorrects": [
+            "365 square miles per county",
+            "(232 - 190)/6=b",
+            "65,000 feet",
+            "0.261"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "The vice president of sales took a client out to lunch. If the lunch was $44 and she gave a 20% tip, how much money did she spend on lunch?",
+        "correct_answer": "$52.80 ",
+        "other_choices": [
+            "$8.80 ",
+            "$35.20 ",
+            "$53.80 "
+        ],
+        "random_incorrects": [
+            "\u20137",
+            "25 meters",
+            "42 \u00f7 7",
+            "8:03"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Estimate 711 + 497. The sum is between which numbers?",
+        "correct_answer": "1,050 and 1,300",
+        "other_choices": [
+            "50 and 400",
+            "450 and 700",
+            "750 and 1,000"
+        ],
+        "random_incorrects": [
+            "\u22125 > \u22123",
+            "the total number of students in each teacher\u2019s class",
+            "181 feet 4 inches",
+            "9x80"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Write 1 and 1 over 11 as a whole or mixed number in simplest form.",
+        "correct_answer": "12 over 11",
+        "other_choices": [
+            "1.1 over 11",
+            "11 over 11",
+            "11 over 12"
+        ],
+        "random_incorrects": [
+            "45.6",
+            "190 + 220 \u2013 30 + 4",
+            "38",
+            "13 qt"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "Steve ordered plastic cases for storing his baseball cards. Each case has a length of 12 centimeters, a width of 6.5 centimeters, and a height of 1.25 centimeters. What is the volume, in cubic centimeters, of one baseball card case?",
+        "correct_answer": "97.5",
+        "other_choices": [
+            "39.5",
+            "118.5",
+            "202.25"
+        ],
+        "random_incorrects": [
+            "4t = 112; $28",
+            "83",
+            "None of these",
+            "2,144"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Which phrase is a description of 2m+7?",
+        "correct_answer": "7 more than 2 times m",
+        "other_choices": [
+            "2 more than 7 times m",
+            "2 times the sum of 7 and m",
+            "7 times the sum of 2 and m"
+        ],
+        "random_incorrects": [
+            "10 and 12",
+            "2,589,200",
+            "65,000 feet",
+            "190 + 220 \u2013 30 + 4"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "There are 20 students in Mr. Clark's fourth-grade class. There are 5 times as many students in the entire fourth grade as there are in Mr. Clark's class. Which equation can be used to determine the number of students, n, in the entire fourth grade?",
+        "correct_answer": "20x5=n",
+        "other_choices": [
+            "5xn= 20",
+            "5+20=n",
+            "20/n=5"
+        ],
+        "random_incorrects": [
+            "2.5",
+            "83",
+            "b+b+3c and 2b+ 3c",
+            "3480 ft^3"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "The temperature dropped 11\u00b0F between 6 P.M. and 10 P.M. It was 84\u00b0F at 10 P.M. Write and solve an equation to find t the temperature at 6 P.M.",
+        "correct_answer": "t \u2212 11 = 84; 95\u00b0F",
+        "other_choices": [
+            "84 \u2212 11 = t; 73\u00b0F",
+            "t \u2212 84 = 11; 95\u00b0F",
+            "84 \u2212 t = 11; 73\u00b0F"
+        ],
+        "random_incorrects": [
+            "0.25 1.0 1.6",
+            "314",
+            "345",
+            "46+w= 231"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Solve 18.5 dol over m gal = 3.60 dol over 7.5 gal. Round to the nearest hundredth if necessary.",
+        "correct_answer": "38.44",
+        "other_choices": [
+            "8.86",
+            "42.25",
+            "32.54"
+        ],
+        "random_incorrects": [
+            "8:03",
+            "505",
+            "$52.80 ",
+            "22"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "Mr. Fuller wants to put fencing around his rectangular-shaped yard. The width of the yard is 55 feet and the lengthis 75 feet. How manyfeet of fencing does Mr. Fuller need?",
+        "correct_answer": "260",
+        "other_choices": [
+            "130",
+            "3,905",
+            "4,125"
+        ],
+        "random_incorrects": [
+            "10 and 12",
+            "0.406",
+            "0.25 1.0 1.6",
+            "$2.82 "
+        ]
+    },
+    {
+        "id": 19,
+        "question": "Malik has 240 CDs. He sorted them into 12 equal groups. Which expression shows how to find the number of CDs in each group?",
+        "correct_answer": "240 \u00f7 12",
+        "other_choices": [
+            "240 \u2013 12",
+            "240 + 12",
+            "240 \u00d7 12"
+        ],
+        "random_incorrects": [
+            "the total number of students in each teacher\u2019s class",
+            "66.5 seconds",
+            "0.406",
+            "subtract 20 from 180"
+        ]
+    }
+]

@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "What does it mean to \"be stealthy\" during a penetration test?",
+        "correct_answer": "Taking care to avoid activities during a penetration test that might attract attention, e.g., by operators or IDS services",
+        "other_choices": [
+            "Performing the tests from an undisclosed location",
+            "Using encryption during tests to make the source of attacks impossible to determine",
+            "Performing penetration testing without the target organization knowing"
+        ],
+        "random_incorrects": [
+            "Buffer-overrun",
+            "Receiver site",
+            "Snort",
+            "Escape queries"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Which of the following is not a security exploit?",
+        "correct_answer": "Authentication",
+        "other_choices": [
+            "Eavesdropping",
+            "Cross-site scripting",
+            "SQL Injection"
+        ],
+        "random_incorrects": [
+            "Freenet",
+            "True, False",
+            "SMS Trojan",
+            "Receiver site"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Which of the following are most vulnerable to injection attacks?",
+        "correct_answer": "SQL queries based on user input",
+        "other_choices": [
+            "Session IDs",
+            "Registry keys",
+            "Network communications"
+        ],
+        "random_incorrects": [
+            "C, C++",
+            "Network or transport layer",
+            "Yes, but only if R is large enough so r never repeats (w.h.p)",
+            "No, an attacker can simply guess the tag for messages"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "A packet filter firewall filters at the",
+        "correct_answer": "Network or transport layer",
+        "other_choices": [
+            "Application or transport",
+            "Data link layer",
+            "Physical Layer"
+        ],
+        "random_incorrects": [
+            "Blinding randomizes the ciphertext being decrypted, thus obscuring the correlation between an adversary\u2019s input and the timing differences.",
+            "Morris Worm",
+            "To identify live systems",
+            "No string boundary checks in predefined functions"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "____________________ is the anticipation of unauthorized access or break to computers or data by means of wireless networks.",
+        "correct_answer": "Wireless security",
+        "other_choices": [
+            "Wireless access",
+            "Wired Security",
+            "Wired device apps"
+        ],
+        "random_incorrects": [
+            "Metasploit",
+            "C, C++",
+            "Condentiality",
+            "Base Transceiver Station"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "In Message Condentiality, the transmitted message must make sense to only intended",
+        "correct_answer": "Receiver",
+        "other_choices": [
+            "Sender",
+            "Modulor",
+            "Translator"
+        ],
+        "random_incorrects": [
+            "Message Integrity",
+            "Valid DV certificates provide more confidence to a user that she is connecting to the intended party than valid EV certificates.",
+            "Yes, but only if R is large enough so r never repeats (w.h.p)",
+            "Whitebox"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "___________________ is alike as that of Access Point (AP) from 802.11, & the mobile operators uses it for offering signal coverage.",
+        "correct_answer": "Base Transceiver Station",
+        "other_choices": [
+            "Base Signal Station",
+            "Base Transmitter Station",
+            "Transceiver Station"
+        ],
+        "random_incorrects": [
+            "A direct leak comes via the software system's intended interaction mechanism, where as a side channel leak comes from measurements of other system features, like timing, power usage, or space usage",
+            "Unauthorized network access",
+            "Authenticated",
+            "Given H(k \\| m)H(k\u2225m) anyone can compute H(k \\| m \\| \\text{PB} \\| w)H(k\u2225m\u2225PB\u2225w) for any ww"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "When a wireless user authenticates to any AP, both of them go in the course of four-step authentication progression which is called _____________",
+        "correct_answer": "4-way handshake",
+        "other_choices": [
+            "AP-handshaking",
+            "4-way connection",
+            "wireless handshaking"
+        ],
+        "random_incorrects": [
+            "SQL queries based on user input",
+            "It is a sequence of nops preceding injected shellcode, useful when the return address is unknown",
+            "Privacy",
+            "Comparing the TTL values of the actual and spoofed addresses"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "Let I = (S,V)I=(S,V) be a MAC. Suppose S(k,m)S(k,m) is always 5 bits long. Can this MAC be secure?",
+        "correct_answer": "No, an attacker can simply guess the tag for messages",
+        "other_choices": [
+            "It depends on the details of the MAC",
+            "Yes, the attacker cannot generate a valid tag for any message",
+            "Yes, the PRG is pseudorandom"
+        ],
+        "random_incorrects": [
+            "there is no more space to hold integers in the program",
+            "Secure IP Protocol",
+            "No, since the key is shorter than the message",
+            "As a stack-allocated variable, it could have different addresses depending on when its containing function is called"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "1. _________ framework made cracking of vulnerabilities easy like point and click.",
+        "correct_answer": "Metasploit",
+        "other_choices": [
+            ".Net",
+            "Zeus",
+            "Ettercap"
+        ],
+        "random_incorrects": [
+            "Wireshark",
+            "buffer",
+            "Privacy",
+            "Buffer-overrun"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "MIT\u2019s Kerberos KDC server has a maximum ticket lifetime of 24 hours (for most user principals). What ensures that an expired Kerberos ticket can no longer be used?",
+        "correct_answer": "When a client connects to a server, the server compares the ticket\u2019s expiration time to the server\u2019s current clock, and refuses to authenticate the user if the ticket expiration time is in the past.",
+        "other_choices": [
+            "The Kerberos server (KDC) refuses to establish new connections between clients and servers for expired tickets.",
+            "When a client connects to a server, the server sets a 24-hour timer to terminate the connection, which ensures a client cannot remain connected past the ticket\u2019s maximum lifetime.",
+            "When a client connects to a server, the server sends a query to the KDC to check if the ticket is still valid with respect to the KDC\u2019s clock, and refuses to authenticate the user if the KDC reports that the ticket is expired."
+        ],
+        "random_incorrects": [
+            "False, False",
+            "SMS Trojan",
+            "there is no more space to hold integers in the program",
+            "IP Network Browser"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Assume that a TLS connection has been established successfully between a client and a server. Establishing the session included checking the server certificate and executing a DiffieHelmann exchange, but the client did not provide a client certificate. Further, assume that the client and server are honest, that the client and server don\u2019t leak their keys, and that the cryptography is good. Which of the following attacks does TLS protect against?\n1. An attacker replaying bytes that a client sent earlier.\n2. An attacker impersonating the server.",
+        "correct_answer": "True, True",
+        "other_choices": [
+            "False, False",
+            "True, False",
+            "False, True"
+        ],
+        "random_incorrects": [
+            "The attacker resends a captured message, and the site accept its and responds in the attacker's favor",
+            "WEP",
+            "Yes, but only if R is large enough so r never repeats (w.h.p)",
+            "Compiling the program with address sanitizer (ASAN) will make the source of a memory error easier to find"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "How does a buffer overflow on the stack facilitate running attacker-injected code?",
+        "correct_answer": "By overwriting the return address to point to the location of that code",
+        "other_choices": [
+            "By writing directly to the instruction pointer register the address of the code",
+            "By writing directly to %eax the address of the code",
+            "By changing the name of the running executable, stored on the stack"
+        ],
+        "random_incorrects": [
+            "Blinding randomizes the ciphertext being decrypted, thus obscuring the correlation between an adversary\u2019s input and the timing differences.",
+            "No, since the key is shorter than the message",
+            "Only once",
+            "Unauthorized network access"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "The sub key length at each round of DES is__________",
+        "correct_answer": "56",
+        "other_choices": [
+            "32",
+            "48",
+            "64"
+        ],
+        "random_incorrects": [
+            "Authentication",
+            "Network, vulnerability, and port ",
+            "Only once",
+            "Buffer-overrun"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "Why would a ping sweep be used?",
+        "correct_answer": "To identify live systems",
+        "other_choices": [
+            "To locate live systems",
+            "To identify open ports",
+            "To locate firewalls"
+        ],
+        "random_incorrects": [
+            "It generates each different input by modifying a prior input",
+            "Morris Worm",
+            "Results are often reproducible",
+            "No, an attacker can simply guess the tag for messages"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "What is a nop sled",
+        "correct_answer": "It is a sequence of nops preceding injected shellcode, useful when the return address is unknown",
+        "other_choices": [
+            "It is an anonymous version of a mop sled",
+            "It is a method of removing zero bytes from shellcode",
+            "It is another name for a branch instruction at the end of sequence of nops"
+        ],
+        "random_incorrects": [
+            "Blinding randomizes the ciphertext being decrypted, thus obscuring the correlation between an adversary\u2019s input and the timing differences.",
+            "IP Network Browser",
+            "buffer",
+            "Valid DV certificates provide more confidence to a user that she is connecting to the intended party than valid EV certificates."
+        ]
+    },
+    {
+        "id": 16,
+        "question": "How is IP address spoofing detected?",
+        "correct_answer": "Comparing the TTL values of the actual and spoofed addresses",
+        "other_choices": [
+            "Installing and configuring a IDS that can read the IP header",
+            "Implementing a firewall to the network",
+            "Identify all TCP sessions that are initiated but does not complete successfully"
+        ],
+        "random_incorrects": [
+            "WPA3",
+            "No, since the key is shorter than the message",
+            "Local variables",
+            "Buffer-overflow"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "What does EXE do when the STP solver times out on a constraint query for a particular path?",
+        "correct_answer": "Assume that the query is not satisfiable and stop executing the path",
+        "other_choices": [
+            "Assume that the query is satisfiable and continue executing the path.",
+            "Restart STP and retry the query, up to a limited number of retries.",
+            "Remove a subset of the constraints and retry the query."
+        ],
+        "random_incorrects": [
+            "Unauthorized network access",
+            "To identify live systems",
+            "Snort",
+            "Message Nonrepudiation"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "A special tool is necessary for entering the network which is _______________ that helps the anonymous internet users to access into the Tor\u2019s network and use various Tor services.",
+        "correct_answer": "Tor browser",
+        "other_choices": [
+            "Opera browser",
+            "Firefox",
+            "Chrome"
+        ],
+        "random_incorrects": [
+            "A direct leak comes via the software system's intended interaction mechanism, where as a side channel leak comes from measurements of other system features, like timing, power usage, or space usage",
+            "Silk Road",
+            "By overwriting the return address to point to the location of that code",
+            "Assume that the query is not satisfiable and stop executing the path"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "A ___________ is a method in which a computer security mechanism is bypassed untraceable for accessing the computer or its information.",
+        "correct_answer": "backdoor",
+        "other_choices": [
+            "front-door",
+            "clickjacking",
+            "key-logging"
+        ],
+        "random_incorrects": [
+            "False, True",
+            "all instructions that modify segment state",
+            "Unauthorized network access",
+            "there is no more space to hold integers in the program"
+        ]
+    }
+]

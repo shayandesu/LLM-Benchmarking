@@ -1,0 +1,322 @@
+[
+    {
+        "id": 0,
+        "question": "Radio telescopes are crucial for astronomical observations. Which one of these well-known radio telescopes has the largest parabolic antenna?",
+        "correct_answer": "Arecibo Telescope",
+        "other_choices": [
+            "Green Bank Telescope",
+            "Yevpatoria RT-70 Telescope",
+            "Effelsberg Telescope"
+        ],
+        "random_incorrects": [
+            "300 Kelvin",
+            "all of the above",
+            "because Mars has a more eccentric orbit than the Earth",
+            "Are we alone in the universe?"
+        ]
+    },
+    {
+        "id": 1,
+        "question": "Previous IAAC rounds featured Proxima/Alpha Centauri as closes star(system) to the Earth. Which one is the second closest star(system)?",
+        "correct_answer": "Barnard\u2019s Star",
+        "other_choices": [
+            "Wolf 359",
+            "Sirius",
+            "61 Cygni"
+        ],
+        "random_incorrects": [
+            "Most rocks on the Moon\u2019s surface are older than those on the Earth\u2019s surface.",
+            "Could be any time. The probability of impact is the same next year as it is for any later year.",
+            "From radioactive dating of rocks and meteorites.",
+            "The Moon will be further from the Earth and the Earth\u2019s day will be longer."
+        ]
+    },
+    {
+        "id": 2,
+        "question": "Why does the plasma (ion) tail of a comet always point away from the Sun?",
+        "correct_answer": "The solar wind electromagnetically \"blows\" the ions directly away from the Sun.",
+        "other_choices": [
+            "Radiation pressure from the Sun's light pushes the ions away.",
+            "The conservation of the angular momentum in the tail keeps it always pointing away from the Sun.",
+            "The ions are following Keplerian orbits that lead away from the Sun."
+        ],
+        "random_incorrects": [
+            "2.2x1016 kg",
+            "Barnard\u2019s Star",
+            "the rigid rocky material of the crust and uppermost portion of the mantle.",
+            "A and B"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "Why can't we see the Sun's corona except during total solar eclipses?",
+        "correct_answer": "It's too diffuse",
+        "other_choices": [
+            "The corona is made up mostly of charged particles which aren't luminous.",
+            "It's much too cool to emit visible light",
+            "We can't see magnetic fields"
+        ],
+        "random_incorrects": [
+            "The path of the Sun in the sky throughout a year.",
+            "0.5*m*(2GM/R)",
+            "it switches polarity every 11 years",
+            "The Moon will be further from the Earth and the Earth\u2019s day will be longer."
+        ]
+    },
+    {
+        "id": 4,
+        "question": "How does the greenhouse effect work?",
+        "correct_answer": "Greenhouse gases transmit visible light allowing it to heat the surface but then absorb infrared light from Earth trapping the heat near the surface.",
+        "other_choices": [
+            "Ozone transmits visible light allowing it to heat the surface but then absorbs most of the infrared heat trapping the heat near the surface.",
+            "Greenhouse gases absorb infrared light from the Sun which then heats the atmosphere and the surface.",
+            "Greenhouse gases absorb X-rays and ultraviolet light from the Sun which then heat the atmosphere and the surface."
+        ],
+        "random_incorrects": [
+            "one medium sized satellite and two small satellites.",
+            "The star is moving toward us.",
+            "1609",
+            "molecules scatter blue light more effectively than red light."
+        ]
+    },
+    {
+        "id": 5,
+        "question": "What element is most common among the Jovian Planets?",
+        "correct_answer": "Hydrogen",
+        "other_choices": [
+            "Helium",
+            "Carbon",
+            "Oxygen"
+        ],
+        "random_incorrects": [
+            "Its distance from you",
+            "The path of the Sun in the sky throughout a year.",
+            "asteroids would orbit with a period half that of Jupiter",
+            "They reveal that the age of the solar system is approximately 4.6 billion years."
+        ]
+    },
+    {
+        "id": 6,
+        "question": "Most people use C\u00b0(degree Celsius) to measure everyday temperatures. Astronomers prefer to use K (Kelvin) to measure temperatures. Approximately how many Kelvin are 25 C\u00b0?",
+        "correct_answer": "300 Kelvin",
+        "other_choices": [
+            "200 Kelvin",
+            "250 Kelvin",
+            "350 Kelvin"
+        ],
+        "random_incorrects": [
+            "7",
+            "It is the only one that has both a partially molten metallic core and reasonably rapid rotation.",
+            "The path of the Sun in the sky throughout a year.",
+            "A neutral atom always has equal numbers of neutrons and protons."
+        ]
+    },
+    {
+        "id": 7,
+        "question": "Why is the Mars Exploration Rover Spirit currently tilted towards the north?",
+        "correct_answer": "Because it\u2019s in the southern hemisphere where it is winter now.",
+        "other_choices": [
+            "Because it\u2019s climbing up a big hill.",
+            "Because it\u2019s in the northern hemisphere where it is winter now.",
+            "Because one of its wheels broke."
+        ],
+        "random_incorrects": [
+            "The Earth and Venus are in a 1:1 orbital resonance (for every 1 Earth orbit there is exactly 1 Venus orbit)",
+            "because Mars has a more eccentric orbit than the Earth",
+            "A and D",
+            "It's too diffuse"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "The nebular theory of the formation of the solar system successfully predicts all but one of the following. Which one does the theory not predict?",
+        "correct_answer": "the equal number of terrestrial and jovian planets",
+        "other_choices": [
+            "Planets orbit around the Sun in nearly circular orbits in a flattened disk.",
+            "the craters on the Moon",
+            "asteroids Kuiper-belt comets and the Oort cloud"
+        ],
+        "random_incorrects": [
+            "Radioactive dating of lunar samples shows that they are older.",
+            "Laniakea",
+            "Could be any time. The probability of impact is the same next year as it is for any later year.",
+            "the region around a star where liquid water can potentially exist on planetary surfaces"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "The astronomical unit parsec (pc) plays a crucial role in astronomy. One parsec is equal to about 3.26 light-years. How is one parsec defined in astronomy?",
+        "correct_answer": "Distance at which one astronomical unit measures one arcsecond from Earth.",
+        "other_choices": [
+            "Orbital distance of the solar system around the center of the Milky Way in one year.",
+            "Effective distance of the solar wind (i.e. the radius of the heliosphere).",
+            "Historical distance to the brightest star Sirius."
+        ],
+        "random_incorrects": [
+            "Amino acids with a preferred orientation or \"chirality\"",
+            "about 5.2 times longer",
+            "A B and C",
+            "\u03bd Neutrinos"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "Why are there no impact craters on the surface of Io?",
+        "correct_answer": "Io did have impact craters but they have all been buried in lava flows.",
+        "other_choices": [
+            "It is too small to have been hit during the Late Heavy Bombardment",
+            "Jupiter's strong gravity attracted the planetesimals more strongly than Io and thus none landed on its surface.",
+            "Any craters that existed have been eroded through the strong winds on Io's surface."
+        ],
+        "random_incorrects": [
+            "Their rapid rotation flings the mass near the equator outward.",
+            "About 6 meters",
+            "300 Kelvin",
+            "You see the star\u2019s blackbody spectrum with absorption lines due to hydrogen."
+        ]
+    },
+    {
+        "id": 11,
+        "question": "Why are Cepheid stars relevant for astronomers?",
+        "correct_answer": "To measure galactic distances.",
+        "other_choices": [
+            "To measure interstellar mass.",
+            "To measure galactic energy-density.",
+            "To measure interstellar density."
+        ],
+        "random_incorrects": [
+            "along Jupiter's orbit 60\u00b0 ahead of and behind Jupiter",
+            "As the cloud shrank its gravitational potential energy was converted to kinetic energy and then into thermal energy.",
+            "black holes.",
+            "the equal number of terrestrial and jovian planets"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "Why is it thought that the climate on Mars changed when the planet lost its strong magnetic field?",
+        "correct_answer": "without a strong magnetic field the solar wind stripped away most of the atmosphere significantly reducing the greenhouse effect and cooling Mars down",
+        "other_choices": [
+            "without a strong magnetic field the ozone layer was destroyed by the solar wind which stopped the greenhouse effect and cooled Mars down.",
+            "without a strong magnetic field which enhances the greenhouse effect Mars cooled down.",
+            "without a strong magnetic field the planet recieves fewer charged particles from the solar wind and therefore is not heated as much"
+        ],
+        "random_incorrects": [
+            "It makes the orbit of Io slightly elliptical.",
+            "The nuclei of comets gradually disintegrate and spread out along the comet's orbital path. When the Earth passes through the orbit of a comet we are bombarded by sand-sized particles which cause a meteor shower.",
+            "150 million km",
+            "the acceleration of the universe."
+        ]
+    },
+    {
+        "id": 13,
+        "question": "If you know both the actual brightness of an object and its apparent brightness from your location then with no other information you can estimate:",
+        "correct_answer": "Its distance from you",
+        "other_choices": [
+            "Its speed relative to you",
+            "Its composition",
+            "Its size"
+        ],
+        "random_incorrects": [
+            "The star is moving toward us.",
+            "2.5 million light years",
+            "by contracting changing gravitational potential energy into thermal energy",
+            "it was broken into hydrogen and oxygen by ultraviolet light and the hydrogen was lost through thermal escape"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "From laboratory measurements we know that a particular spectral line formed by hydrogen appears at a wavelength of 486.1 nanometers (nm). The spectrum of a particular star shows the same hydrogen line appearing at a wavelength of 485.9 nm. What can we conclude?",
+        "correct_answer": "The star is moving toward us.",
+        "other_choices": [
+            "The star is getting hotter.",
+            "The star is getting colder.",
+            "The star is moving away from us."
+        ],
+        "random_incorrects": [
+            "They are leftover planetesimals that never accreted into planets.",
+            "Higher in the sky",
+            "By measuring the maximum altitude of the Sun in two cities at different latitudes at the same time on the same day.",
+            "These craters contain the only permanently shadowed regions on Mercury"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "The Pleiades is an open star cluster that plays a role in many ancient stories and is well-known for containing ... bright stars.",
+        "correct_answer": "7",
+        "other_choices": [
+            "5",
+            "9",
+            "12"
+        ],
+        "random_incorrects": [
+            "nitrogen methane and carbon monoxide ices which sublimate into an atmosphere near perihelion",
+            "detecting the gravitational effect of an orbiting planet by looking for the Doppler shifts in the star's spectrum",
+            "Helium",
+            "Asteroids have substantial motion relative to the background stars"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "As the life of a star progresses heavy elements are produced. The elements form layers around the star in this order (starting from the outer layer):",
+        "correct_answer": "H \u2192 He \u2192 C \u2192 O \u2192 Ne \u2192 Si \u2192 Fe",
+        "other_choices": [
+            "H \u2192 He \u2192 Li \u2192 N \u2192 O \u2192 Si \u2192 Fe",
+            "H \u2192 He \u2192 Li \u2192 O \u2192 Ne \u2192 Si \u2192 Fe",
+            "H \u2192 He \u2192 C \u2192 N \u2192 O \u2192 Si \u2192 Fe"
+        ],
+        "random_incorrects": [
+            "chunks of large differentiated asteroids that were shattered by collisions.",
+            "9:4",
+            "Are we alone in the universe?",
+            "Sagittarius A*"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "Earth has been gradually warming over the past few decades. Based on a great deal of evidence scientists conclude that this warming is caused by ________.",
+        "correct_answer": "human activities that are increasing the concentration of greenhouse gases in Earth's atmosphere",
+        "other_choices": [
+            "the fact that our politicians spout a lot of hot air",
+            "the human release of chemicals called CFCs into the stratosphere",
+            "the increase in forest fires during recent years"
+        ],
+        "random_incorrects": [
+            "brightness measurements made during mutual eclipses of Pluto and Charon",
+            "Barnard\u2019s Star",
+            "2.2x1016 kg",
+            "it switches polarity every 11 years"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "What is the Cassini division of Saturn's rings?",
+        "correct_answer": "a large gap visible from Earth produced by an orbital resonance with the moon Mimas",
+        "other_choices": [
+            "a dark ring visible from Earth composed of dark dusty particles",
+            "the most opaque ring of Saturn made of highly reflective ice particles",
+            "the widest ring of Saturn located between two large ring gaps"
+        ],
+        "random_incorrects": [
+            "dark lavas filling older impact basins",
+            "metals sank to the center during a time when the interiors were molten throughout.",
+            "Helium",
+            "Laniakea"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "When was the telescope invented by Galileo?",
+        "correct_answer": "1609",
+        "other_choices": [
+            "1409",
+            "1509",
+            "1709"
+        ],
+        "random_incorrects": [
+            "all of the above",
+            "You see the star\u2019s blackbody spectrum with absorption lines due to hydrogen.",
+            "These craters contain the only permanently shadowed regions on Mercury",
+            "Mass 5kg weight 25N"
+        ]
+    }
+]
